@@ -256,6 +256,20 @@ INFO_CSS = TONE_CSS + r"""
 }
 .info-box ul { margin: 6px 0 2px; }
 .info-note { color: var(--muted); font-size: 15px; }
+.video-list { display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+.video-card {
+  display: flex; align-items: center; gap: 14px; padding: 12px 14px;
+  background: var(--chip); border: 1px solid var(--rule); border-radius: 10px;
+  text-decoration: none; color: var(--fg);
+}
+.video-card:hover { border-color: var(--t4); }
+.video-play {
+  flex: 0 0 42px; height: 30px; border-radius: 7px; background: #ff0033; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700;
+}
+.video-meta { display: flex; flex-direction: column; min-width: 0; }
+.video-title { font-weight: 600; font-size: 16px; }
+.video-url { font-size: 13px; color: var(--muted); word-break: break-all; }
 .info-suspend {
   margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--rule);
   text-align: center; font-size: 14px; color: var(--muted);

@@ -20,6 +20,30 @@ INFO_CARDS = [
 """,
     },
     {
+        "id": "01b-intro-videos",
+        "title": "Recommended: Watch These Two Videos First",
+        "text": """
+<p>Before diving into the sentences, we strongly recommend watching these two short videos to get oriented with Mandarin sounds, tones, and how to approach listening:</p>
+<div class="video-list">
+  <a class="video-card" href="https://youtu.be/W-jbT0nw8LA?si=yQwF-jLB6XGPgig-">
+    <span class="video-play">▶</span>
+    <span class="video-meta">
+      <span class="video-title">Intro Video 1 — Watch on YouTube</span>
+      <span class="video-url">https://youtu.be/W-jbT0nw8LA</span>
+    </span>
+  </a>
+  <a class="video-card" href="https://youtu.be/5HtCxSLUU6s?si=zccEKv5JRby_aj9c">
+    <span class="video-play">▶</span>
+    <span class="video-meta">
+      <span class="video-title">Intro Video 2 — Watch on YouTube</span>
+      <span class="video-url">https://youtu.be/5HtCxSLUU6s</span>
+    </span>
+  </a>
+</div>
+<p class="info-note">Tap or click either card above to open the video in your browser.</p>
+""",
+    },
+    {
         "id": "02-tones-and-colours",
         "title": "Mandarin Tones &amp; Deck Colours",
         "text": """
