@@ -12,8 +12,8 @@ What's new compared with the original:
 - **Tone colours with sandhi.** Hanzi and pinyin are coloured by tone. Tone changes (3-3, 一, 不) are underlined in the colour of the tone you actually hear.
 - **No gaps in core vocabulary.** 1,458 added sentences mean every HSK 1–3 word appears within the first 5,000 sentences, and 80 travel phrases come early.
 - **Corrections.** 41 pinyin errors fixed, community errata applied, and broken recordings replaced.
-- **[Lapis](https://github.com/donkuri/lapis)-style card design**, via [Lapis Chinese](https://github.com/caocaochan/LapisChinese). Each sentence's key word is shown as the headword.
-- **Optional characters edition** that teaches the Hanzi with *Remembering the Hanzi*, each character arriving just before the first sentence that uses it.
+- **[Lapis](https://github.com/donkuri/lapis)-style card design**, via [Lapis Chinese](https://github.com/caocaochan/LapisChinese). Each sentence's key word is shown as the headword. Chinese words inside the notes carry tone-coloured ruby pinyin.
+- **A Hanzi edition is being reworked** to teach components first, in the style of jpdb's kanji system. It is not available yet.
 
 > How it was built, how it was checked, and the exact AI prompts: **[PROCESS.md](PROCESS.md)** and **[docs/prompts.md](docs/prompts.md)**.
 
@@ -24,14 +24,11 @@ What's new compared with the original:
 | Deck | Cards | What you study | File |
 |---|---:|---|---|
 | **Audio** | 8,792 | Listening: audio → meaning | `Spoonfed_Chinese_Enhanced_Audio.apkg` (101 MB) |
-| **Listening + Reading + Hanzi** | 19,084 | Listening, a reading card (Hanzi → sound and meaning), and 1,500 *Remembering the Traditional Hanzi 1* character cards interleaved in order | `Spoonfed_Chinese_Enhanced_Listening_Reading_Hanzi.apkg` (108 MB) |
 
-Get them from the [latest release](../../releases/latest) and import with *File → Import* (Anki 2.1.50+, AnkiMobile, AnkiDroid).
+Get it from the [latest release](../../releases/latest) and import with *File → Import* (Anki 2.1.50+, AnkiMobile, AnkiDroid).
 
 **Keep the bundled options preset** (*gather: lowest position*, *sort: order gathered*). The order is the point of the deck.
 
-- **Audio**: you want to understand spoken Chinese first.
-- **Listening + Reading + Hanzi**: you want to read as well. The first days are mostly character cards, then sentences take over.
 
 ---
 
@@ -42,15 +39,11 @@ Rendered from the built decks. Tone colours: 1st red, 2nd orange, 3rd green, 4th
 <table>
 <tr>
 <td valign="top" align="center"><img src="docs/images/card-listening-front.png" alt="Listening card front" width="360"><br><sub><b>Listening front.</b> Audio only. You hear the sentence and work out what it means.</sub></td>
-<td valign="top" align="center"><img src="docs/images/card-back-grammar-note.png" alt="Back of a card with a grammar note" width="360"><br><sub><b>Back, new grammar.</b> Tone-coloured Hanzi and pinyin, word glosses, a grammar note with a formula, and a Chinese Grammar Wiki link.</sub></td>
+<td valign="top" align="center"><img src="docs/images/card-back-dark-ruby-sandhi.png" alt="Dark-mode back of a grammar card" width="360"><br><sub><b>Back, new grammar (dark mode).</b> Tone-coloured Hanzi and pinyin with a sandhi underline on 我 and 很, and ruby pinyin over the Chinese in the grammar note.</sub></td>
 </tr>
 <tr>
 <td valign="top" align="center"><img src="docs/images/card-back-new-word.png" alt="Back of a card introducing a new word" width="360"><br><sub><b>Back, new word.</b> A single new word gets a Phrase and Meaning, with the sentence's key word as the headword.</sub></td>
-<td valign="top" align="center"><img src="docs/images/card-reading-front.png" alt="Reading card front" width="360"><br><sub><b>Reading front</b> (Hanzi edition). Hanzi only: read it, then check sound and meaning.</sub></td>
-</tr>
-<tr>
-<td valign="top" align="center"><img src="docs/images/card-back-dark-sandhi.png" alt="Dark-mode card back with sandhi underlines" width="360"><br><sub><b>Dark mode, with tone change.</b> The underline shows the tone you actually hear (here 我 and 很, both third tone before another third tone).</sub></td>
-<td valign="top" align="center"><img src="docs/images/card-hanzi-character.png" alt="Remembering the Hanzi character card" width="360"><br><sub><b>Character card</b> (Hanzi edition). Remembering the Hanzi mnemonic, with the first sentence that uses the character.</sub></td>
+<td valign="top" align="center"><img src="docs/images/card-back-late-grammar.png" alt="Back of a later grammar card" width="360"><br><sub><b>Back, later card</b> (around sentence 3,850). Glossed words with their parts, a grammar note and ruby pinyin throughout.</sub></td>
 </tr>
 </table>
 
@@ -58,7 +51,7 @@ Rendered from the built decks. Tone colours: 1st red, 2nd orange, 3rd green, 4th
 
 ## What you'll know, and when
 
-Positions count **sentences**, not Anki cards. In the Hanzi edition each sentence has two cards, plus the character cards.
+Positions count **sentences**. The deck has one card per sentence.
 
 | After sentence | Words met | Characters | HSK 1–3 words | HSK 4 words | Top 1,000 words | Top 2,000 words | Running-text coverage | Grammar points explained |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -78,13 +71,13 @@ These count words you've *met*, not words you've mastered.
 
 ### How long does it take?
 
-| New per day | Audio deck | Hanzi deck |
-|---:|---:|---:|
-| 10 | ~29 months | ~5 years |
-| 20 | ~15 months | ~31 months |
-| 30 | ~10 months | ~21 months |
+| New per day | Audio deck |
+|---:|---:|
+| 10 | ~29 months |
+| 20 | ~15 months |
+| 30 | ~10 months |
 
-For example, 30 new cards a day in the Hanzi deck for six months covers about 2,600 sentences and 1,000 characters: roughly 2,000 words, and HSK 1, 2 and 3 at about 80%, 60% and 40%.
+For example, 30 new cards a day for six months covers about 5,400 sentences. By the table above, that is essentially all of HSK 1–3.
 
 ---
 
@@ -98,7 +91,6 @@ For example, 30 new cards a day in the Hanzi deck for six months covers about 2,
 | `MainDefinition` | Translation and notes |
 | `PinyinColor` | Tone-coloured pinyin with sandhi underlines |
 | `Hanzi`, `Pinyin`, `English` | Plain text versions |
-| `Keywords` | RTH keyword chips (Hanzi deck) |
 | `MiscInfo` | Notes on fixes and the source |
 | `FreqSort` | wordfreq rank of the key word |
 | `EnglishSpoonfed` | The original Spoonfed translation |
@@ -109,7 +101,6 @@ Tags:
 - `tierF` / `tierS`: how much explanation the card has.
 - `added` with `inject` or `travel`: added sentences.
 - `fixed`, `tts`, `errata`: corrected cards.
-- `rth`: character cards.
 
 ---
 
@@ -120,7 +111,7 @@ Tags:
 - **Pinyin word spacing** in the original sentences is inconsistent (`xuésheng` vs `xuéshēng`). Readings were corrected; spacing mostly wasn't.
 - **Colour only:** the tone-change underline uses colour to show the tone you hear.
 - **Tested in a browser preview only:** the cards have not been checked in Anki desktop, AnkiMobile or AnkiDroid. Please report display problems.
-- **Rights.** The sentences and native recordings come from Spoonfed Chinese. The character mnemonics come from James Heisig's *Remembering the Hanzi* via the community AnkiWeb deck, and are copyrighted. This project redistributes material that was already freely shared on AnkiWeb, with credit. If you hold rights and object, open an issue and it will be removed.
+- **Rights.** The sentences and native recordings come from Spoonfed Chinese. The withdrawn Hanzi edition's character mnemonics came from James Heisig's *Remembering the Hanzi* via the community AnkiWeb deck, and are copyrighted. This project redistributes material that was already freely shared on AnkiWeb, with credit. If you hold rights and object, open an issue and it will be removed.
 
 ---
 
@@ -131,7 +122,7 @@ Tags:
 - **Lapis Chinese** by caocaochan ([GitHub](https://github.com/caocaochan/LapisChinese)), based on **Lapis** by Ruri, kuri and itokatsu ([GitHub](https://github.com/donkuri/lapis)): the card design (GPL-3.0). This deck's templates are a modified fork; see [PROCESS.md](PROCESS.md#9-card-design-lapis-fork).
 - **Tclack88**: [errata list](https://github.com/Tclack88/misc-analysis/blob/main/mandarin_frequency_analysis/chinese_anki_backup/spoonfed_chinese_deck_corrections.txt).
 - **AllSet Learning**: the [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/), linked from the notes.
-- The **Remembering the Hanzi** community deck ([AnkiWeb](https://ankiweb.net/shared/info/1194509647)), and **Make Me a Hanzi** (skishore).
+- The withdrawn Hanzi edition (see [PROCESS.md](PROCESS.md#12-hanzi-edition-withdrawn-being-reworked)) used the **Remembering the Hanzi** community deck ([AnkiWeb](https://ankiweb.net/shared/info/1194509647)) and **Make Me a Hanzi** (skishore).
 - **Kaishi 1.5k** ([donkuri/kaishi](https://github.com/donkuri/kaishi)): the model for this repository.
 - **Tools:** wordfreq, jieba, pypinyin, the HSK 3.0 word lists, Microsoft Edge neural voices, ffmpeg, and the `anki` Python package.
 - **Models:** Anthropic's Claude (Opus running the pipeline, Haiku writing, Sonnet checking), with an independent review by OpenAI GPT 6.2.

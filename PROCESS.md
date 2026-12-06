@@ -19,8 +19,8 @@ Everything a model produced went through deterministic checks in Python before r
 | [Original Spoonfed deck](https://ankiweb.net/shared/info/1307319045) | 2,666 recordings missing from the formatted upload |
 | [Tclack88's errata](https://github.com/Tclack88/misc-analysis/blob/main/mandarin_frequency_analysis/chinese_anki_backup/spoonfed_chinese_deck_corrections.txt) | Known errors in the original deck |
 | [Jlab's beginner course](https://ankiweb.net/shared/info/1356809190) | Model for the back of the card. It was analysed card by card (prompt in `docs/prompts.md`). |
-| [Remembering the Hanzi 1](https://ankiweb.net/shared/info/1194509647) | 1,500 character cards (Hanzi edition) |
-| [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) | Character decompositions, for ordering components |
+| [Remembering the Hanzi 1](https://ankiweb.net/shared/info/1194509647) | 1,500 character cards (withdrawn Hanzi edition) |
+| [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) | Character decompositions, for ordering components (withdrawn Hanzi edition) |
 | HSK 3.0 word lists, [wordfreq](https://github.com/rspeer/wordfreq) | Coverage targets and frequency ranks |
 | [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) | "Learn more" links (linked, not copied) |
 | [Lapis Chinese](https://github.com/caocaochan/LapisChinese) v1.0.8 | Card design (GPL-3.0) |
@@ -147,6 +147,7 @@ By the end, 91 of the 95 grammar points have been explained, 89 of them twice. T
 **Rendering.**
 - Glossed words are tone-coloured from the sentence's own alignment.
 - Words implied but not said in Chinese are shown in [brackets] in a lighter weight.
+- Chinese inside notes gets ruby pinyin from the sentence's own pinyin, or pypinyin when the word isn't in the sentence.
 
 ## 7. Quality assurance
 
@@ -178,7 +179,6 @@ By the end, 91 of the 95 grammar points have been explained, 89 of them twice. T
 
 The finished deck went to a model from a different vendor, to avoid one model family grading its own work. It received:
 - 80 random notes;
-- 5 character notes;
 - the templates;
 - a rendered card;
 - the description.
@@ -224,10 +224,9 @@ The finished deck went to a model from a different vendor, to avoid one model fa
 - simplified/traditional conversion through OpenCC.
 
 **Changes** ([`scripts/templates.py`](scripts/templates.py)):
-- a *Listening* front with audio only, and in the Hanzi edition a *Reading* front with plain Hanzi;
+- a *Listening* front with audio only;
 - on the back:
   - the sentence pinyin, with sandhi underlines;
-  - RTH keyword chips;
   - a tone legend;
 - tone colours switched to this deck's palette;
 - the remarks in Lapis' definition panel;
@@ -243,7 +242,7 @@ All of these templates are GPL-3.0.
 
 ## 10. Build and verification
 
-**Build.** [`scripts/build.py`](scripts/build.py) builds each deck with the official `anki` Python package:
+**Build.** [`scripts/build.py`](scripts/build.py) builds the deck with the official `anki` Python package:
 - note types;
 - an options preset (*gather: lowest position*, *sort: order gathered*);
 - card positions in the exact order;
@@ -256,7 +255,7 @@ All of these templates are GPL-3.0.
 - that all audio is `.ogg`;
 - the first cards in order.
 
-Both decks pass with 0 missing media.
+The deck passes with 0 missing media.
 
 ## 11. Coverage measurement
 
@@ -266,3 +265,15 @@ Measured on the final order ([README table](README.md#what-youll-know-and-when))
 - **Text coverage:** the share of wordfreq's Chinese frequency mass (top 50,000 words) covered by words seen.
 
 These are upper-bound "you've met it" numbers, not "you've mastered it" numbers.
+
+---
+
+## 12. Hanzi edition (withdrawn, being reworked)
+
+**Withdrawn** because its *Remembering the Hanzi* ordering does not teach components first: 你, for example, came before the 亻 "person" component was introduced. It is being reworked to teach components first, in the style of jpdb's kanji system.
+
+What was built:
+- 1,500 *Remembering the Traditional Hanzi 1* character cards, each placed just before the first sentence that uses its character;
+- Make Me a Hanzi decompositions, used to order components;
+- a *Reading* card per sentence (plain Hanzi, then sound and meaning), so each sentence had two cards: 19,084 cards in total;
+- RTH keyword chips on the sentence back.
