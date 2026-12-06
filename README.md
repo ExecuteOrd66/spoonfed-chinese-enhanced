@@ -1,6 +1,8 @@
-# Spoonfed Chinese Enhanced
+# Spoonfed Chinese Anki Deck (Enhanced)
 
 A rebuilt version of the **Spoonfed Chinese** sentence deck for Anki, for learning Mandarin by listening. Every card starts with native audio only. You hear a short sentence, work out what it means, then check the back.
+
+> If this restored deck saved you time, consider giving the repo a ⭐ on GitHub so other learners can find it!
 
 <p align="center"><img src="docs/images/hero.png" alt="A listening card front, then its back with glosses, a grammar note and a Learn more link" width="760"></p>
 
@@ -20,7 +22,7 @@ What's new compared with the original:
 
 ---
 
-## Download
+## Download the Spoonfed Chinese Anki Deck (.apkg)
 
 | Deck | Cards | What you study | File |
 |---|---:|---|---|
@@ -50,7 +52,18 @@ Rendered from the built decks. Tone colours: 1st red, 2nd orange, 3rd green, 4th
 
 ---
 
-## What you'll know, and when
+## Spoonfed Chinese Missing Audio Fix
+
+The popular formatted Spoonfed Chinese upload is missing ~2,700 recordings. This rebuild restores **2,666 missing native recordings** from the original Spoonfed deck, replaces cut-off or mismatched clips with neural TTS (keeping the original in `AudioOriginal`), and transcodes everything to compact Opus audio.
+
+---
+
+## HSK 1–3 Vocabulary & Tone Sandhi Support
+
+- **Tone colours with sandhi underlines:** Characters and pinyin are coloured by dictionary tone, while coloured underlines show the spoken tone when 3-3, 一, or 不 sandhi applies.
+- **Full HSK 1–3 coverage:** **1,458 added sentences** (including 80 early travel phrases) ensure 99% of HSK 1–3 vocabulary is met by sentence 5,000 and 100% by the end of the deck.
+
+### What you'll know, and when
 
 Positions count **sentences**. The deck has one card per sentence.
 
