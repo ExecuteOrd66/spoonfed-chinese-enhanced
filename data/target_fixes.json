@@ -1,0 +1,678 @@
+{
+ "279": {
+  "W": [
+   [
+    "小学生",
+    "primary school student; schoolchild"
+   ]
+  ],
+  "T": "He's a primary school student.",
+  "tier": "S"
+ },
+ "316": {
+  "W": [
+   [
+    "半天",
+    "half of the day; a long time"
+   ]
+  ],
+  "T": "I read for quite a while.",
+  "G": "V + 了 + duration + object: the time span comes after the verb, before the object. 看了半天书 = read for a long while. Formula: V + 了 + duration + N.",
+  "tier": "F"
+ },
+ "476": {
+  "W": [
+   [
+    "一下儿",
+    "erhua variant of 一下; one time; once"
+   ],
+   [
+    "儿",
+    "(suffix; retroflex)"
+   ]
+  ],
+  "T": "Let me have a look.",
+  "tier": "S"
+ },
+ "499": {
+  "W": [
+   [
+    "话",
+    "words; what someone says (我说的 \"that I said\" describes 话)"
+   ]
+  ],
+  "T": "Nobody believed what I said.",
+  "tier": "S"
+ },
+ "594": {
+  "W": [
+   [
+    "请坐",
+    "please, have a seat"
+   ]
+  ],
+  "T": "The teacher said, “Please sit down.”",
+  "tier": "S"
+ },
+ "627": {
+  "W": [
+   [
+    "不对",
+    "incorrect; wrong"
+   ]
+  ],
+  "T": "What you said isn't right.",
+  "tier": "S"
+ },
+ "855": {
+  "W": [
+   [
+    "才能",
+    "talent; ability"
+   ]
+  ],
+  "T": "He has musical talent.",
+  "tier": "S"
+ },
+ "861": {
+  "W": [
+   [
+    "周年",
+    "anniversary; annual"
+   ]
+  ],
+  "T": "Today is the school's tenth anniversary.",
+  "tier": "S"
+ },
+ "879": {
+  "W": [
+   [
+    "咱",
+    "variant of 咱"
+   ]
+  ],
+  "T": "We are good friends.",
+  "tier": "S"
+ },
+ "1113": {
+  "W": [
+   [
+    "分钟",
+    "minute"
+   ]
+  ],
+  "T": "It takes twenty minutes from here to the school.",
+  "tier": "S"
+ },
+ "1188": {
+  "W": [
+   [
+    "年代",
+    "a decade of a century ; age"
+   ]
+  ],
+  "T": "My dad was a student in the 1980s.",
+  "tier": "S"
+ },
+ "1230": {
+  "W": [
+   [
+    "青少年",
+    "adolescent; youth"
+   ]
+  ],
+  "T": "This movie is made for teenagers to watch.",
+  "tier": "S"
+ },
+ "1248": {
+  "W": [
+   [
+    "节目",
+    "program; item"
+   ]
+  ],
+  "T": "I like watching TV programs.",
+  "tier": "S"
+ },
+ "1419": {
+  "W": [
+   [
+    "一点儿",
+    "erhua variant of 一点; a bit; a little bit"
+   ]
+  ],
+  "T": "I want to drink a little water.",
+  "tier": "S"
+ },
+ "1422": {
+  "W": [
+   [
+    "有一点儿",
+    "a bit; a little"
+   ]
+  ],
+  "T": "I'm a little tired.",
+  "tier": "S"
+ },
+ "1527": {
+  "W": [
+   [
+    "全年",
+    "the whole year; all year long"
+   ]
+  ],
+  "T": "He works all year round.",
+  "tier": "S"
+ },
+ "1641": {
+  "W": [
+   [
+    "一点点",
+    "a little bit"
+   ]
+  ],
+  "T": "I only ate a little bit.",
+  "tier": "S"
+ },
+ "1674": {
+  "W": [
+   [
+    "一半",
+    "half"
+   ]
+  ],
+  "T": "Half of our class are girls.",
+  "tier": "S"
+ },
+ "1716": {
+  "W": [
+   [
+    "笑话儿",
+    "Joke"
+   ],
+   [
+    "笑话",
+    "joke"
+   ]
+  ],
+  "T": "He told a joke.",
+  "tier": "S"
+ },
+ "1890": {
+  "W": [
+   [
+    "球场",
+    "stadium; sports ground"
+   ]
+  ],
+  "T": "There are many people on the court.",
+  "tier": "S"
+ },
+ "2049": {
+  "W": [
+   [
+    "老是",
+    "always"
+   ]
+  ],
+  "T": "My mom is always scolding me.",
+  "tier": "S"
+ },
+ "2085": {
+  "W": [
+   [
+    "中年",
+    "middle age"
+   ]
+  ],
+  "T": "His father is middle-aged.",
+  "tier": "S"
+ },
+ "2136": {
+  "W": [
+   [
+    "不大",
+    "not very; not too"
+   ]
+  ],
+  "T": "This room isn't big.",
+  "tier": "S"
+ },
+ "2193": {
+  "W": [
+   [
+    "银行卡",
+    "bank card; ATM card"
+   ]
+  ],
+  "T": "Please give me your bank card.",
+  "tier": "S"
+ },
+ "2514": {
+  "W": [
+   [
+    "西医",
+    "Western medicine; a doctor trained in Western medicine"
+   ]
+  ],
+  "T": "My mom is going to see a Western-medicine doctor.",
+  "tier": "S"
+ },
+ "2658": {
+  "W": [
+   [
+    "不一会儿",
+    "Take a short while"
+   ]
+  ],
+  "T": "Before long, he came back.",
+  "tier": "S"
+ },
+ "2670": {
+  "W": [
+   [
+    "多云",
+    "cloudy"
+   ]
+  ],
+  "T": "It's cloudy today.",
+  "tier": "S"
+ },
+ "2763": {
+  "W": [
+   [
+    "那时候",
+    "at that time"
+   ]
+  ],
+  "T": "There were no mobile phones back then.",
+  "tier": "S"
+ },
+ "2796": {
+  "W": [
+   [
+    "挺好",
+    "very good"
+   ]
+  ],
+  "T": "He's been pretty good lately.",
+  "tier": "S"
+ },
+ "2856": {
+  "W": [
+   [
+    "半年",
+    "half a year"
+   ]
+  ],
+  "T": "He lived in Beijing for half a year.",
+  "tier": "S"
+ },
+ "2973": {
+  "W": [
+   [
+    "多久",
+    "how long?; a long time"
+   ]
+  ],
+  "T": "How long does it take from here to school?",
+  "tier": "S"
+ },
+ "3084": {
+  "W": [
+   [
+    "请进",
+    "\"please come in\""
+   ]
+  ],
+  "T": "Teacher, please come in.",
+  "tier": "S"
+ },
+ "3217": {
+  "W": [
+   [
+    "累坏",
+    "worn out; exhausted (坏 after 累 intensifies: \"tired to breaking point\")"
+   ]
+  ],
+  "T": "He was nearly exhausted.",
+  "N": "累坏了 is much stronger than 累了: completely worn out.",
+  "tier": "S"
+ },
+ "3237": {
+  "W": [
+   [
+    "整天",
+    "all day long; whole day"
+   ]
+  ],
+  "T": "I'm busy all day long.",
+  "tier": "S"
+ },
+ "3285": {
+  "W": [
+   [
+    "半夜",
+    "midnight; in the middle of the night"
+   ]
+  ],
+  "T": "I drink water in the middle of the night.",
+  "tier": "S"
+ },
+ "3402": {
+  "W": [
+   [
+    "基本上",
+    "basically; on the whole"
+   ]
+  ],
+  "T": "Basically, I can do it.",
+  "tier": "S"
+ },
+ "3489": {
+  "W": [
+   [
+    "下去",
+    "to go down; to descend"
+   ]
+  ],
+  "T": "Go on, I'm listening.",
+  "tier": "S"
+ },
+ "3504": {
+  "W": [
+   [
+    "另一方面",
+    "on the other hand (pairs with 一方面 \"on the one hand\")"
+   ]
+  ],
+  "T": "On the one hand he's smart; on the other, he works very hard.",
+  "tier": "S"
+ },
+ "3519": {
+  "W": [
+   [
+    "有的",
+    "some ; some"
+   ]
+  ],
+  "T": "Some people like drinking tea.",
+  "tier": "S"
+ },
+ "3579": {
+  "W": [
+   [
+    "一方面",
+    "on the one hand"
+   ]
+  ],
+  "T": "On the one hand I want to go, on the other hand I don't have the time.",
+  "tier": "S"
+ },
+ "3765": {
+  "W": [
+   [
+    "不客气",
+    "you're welcome; don't mention it"
+   ]
+  ],
+  "T": "He said thank you, and I said \"You're welcome.\"",
+  "tier": "S"
+ },
+ "3900": {
+  "W": [
+   [
+    "直播",
+    "live broadcast; to broadcast live"
+   ],
+   [
+    "足球",
+    "soccer; football (足 foot + 球 ball)"
+   ]
+  ],
+  "T": "There's a live broadcast of a soccer match tonight.",
+  "tier": "S"
+ },
+ "4017": {
+  "W": [
+   [
+    "放到",
+    "Put in"
+   ]
+  ],
+  "T": "Put the cup here.",
+  "tier": "S"
+ },
+ "4041": {
+  "W": [
+   [
+    "一生",
+    "all one's life; throughout one's life"
+   ]
+  ],
+  "T": "I want to be a teacher all my life.",
+  "tier": "S"
+ },
+ "4078": {
+  "W": [
+   [
+    "老太太",
+    "elderly lady ; esteemed mother"
+   ]
+  ],
+  "T": "Who is that old lady?",
+  "tier": "S"
+ },
+ "4233": {
+  "W": [
+   [
+    "表格",
+    "form; table"
+   ]
+  ],
+  "T": "Please fill in the form.",
+  "tier": "S"
+ },
+ "4287": {
+  "W": [
+   [
+    "预报",
+    "forecast"
+   ]
+  ],
+  "T": "The weather forecast says it will rain today.",
+  "tier": "S"
+ },
+ "4323": {
+  "W": [
+   [
+    "多数",
+    "majority; most"
+   ]
+  ],
+  "T": "Most of the students in the class can speak Chinese.",
+  "tier": "S"
+ },
+ "4355": {
+  "W": [
+   [
+    "少年",
+    "early youth; youngster"
+   ]
+  ],
+  "T": "That boy is very tall.",
+  "tier": "S"
+ },
+ "4571": {
+  "W": [
+   [
+    "玫瑰",
+    "rose"
+   ]
+  ],
+  "T": "She's holding a rose in her hand.",
+  "tier": "S"
+ },
+ "4599": {
+  "W": [
+   [
+    "红茶",
+    "black tea"
+   ]
+  ],
+  "T": "I like drinking black tea.",
+  "tier": "S"
+ },
+ "4631": {
+  "W": [
+   [
+    "老年",
+    "elderly; old age"
+   ]
+  ],
+  "T": "My grandpa is an elderly person.",
+  "tier": "S"
+ },
+ "4642": {
+  "W": [
+   [
+    "后年",
+    "the year after next"
+   ]
+  ],
+  "T": "Are you coming the year after next?",
+  "tier": "S"
+ },
+ "4666": {
+  "W": [
+   [
+    "有空儿",
+    "available"
+   ]
+  ],
+  "T": "Are you free tomorrow?",
+  "tier": "S"
+ },
+ "4696": {
+  "W": [
+   [
+    "能不能",
+    "Can you"
+   ]
+  ],
+  "T": "Can you help me?",
+  "tier": "S"
+ },
+ "4764": {
+  "W": [
+   [
+    "零下",
+    "below zero"
+   ]
+  ],
+  "T": "In winter nights it's often below zero.",
+  "tier": "S"
+ },
+ "4864": {
+  "W": [
+   [
+    "少数",
+    "small number; few"
+   ]
+  ],
+  "T": "A few people disagree.",
+  "tier": "S"
+ },
+ "5057": {
+  "W": [
+   [
+    "报到",
+    "to report for duty; to check in"
+   ]
+  ],
+  "T": "Have you checked in?",
+  "tier": "S"
+ },
+ "5097": {
+  "W": [
+   [
+    "不用",
+    "need not"
+   ]
+  ],
+  "T": "You're welcome.",
+  "G": "不用 = \"no need to\": 不用 + verb. 不用谢 is literally \"no need to thank,\" the usual reply to thanks.",
+  "tier": "F"
+ },
+ "5129": {
+  "W": [
+   [
+    "有一些",
+    "somewhat; rather"
+   ]
+  ],
+  "T": "I have some money.",
+  "tier": "S"
+ },
+ "5146": {
+  "W": [
+   [
+    "不一定",
+    "not necessarily; maybe"
+   ]
+  ],
+  "T": "He may not come.",
+  "tier": "S"
+ },
+ "6397": {
+  "W": [
+   [
+    "伯父",
+    "uncle (specifically: father's older brother)"
+   ]
+  ],
+  "T": "My uncle taught me to swim.",
+  "tier": "S"
+ },
+ "7214": {
+  "W": [
+   [
+    "上去",
+    "to go up"
+   ]
+  ],
+  "T": "He went up.",
+  "tier": "S"
+ },
+ "7370": {
+  "W": [
+   [
+    "第二",
+    "second; number two"
+   ]
+  ],
+  "T": "I'm the second one.",
+  "tier": "S"
+ },
+ "7820": {
+  "W": [
+   [
+    "页",
+    "head"
+   ]
+  ],
+  "T": "This book has one hundred pages.",
+  "tier": "S"
+ },
+ "8367": {
+  "W": [
+   [
+    "晴间多云",
+    "sunny with cloudy periods (晴 sunny + 间 between + 多云 cloudy)"
+   ]
+  ],
+  "T": "According to the forecast, today will be sunny with intervals of cloud.",
+  "tier": "S",
+  "N": "根据…显示 is common in everyday speech, though style guides prefer 根据天气预报… or 天气预报显示…"
+ }
+}

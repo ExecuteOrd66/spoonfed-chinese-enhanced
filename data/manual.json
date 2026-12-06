@@ -1,0 +1,71 @@
+{
+ "skip": [
+  "3514"
+ ],
+ "T": {
+  "390": "Do you need something from me?",
+  "910": "I couldn't be more tired.",
+  "1074": "He works in his home country.",
+  "1173": "My family is back in my home country.",
+  "6214": "Xiao Li thoroughly collected the homework materials.",
+  "6835": "He is painting.",
+  "7188": "Don't stall for time!",
+  "7403": "She is lying face down in the grass."
+ },
+ "W": {
+  "1918": [
+   [
+    "就",
+    "already; as early as (stresses how long ago)"
+   ],
+   [
+    "学过",
+    "have studied (学 study + 过 experience)"
+   ]
+  ],
+  "7193": [
+   [
+    "自由女神像",
+    "Statue of Liberty (自由 liberty + 女神 goddess + 像 statue)"
+   ],
+   [
+    "标志",
+    "symbol (标 mark + 志 sign)"
+   ]
+  ],
+  "5577": [
+   [
+    "正",
+    "just; right now (正准备 = be just getting ready to)"
+   ]
+  ],
+  "7058": [
+   [
+    "不祥",
+    "ominous; inauspicious (不 not + 祥 auspicious)"
+   ]
+  ],
+  "3826": [
+   [
+    "更改",
+    "to change; to alter"
+   ],
+   [
+    "计划表",
+    "schedule; plan (计划 plan + 表 table)"
+   ]
+  ]
+ },
+ "G": {
+  "980": "对 + person + N means \"toward someone\": 我对他的态度 = my attitude toward him. Formula: A 对 B 的 + N = A's N toward B.",
+  "62": "A不A question: 是不是 + noun phrase asks \"is it or isn't it?\" 这是不是你的书？ = Is this your book? Formula: S + 是不是 + N.",
+  "330": "以前 = \"in the past/before\"; it goes before the verb phrase. 以前在我们公司工作 = used to work at our company. Formula: 以前 + V.",
+  "1138": "V + 得 + adj complement: 起得晚 = gets up late (起 + 得 + 晚). Formula: S + V + 得 + adj.",
+  "3513": "或者 links options in statements: 我喝茶或者喝水 = I drink tea or water. In questions the standard choice is 还是: 你喝茶还是喝水？ Using 或者 in a question, as here, is colloquial and best avoided."
+ },
+ "N": {
+  "7075": "A Chinese rendering of Churchill's famous line about democracy.",
+  "2066": "彻底 means thoroughly or completely; 解决 means to solve.",
+  "3268": "跟随 is a more formal \"to follow\" (a person); 跟着 is the everyday word."
+ }
+}

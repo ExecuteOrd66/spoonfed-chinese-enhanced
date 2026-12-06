@@ -1,0 +1,80 @@
+请问，洗手间在哪儿？|Qǐngwèn, xǐshǒujiān zài nǎr?|Excuse me, where's the restroom?
+请问，地铁站怎么走？|Qǐngwèn, dìtiězhàn zěnme zǒu?|Excuse me, how do I get to the subway station?
+一直往前走。|Yìzhí wǎng qián zǒu.|Go straight ahead.
+到了路口往左拐。|Dào le lùkǒu wǎng zuǒ guǎi.|Turn left at the intersection.
+在第二个路口往右拐。|Zài dì-èr ge lùkǒu wǎng yòu guǎi.|Turn right at the second intersection.
+离这儿远吗？|Lí zhèr yuǎn ma?|Is it far from here?
+走路要多长时间？|Zǒulù yào duō cháng shíjiān?|How long does it take on foot?
+就在前面。|Jiù zài qiánmiàn.|It's just ahead.
+在马路对面。|Zài mǎlù duìmiàn.|It's across the street.
+你能在地图上指给我看吗？|Nǐ néng zài dìtú shang zhǐ gěi wǒ kàn ma?|Can you show me on the map?
+我迷路了。|Wǒ mílù le.|I'm lost.
+这是什么地方？|Zhè shì shénme dìfang?|What is this place?
+附近有酒店吗？|Fùjìn yǒu jiǔdiàn ma?|Is there a hotel nearby?
+附近有没有银行？|Fùjìn yǒu méiyǒu yínháng?|Is there a bank nearby?
+师傅，去这个地址。|Shīfu, qù zhège dìzhǐ.|Driver, please go to this address.
+师傅，在这儿停一下。|Shīfu, zài zhèr tíng yíxià.|Driver, please stop here.
+到机场要多少钱？|Dào jīchǎng yào duōshao qián?|How much is it to the airport?
+请打表。|Qǐng dǎ biǎo.|Please use the meter.
+这路公交车去火车站吗？|Zhè lù gōngjiāochē qù huǒchēzhàn ma?|Does this bus go to the train station?
+在哪儿换车？|Zài nǎr huàn chē?|Where do I change trains?
+下一站是哪儿？|Xià yí zhàn shì nǎr?|What's the next stop?
+我要下车。|Wǒ yào xià chē.|I want to get off.
+一张去上海的票。|Yì zhāng qù Shànghǎi de piào.|One ticket to Shanghai.
+火车几点开？|Huǒchē jǐ diǎn kāi?|What time does the train leave?
+请问，几号站台？|Qǐngwèn, jǐ hào zhàntái?|Excuse me, which platform?
+我想订一个房间。|Wǒ xiǎng dìng yí ge fángjiān.|I'd like to book a room.
+我有预订。|Wǒ yǒu yùdìng.|I have a reservation.
+一个晚上多少钱？|Yí ge wǎnshang duōshao qián?|How much is it per night?
+几点退房？|Jǐ diǎn tuìfáng?|What time is check-out?
+有无线网吗？|Yǒu wúxiànwǎng ma?|Is there Wi-Fi?
+无线网密码是多少？|Wúxiànwǎng mìmǎ shì duōshao?|What's the Wi-Fi password?
+可以帮我们拍张照吗？|Kěyǐ bāng wǒmen pāi zhāng zhào ma?|Could you take a photo of us?
+这个多少钱？|Zhège duōshao qián?|How much is this?
+太贵了，便宜一点吧。|Tài guì le, piányi yìdiǎn ba.|That's too expensive, make it a bit cheaper.
+可以刷卡吗？|Kěyǐ shuā kǎ ma?|Can I pay by card?
+可以用手机付吗？|Kěyǐ yòng shǒujī fù ma?|Can I pay with my phone?
+我只是看看。|Wǒ zhǐshì kànkan.|I'm just looking.
+我要这个。|Wǒ yào zhège.|I'll take this one.
+有大一点的吗？|Yǒu dà yìdiǎn de ma?|Do you have a bigger one?
+服务员，点菜。|Fúwùyuán, diǎn cài.|Waiter, we'd like to order.
+有菜单吗？|Yǒu càidān ma?|Do you have a menu?
+有英文菜单吗？|Yǒu Yīngwén càidān ma?|Do you have an English menu?
+我们一共四个人。|Wǒmen yígòng sì ge rén.|There are four of us.
+你们有什么推荐的？|Nǐmen yǒu shénme tuījiàn de?|What do you recommend?
+我不吃辣的。|Wǒ bù chī là de.|I don't eat spicy food.
+不要放辣椒。|Bú yào fàng làjiāo.|No chili, please.
+我对花生过敏。|Wǒ duì huāshēng guòmǐn.|I'm allergic to peanuts.
+我吃素。|Wǒ chī sù.|I'm vegetarian.
+再来一瓶水。|Zài lái yì píng shuǐ.|Another bottle of water, please.
+买单。|Mǎidān.|The bill, please.
+可以打包吗？|Kěyǐ dǎbāo ma?|Can I get this to go?
+好吃！|Hǎochī!|Delicious!
+干杯！|Gānbēi!|Cheers!
+我不会说中文。|Wǒ bú huì shuō Zhōngwén.|I can't speak Chinese.
+我只会说一点儿中文。|Wǒ zhǐ huì shuō yìdiǎnr Zhōngwén.|I only speak a little Chinese.
+请说慢一点儿。|Qǐng shuō màn yìdiǎnr.|Please speak a bit more slowly.
+请再说一遍。|Qǐng zài shuō yí biàn.|Please say that again.
+你会说英语吗？|Nǐ huì shuō Yīngyǔ ma?|Do you speak English?
+我听不懂。|Wǒ tīng bu dǒng.|I don't understand.
+这个用中文怎么说？|Zhège yòng Zhōngwén zěnme shuō?|How do you say this in Chinese?
+请写下来。|Qǐng xiě xiàlai.|Please write it down.
+没关系。|Méi guānxi.|It doesn't matter.
+不好意思。|Bù hǎoyìsi.|Sorry. / Excuse me.
+麻烦你了。|Máfan nǐ le.|Sorry to trouble you.
+没问题。|Méi wèntí.|No problem.
+我们是游客。|Wǒmen shì yóukè.|We're tourists.
+我是外国人。|Wǒ shì wàiguórén.|I'm a foreigner.
+救命！|Jiùmìng!|Help!
+请帮帮我。|Qǐng bāngbang wǒ.|Please help me.
+我的护照丢了。|Wǒ de hùzhào diū le.|I've lost my passport.
+我不舒服。|Wǒ bù shūfu.|I don't feel well.
+最近的医院在哪儿？|Zuìjìn de yīyuàn zài nǎr?|Where's the nearest hospital?
+请叫救护车。|Qǐng jiào jiùhùchē.|Please call an ambulance.
+附近有药店吗？|Fùjìn yǒu yàodiàn ma?|Is there a pharmacy nearby?
+我的手机没电了。|Wǒ de shǒujī méi diàn le.|My phone's battery is dead.
+哪里可以充电？|Nǎlǐ kěyǐ chōngdiàn?|Where can I charge my phone?
+博物馆几点关门？|Bówùguǎn jǐ diǎn guānmén?|What time does the museum close?
+门票多少钱？|Ménpiào duōshao qián?|How much is the entrance ticket?
+这里可以拍照吗？|Zhèlǐ kěyǐ pāizhào ma?|Can I take photos here?
+我们在这儿见面吧。|Wǒmen zài zhèr jiànmiàn ba.|Let's meet here.

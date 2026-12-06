@@ -1,0 +1,5424 @@
+{
+"missing": [
+{
+"w": "半天",
+"lvl": 1,
+"first": null,
+"py": "bàn tiān",
+"en": "half of the day; a long time"
+},
+{
+"w": "杯子",
+"lvl": 1,
+"first": null,
+"py": "bēi zi",
+"en": "cup; glass"
+},
+{
+"w": "北边",
+"lvl": 1,
+"first": null,
+"py": "běi biān",
+"en": "north; north side"
+},
+{
+"w": "别的",
+"lvl": 1,
+"first": null,
+"py": "bié de",
+"en": "else; other"
+},
+{
+"w": "不对",
+"lvl": 1,
+"first": 5730,
+"py": "bù duì",
+"en": "incorrect; wrong"
+},
+{
+"w": "不客气",
+"lvl": 1,
+"first": null,
+"py": "bù kè qi",
+"en": "you're welcome; don't mention it"
+},
+{
+"w": "车票",
+"lvl": 1,
+"first": 6493,
+"py": "chē piào",
+"en": "ticket (for a bus or train)"
+},
+{
+"w": "打车",
+"lvl": 1,
+"first": null,
+"py": "dǎ chē",
+"en": "to take a taxi (in town); to hitch a lift"
+},
+{
+"w": "打球",
+"lvl": 1,
+"first": null,
+"py": "dǎ qiú",
+"en": "to play ball; to play with a ball"
+},
+{
+"w": "地点",
+"lvl": 1,
+"first": null,
+"py": "dì diǎn",
+"en": "place; site"
+},
+{
+"w": "电视机",
+"lvl": 1,
+"first": 5306,
+"py": "diàn shì jī",
+"en": "television set"
+},
+{
+"w": "东边",
+"lvl": 1,
+"first": null,
+"py": "dōng bian",
+"en": "east; east side"
+},
+{
+"w": "放假",
+"lvl": 1,
+"first": null,
+"py": "fàng jià",
+"en": "to have a holiday or vacation"
+},
+{
+"w": "关上",
+"lvl": 1,
+"first": null,
+"py": "guān shàng",
+"en": "to close (a door); to turn off (light, electrical equipment "
+},
+{
+"w": "好玩儿",
+"lvl": 1,
+"first": null,
+"py": "hǎo wán r",
+"en": "erhua variant of 好玩; amusing"
+},
+{
+"w": "后边",
+"lvl": 1,
+"first": null,
+"py": "hòu bian",
+"en": "the back; the rear; the last bit; behind; near the end; at t"
+},
+{
+"w": "回去",
+"lvl": 1,
+"first": null,
+"py": "huí qu",
+"en": "to return; to go back"
+},
+{
+"w": "教学楼",
+"lvl": 1,
+"first": null,
+"py": "jiào xué lóu",
+"en": "teaching block; school building"
+},
+{
+"w": "看病",
+"lvl": 1,
+"first": null,
+"py": "kàn bìng",
+"en": "to visit a doctor; to see a patient"
+},
+{
+"w": "课文",
+"lvl": 1,
+"first": 6352,
+"py": "kè wén",
+"en": "text"
+},
+{
+"w": "里边",
+"lvl": 1,
+"first": null,
+"py": "lǐ bian",
+"en": "inside"
+},
+{
+"w": "楼上",
+"lvl": 1,
+"first": null,
+"py": "lóu shàng",
+"en": "upstairs; (Internet slang) previous poster in a forum thread"
+},
+{
+"w": "楼下",
+"lvl": 1,
+"first": null,
+"py": "lóu xià",
+"en": "downstairs"
+},
+{
+"w": "没事儿",
+"lvl": 1,
+"first": null,
+"py": "méi shì r",
+"en": "to have spare time; free from work"
+},
+{
+"w": "门口",
+"lvl": 1,
+"first": null,
+"py": "mén kǒu",
+"en": "doorway; gate"
+},
+{
+"w": "面条儿",
+"lvl": 1,
+"first": null,
+"py": "miàn tiáo r",
+"en": "erhua variant of 面条; noodles"
+},
+{
+"w": "哪些",
+"lvl": 1,
+"first": null,
+"py": "nǎ xiē",
+"en": "which ones?; who?"
+},
+{
+"w": "那边",
+"lvl": 1,
+"first": null,
+"py": "nà bian",
+"en": "over there; yonder"
+},
+{
+"w": "前边",
+"lvl": 1,
+"first": null,
+"py": "qián bian",
+"en": "front; the front side"
+},
+{
+"w": "请进",
+"lvl": 1,
+"first": null,
+"py": "qǐng jìn",
+"en": "\"please come in\""
+},
+{
+"w": "日期",
+"lvl": 1,
+"first": 5801,
+"py": "rì qī",
+"en": "date"
+},
+{
+"w": "上边",
+"lvl": 1,
+"first": null,
+"py": "shàng bian",
+"en": "the top; above"
+},
+{
+"w": "上次",
+"lvl": 1,
+"first": 5283,
+"py": "shàng cì",
+"en": "last time"
+},
+{
+"w": "身上",
+"lvl": 1,
+"first": 5466,
+"py": "shēn shang",
+"en": "on the body; at hand"
+},
+{
+"w": "是不是",
+"lvl": 1,
+"first": 6702,
+"py": "shì bù shì",
+"en": "is or isn't; yes or no"
+},
+{
+"w": "听见",
+"lvl": 1,
+"first": null,
+"py": "tīng jiàn",
+"en": "to hear"
+},
+{
+"w": "听写",
+"lvl": 1,
+"first": null,
+"py": "tīng xiě",
+"en": "(of a pupil) to write down (in a dictation exercise); dictat"
+},
+{
+"w": "外边",
+"lvl": 1,
+"first": null,
+"py": "wài bian",
+"en": "outside; outer surface"
+},
+{
+"w": "网友",
+"lvl": 1,
+"first": null,
+"py": "wǎng yǒu",
+"en": "online friend; Internet user"
+},
+{
+"w": "西边",
+"lvl": 1,
+"first": null,
+"py": "xī biān",
+"en": "west; west side"
+},
+{
+"w": "下边",
+"lvl": 1,
+"first": null,
+"py": "xià bian",
+"en": "under; the underside"
+},
+{
+"w": "下次",
+"lvl": 1,
+"first": 5115,
+"py": "xià cì",
+"en": "next time"
+},
+{
+"w": "小学生",
+"lvl": 1,
+"first": null,
+"py": "xiǎo xué shēng",
+"en": "primary school student; schoolchild"
+},
+{
+"w": "星期日",
+"lvl": 1,
+"first": null,
+"py": "Xīng qī rì",
+"en": "Sunday"
+},
+{
+"w": "学院",
+"lvl": 1,
+"first": null,
+"py": "xué yuàn",
+"en": "college; educational institute"
+},
+{
+"w": "一半",
+"lvl": 1,
+"first": 6014,
+"py": "yī bàn",
+"en": "half"
+},
+{
+"w": "一边",
+"lvl": 1,
+"first": null,
+"py": "yī biān",
+"en": "one side; either side"
+},
+{
+"w": "右边",
+"lvl": 1,
+"first": 5425,
+"py": "yòu bian",
+"en": "right side; right, to the right"
+},
+{
+"w": "这边",
+"lvl": 1,
+"first": null,
+"py": "zhè biān",
+"en": "this side; here"
+},
+{
+"w": "中学生",
+"lvl": 1,
+"first": null,
+"py": "zhōng xué shēng",
+"en": "middle-school student; high school student"
+},
+{
+"w": "坐下",
+"lvl": 1,
+"first": null,
+"py": "zuò xia",
+"en": "to sit down"
+},
+{
+"w": "爱人",
+"lvl": 2,
+"first": null,
+"py": "ài ren",
+"en": "spouse (PRC); lover (non-PRC)"
+},
+{
+"w": "报名",
+"lvl": 2,
+"first": 5164,
+"py": "bào míng",
+"en": "to sign up; to enter one's name"
+},
+{
+"w": "比如",
+"lvl": 2,
+"first": null,
+"py": "bǐ rú",
+"en": "for example; for instance"
+},
+{
+"w": "比如说",
+"lvl": 2,
+"first": null,
+"py": "bǐ rú shuō",
+"en": "for example"
+},
+{
+"w": "笔记",
+"lvl": 2,
+"first": 5009,
+"py": "bǐ jì",
+"en": "to take down (in writing); notes"
+},
+{
+"w": "笔记本",
+"lvl": 2,
+"first": null,
+"py": "bǐ jì běn",
+"en": "notebook (stationery); notebook (computing)"
+},
+{
+"w": "变成",
+"lvl": 2,
+"first": 7319,
+"py": "biàn chéng",
+"en": "to change into; to turn into"
+},
+{
+"w": "不够",
+"lvl": 2,
+"first": null,
+"py": "bù gòu",
+"en": "not enough; insufficient"
+},
+{
+"w": "不好意思",
+"lvl": 2,
+"first": null,
+"py": "bù hǎo yì si",
+"en": "to feel embarrassed; to find it embarrassing"
+},
+{
+"w": "不满",
+"lvl": 2,
+"first": null,
+"py": "bù mǎn",
+"en": "resentful; discontented"
+},
+{
+"w": "不一定",
+"lvl": 2,
+"first": null,
+"py": "bù yī dìng",
+"en": "not necessarily; maybe"
+},
+{
+"w": "不一会儿",
+"lvl": 2,
+"first": null,
+"py": "bù yīhuǐr5",
+"en": "Take a short while"
+},
+{
+"w": "参观",
+"lvl": 2,
+"first": 5764,
+"py": "cān guān",
+"en": "to look around; to tour"
+},
+{
+"w": "常见",
+"lvl": 2,
+"first": null,
+"py": "cháng jiàn",
+"en": "commonly seen; common"
+},
+{
+"w": "车辆",
+"lvl": 2,
+"first": 5422,
+"py": "chē liàng",
+"en": "vehicle"
+},
+{
+"w": "出院",
+"lvl": 2,
+"first": null,
+"py": "chū yuàn",
+"en": "to leave hospital; to be discharged from hospital"
+},
+{
+"w": "出租",
+"lvl": 2,
+"first": null,
+"py": "chū zū",
+"en": "to rent"
+},
+{
+"w": "出租车",
+"lvl": 2,
+"first": null,
+"py": "chū zū chē",
+"en": "taxi; (Tw) rental car"
+},
+{
+"w": "词典",
+"lvl": 2,
+"first": 6450,
+"py": "cí diǎn",
+"en": "dictionary; also written 辞典"
+},
+{
+"w": "词语",
+"lvl": 2,
+"first": null,
+"py": "cí yǔ",
+"en": "word (general term including monosyllables through to short "
+},
+{
+"w": "打工",
+"lvl": 2,
+"first": null,
+"py": "dǎ gōng",
+"en": "to work a temporary or casual job; (of students) to have a j"
+},
+{
+"w": "大大",
+"lvl": 2,
+"first": null,
+"py": "dà dà",
+"en": "greatly; enormously"
+},
+{
+"w": "大海",
+"lvl": 2,
+"first": 6783,
+"py": "dà hǎi",
+"en": "sea; ocean"
+},
+{
+"w": "大门",
+"lvl": 2,
+"first": null,
+"py": "Dà mén",
+"en": "the Doors, US rock band"
+},
+{
+"w": "大小",
+"lvl": 2,
+"first": null,
+"py": "dà xiǎo",
+"en": "dimension; magnitude"
+},
+{
+"w": "单位",
+"lvl": 2,
+"first": null,
+"py": "dān wèi",
+"en": "unit (of measure); unit (group of people as a whole)"
+},
+{
+"w": "到处",
+"lvl": 2,
+"first": null,
+"py": "dào chù",
+"en": "everywhere"
+},
+{
+"w": "道理",
+"lvl": 2,
+"first": 6232,
+"py": "dào li",
+"en": "reason; argument"
+},
+{
+"w": "得出",
+"lvl": 2,
+"first": 6168,
+"py": "dé chū",
+"en": "to obtain (a result); to arrive at (a conclusion)"
+},
+{
+"w": "点头",
+"lvl": 2,
+"first": null,
+"py": "diǎn tóu",
+"en": "to nod"
+},
+{
+"w": "东南",
+"lvl": 2,
+"first": null,
+"py": "dōng nán",
+"en": "southeast"
+},
+{
+"w": "懂得",
+"lvl": 2,
+"first": null,
+"py": "dǒng de",
+"en": "to understand; to know; to comprehend"
+},
+{
+"w": "动物园",
+"lvl": 2,
+"first": 5173,
+"py": "dòng wù yuán",
+"en": "zoo"
+},
+{
+"w": "读音",
+"lvl": 2,
+"first": null,
+"py": "dú yīn",
+"en": "pronunciation; literary (rather than colloquial) pronunciati"
+},
+{
+"w": "短信",
+"lvl": 2,
+"first": null,
+"py": "duǎn xìn",
+"en": "text message; SMS"
+},
+{
+"w": "对话",
+"lvl": 2,
+"first": null,
+"py": "duì huà",
+"en": "to talk (with sb); dialogue; conversation"
+},
+{
+"w": "对面",
+"lvl": 2,
+"first": null,
+"py": "duì miàn",
+"en": "(sitting) opposite; across (the street)"
+},
+{
+"w": "多么",
+"lvl": 2,
+"first": null,
+"py": "duō me",
+"en": "how (wonderful etc); what (a great idea etc)"
+},
+{
+"w": "多云",
+"lvl": 2,
+"first": 6870,
+"py": "duō yún",
+"en": "cloudy (meteorology)"
+},
+{
+"w": "饭馆",
+"lvl": 2,
+"first": 6570,
+"py": "fàn guǎn",
+"en": "restaurant"
+},
+{
+"w": "方便面",
+"lvl": 2,
+"first": null,
+"py": "fāng biàn miàn",
+"en": "instant noodles"
+},
+{
+"w": "方向",
+"lvl": 2,
+"first": 5490,
+"py": "fāng xiàng",
+"en": "direction; orientation"
+},
+{
+"w": "放下",
+"lvl": 2,
+"first": 5606,
+"py": "fàng xià",
+"en": "to lay down; to put down"
+},
+{
+"w": "分开",
+"lvl": 2,
+"first": null,
+"py": "fēn kāi",
+"en": "to separate; to part"
+},
+{
+"w": "干杯",
+"lvl": 2,
+"first": null,
+"py": "gān bēi",
+"en": "to drink a toast; Cheers! (proposing a toast)"
+},
+{
+"w": "刚才",
+"lvl": 2,
+"first": null,
+"py": "gāng cái",
+"en": "just now; a moment ago"
+},
+{
+"w": "高级",
+"lvl": 2,
+"first": 5240,
+"py": "gāo jí",
+"en": "high level; high grade"
+},
+{
+"w": "故意",
+"lvl": 2,
+"first": null,
+"py": "gù yì",
+"en": "deliberately; on purpose"
+},
+{
+"w": "关机",
+"lvl": 2,
+"first": null,
+"py": "guān jī",
+"en": "to turn off (a machine or device); to finish shooting a film"
+},
+{
+"w": "好人",
+"lvl": 2,
+"first": null,
+"py": "hǎo rén",
+"en": "good person; healthy person"
+},
+{
+"w": "后来",
+"lvl": 2,
+"first": null,
+"py": "hòu lái",
+"en": "afterwards; later; newly arrived"
+},
+{
+"w": "画儿",
+"lvl": 2,
+"first": null,
+"py": "huà r",
+"en": "picture; drawing"
+},
+{
+"w": "画家",
+"lvl": 2,
+"first": null,
+"py": "huà jiā",
+"en": "painter"
+},
+{
+"w": "坏处",
+"lvl": 2,
+"first": null,
+"py": "huài chu",
+"en": "harm; troubles"
+},
+{
+"w": "或者",
+"lvl": 2,
+"first": 5276,
+"py": "huò zhě",
+"en": "or; possibly; maybe; perhaps"
+},
+{
+"w": "家长",
+"lvl": 2,
+"first": null,
+"py": "jiā zhǎng",
+"en": "head of a household; family head"
+},
+{
+"w": "交朋友",
+"lvl": 2,
+"first": null,
+"py": "jiāo péng you",
+"en": "to make friends; (dialect) to start an affair with sb"
+},
+{
+"w": "角度",
+"lvl": 2,
+"first": null,
+"py": "jiǎo dù",
+"en": "angle; point of view"
+},
+{
+"w": "叫作",
+"lvl": 2,
+"first": null,
+"py": "jiào zuò",
+"en": "to call; to be called"
+},
+{
+"w": "教学",
+"lvl": 2,
+"first": null,
+"py": "jiāo xué",
+"en": "to teach (as a professor)"
+},
+{
+"w": "接到",
+"lvl": 2,
+"first": null,
+"py": "jiē dào",
+"en": "to receive (letter etc)"
+},
+{
+"w": "今后",
+"lvl": 2,
+"first": null,
+"py": "jīn hòu",
+"en": "hereafter; henceforth"
+},
+{
+"w": "开机",
+"lvl": 2,
+"first": null,
+"py": "kāi jī",
+"en": "to start an engine; to boot up (a computer)"
+},
+{
+"w": "考生",
+"lvl": 2,
+"first": null,
+"py": "kǎo shēng",
+"en": "exam candidate; student whose name has been put forward for "
+},
+{
+"w": "科学家",
+"lvl": 2,
+"first": 5322,
+"py": "kē xué jiā",
+"en": "scientist"
+},
+{
+"w": "可怕",
+"lvl": 2,
+"first": 5152,
+"py": "kě pà",
+"en": "awful; dreadful"
+},
+{
+"w": "课堂",
+"lvl": 2,
+"first": 6049,
+"py": "kè táng",
+"en": "classroom"
+},
+{
+"w": "快餐",
+"lvl": 2,
+"first": null,
+"py": "kuài cān",
+"en": "fast food; snack"
+},
+{
+"w": "快点儿",
+"lvl": 2,
+"first": null,
+"py": "kuài diǎn r",
+"en": "erhua variant of 快点; to do smh more quickly"
+},
+{
+"w": "蓝色",
+"lvl": 2,
+"first": null,
+"py": "lán sè",
+"en": "blue (color)"
+},
+{
+"w": "老是",
+"lvl": 2,
+"first": 7271,
+"py": "lǎo shi",
+"en": "always"
+},
+{
+"w": "里头",
+"lvl": 2,
+"first": null,
+"py": "lǐ tou",
+"en": "inside; interior"
+},
+{
+"w": "例如",
+"lvl": 2,
+"first": null,
+"py": "lì rú",
+"en": "for example; for instance; such as"
+},
+{
+"w": "流利",
+"lvl": 2,
+"first": null,
+"py": "liú lì",
+"en": "fluent"
+},
+{
+"w": "旅客",
+"lvl": 2,
+"first": null,
+"py": "lǚ kè",
+"en": "traveler; tourist"
+},
+{
+"w": "名称",
+"lvl": 2,
+"first": null,
+"py": "míng chēng",
+"en": "name (of a thing); name (of an organization)"
+},
+{
+"w": "那会儿",
+"lvl": 2,
+"first": null,
+"py": "nà huì r",
+"en": "at that time (in the past or the future); also pr. [nèi huì "
+},
+{
+"w": "那时",
+"lvl": 2,
+"first": 6323,
+"py": "nà shí",
+"en": "then; at that time"
+},
+{
+"w": "那时候",
+"lvl": 2,
+"first": null,
+"py": "nà shí hou",
+"en": "at that time"
+},
+{
+"w": "难看",
+"lvl": 2,
+"first": null,
+"py": "nán kàn",
+"en": "ugly; unsightly"
+},
+{
+"w": "难受",
+"lvl": 2,
+"first": null,
+"py": "nán shòu",
+"en": "to feel unwell; to suffer pain"
+},
+{
+"w": "难听",
+"lvl": 2,
+"first": null,
+"py": "nán tīng",
+"en": "unpleasant to hear; coarse"
+},
+{
+"w": "能够",
+"lvl": 2,
+"first": 5261,
+"py": "néng gòu",
+"en": "to be capable of; to be able to"
+},
+{
+"w": "排球",
+"lvl": 2,
+"first": null,
+"py": "pái qiú",
+"en": "volleyball"
+},
+{
+"w": "碰见",
+"lvl": 2,
+"first": null,
+"py": "pèng jiàn",
+"en": "to run into; to meet (unexpectedly)"
+},
+{
+"w": "平安",
+"lvl": 2,
+"first": null,
+"py": "píng ān",
+"en": "safe and sound; well"
+},
+{
+"w": "平常",
+"lvl": 2,
+"first": null,
+"py": "píng cháng",
+"en": "ordinary; common"
+},
+{
+"w": "普通",
+"lvl": 2,
+"first": null,
+"py": "pǔ tōng",
+"en": "common; ordinary"
+},
+{
+"w": "普通话",
+"lvl": 2,
+"first": null,
+"py": "pǔ tōng huà",
+"en": "Mandarin (common language); Putonghua (common speech of the "
+},
+{
+"w": "骑车",
+"lvl": 2,
+"first": 5327,
+"py": "qí chē",
+"en": "to ride a bike (motorbike or bicycle)"
+},
+{
+"w": "千克",
+"lvl": 2,
+"first": null,
+"py": "qiān kè",
+"en": "kilogram"
+},
+{
+"w": "前年",
+"lvl": 2,
+"first": null,
+"py": "qián nián",
+"en": "the year before last"
+},
+{
+"w": "青年",
+"lvl": 2,
+"first": null,
+"py": "qīng nián",
+"en": "youth; youthful years"
+},
+{
+"w": "青少年",
+"lvl": 2,
+"first": null,
+"py": "qīng shào nián",
+"en": "adolescent; youth"
+},
+{
+"w": "请求",
+"lvl": 2,
+"first": null,
+"py": "qǐng qiú",
+"en": "to request; to ask; request"
+},
+{
+"w": "球场",
+"lvl": 2,
+"first": 5830,
+"py": "qiú chǎng",
+"en": "stadium; sports ground"
+},
+{
+"w": "全国",
+"lvl": 2,
+"first": null,
+"py": "quán guó",
+"en": "whole nation; nationwide"
+},
+{
+"w": "全家",
+"lvl": 2,
+"first": 5856,
+"py": "quán jiā",
+"en": "whole family"
+},
+{
+"w": "全年",
+"lvl": 2,
+"first": null,
+"py": "quán nián",
+"en": "the whole year; all year long"
+},
+{
+"w": "全身",
+"lvl": 2,
+"first": 6650,
+"py": "quán shēn",
+"en": "the whole body; (typography) em"
+},
+{
+"w": "然后",
+"lvl": 2,
+"first": null,
+"py": "rán hòu",
+"en": "then; after that; afterwards"
+},
+{
+"w": "人数",
+"lvl": 2,
+"first": 5413,
+"py": "rén shù",
+"en": "number of people"
+},
+{
+"w": "日子",
+"lvl": 2,
+"first": 6808,
+"py": "rì zi",
+"en": "day; a (calendar) date"
+},
+{
+"w": "身边",
+"lvl": 2,
+"first": 5933,
+"py": "shēn biān",
+"en": "at one's side; on hand"
+},
+{
+"w": "声音",
+"lvl": 2,
+"first": 5737,
+"py": "shēng yīn",
+"en": "voice; sound"
+},
+{
+"w": "实际",
+"lvl": 2,
+"first": null,
+"py": "shí jì",
+"en": "reality; practice"
+},
+{
+"w": "实习",
+"lvl": 2,
+"first": null,
+"py": "shí xí",
+"en": "to practice; field work"
+},
+{
+"w": "实在",
+"lvl": 2,
+"first": null,
+"py": "shí zài",
+"en": "really; actually"
+},
+{
+"w": "数字",
+"lvl": 2,
+"first": 5925,
+"py": "shù zì",
+"en": "numeral; digit"
+},
+{
+"w": "特点",
+"lvl": 2,
+"first": null,
+"py": "tè diǎn",
+"en": "characteristic (feature); trait"
+},
+{
+"w": "提到",
+"lvl": 2,
+"first": null,
+"py": "tí dào",
+"en": "to mention; to raise (a subject)"
+},
+{
+"w": "体育馆",
+"lvl": 2,
+"first": null,
+"py": "tǐ yù guǎn",
+"en": "gym; gymnasium"
+},
+{
+"w": "听讲",
+"lvl": 2,
+"first": null,
+"py": "tīng jiǎng",
+"en": "to attend a lecture; to listen to a talk"
+},
+{
+"w": "挺",
+"lvl": 2,
+"first": null,
+"py": "tǐng",
+"en": "straight; erect"
+},
+{
+"w": "挺好",
+"lvl": 2,
+"first": null,
+"py": "tǐng hǎo",
+"en": "very good"
+},
+{
+"w": "通知",
+"lvl": 2,
+"first": null,
+"py": "tōng zhī",
+"en": "to notify; to inform"
+},
+{
+"w": "图片",
+"lvl": 2,
+"first": null,
+"py": "tú piàn",
+"en": "picture; photograph"
+},
+{
+"w": "外地",
+"lvl": 2,
+"first": null,
+"py": "wài dì",
+"en": "parts of the country other than where one is"
+},
+{
+"w": "外卖",
+"lvl": 2,
+"first": null,
+"py": "wài mài",
+"en": "(of a restaurant) to provide a takeout or home delivery meal"
+},
+{
+"w": "完全",
+"lvl": 2,
+"first": 7062,
+"py": "wán quán",
+"en": "complete; whole; totally; entirely"
+},
+{
+"w": "晚安",
+"lvl": 2,
+"first": null,
+"py": "wǎn ān",
+"en": "Good night!; Good evening!"
+},
+{
+"w": "晚报",
+"lvl": 2,
+"first": null,
+"py": "wǎn bào",
+"en": "evening newspaper; (in a newspaper's name) Evening News"
+},
+{
+"w": "问路",
+"lvl": 2,
+"first": null,
+"py": "wèn lù",
+"en": "to ask for directions; to ask the way (to some place)"
+},
+{
+"w": "午睡",
+"lvl": 2,
+"first": 6805,
+"py": "wǔ shuì",
+"en": "to take a nap; siesta"
+},
+{
+"w": "西北",
+"lvl": 2,
+"first": null,
+"py": "Xī běi",
+"en": "Northwest China (Shaanxi, Gansu, Qinghai, Ningxia, Xinjiang)"
+},
+{
+"w": "西餐",
+"lvl": 2,
+"first": null,
+"py": "xī cān",
+"en": "Western-style food"
+},
+{
+"w": "西医",
+"lvl": 2,
+"first": null,
+"py": "xī yī",
+"en": "Western medicine; a doctor trained in Western medicine"
+},
+{
+"w": "下雪",
+"lvl": 2,
+"first": null,
+"py": "xià xuě",
+"en": "to snow"
+},
+{
+"w": "小声",
+"lvl": 2,
+"first": null,
+"py": "xiǎo shēng",
+"en": "in a low voice; (speak) in whispers"
+},
+{
+"w": "校园",
+"lvl": 2,
+"first": 7243,
+"py": "xiào yuán",
+"en": "campus"
+},
+{
+"w": "心情",
+"lvl": 2,
+"first": null,
+"py": "xīn qíng",
+"en": "mood; frame of mind"
+},
+{
+"w": "心中",
+"lvl": 2,
+"first": null,
+"py": "xīn zhōng",
+"en": "central point; in one's thoughts"
+},
+{
+"w": "药店",
+"lvl": 2,
+"first": null,
+"py": "yào diàn",
+"en": "pharmacy"
+},
+{
+"w": "药水",
+"lvl": 2,
+"first": 5076,
+"py": "Yào shuǐ",
+"en": "Yaksu in North Korea, near the border with Liaoning and Jili"
+},
+{
+"w": "也许",
+"lvl": 2,
+"first": null,
+"py": "yě xǔ",
+"en": "perhaps; maybe"
+},
+{
+"w": "夜里",
+"lvl": 2,
+"first": 5170,
+"py": "yè li",
+"en": "during the night; at night"
+},
+{
+"w": "一点点",
+"lvl": 2,
+"first": null,
+"py": "yī diǎn diǎn",
+"en": "a little bit"
+},
+{
+"w": "一路平安",
+"lvl": 2,
+"first": null,
+"py": "yī lù píng ān",
+"en": "to have a pleasant journey; Bon voyage!"
+},
+{
+"w": "以为",
+"lvl": 2,
+"first": null,
+"py": "yǐ wéi",
+"en": "to think (i.e. to take it to be true that ...) (Usually ther"
+},
+{
+"w": "阴天",
+"lvl": 2,
+"first": null,
+"py": "yīn tiān",
+"en": "cloudy day; overcast sky"
+},
+{
+"w": "音节",
+"lvl": 2,
+"first": null,
+"py": "yīn jié",
+"en": "syllable"
+},
+{
+"w": "银行卡",
+"lvl": 2,
+"first": null,
+"py": "yín háng kǎ",
+"en": "bank card; ATM card"
+},
+{
+"w": "影片",
+"lvl": 2,
+"first": null,
+"py": "yǐng piàn",
+"en": "a copy of a film; film; motion picture; movie"
+},
+{
+"w": "原来",
+"lvl": 2,
+"first": null,
+"py": "yuán lái",
+"en": "original; former"
+},
+{
+"w": "院长",
+"lvl": 2,
+"first": null,
+"py": "yuàn zhǎng",
+"en": "the head of an institution whose name ends in 院; chair of a "
+},
+{
+"w": "站住",
+"lvl": 2,
+"first": null,
+"py": "zhàn zhù",
+"en": "to stand"
+},
+{
+"w": "找出",
+"lvl": 2,
+"first": null,
+"py": "zhǎo chū",
+"en": "to find; to search out"
+},
+{
+"w": "这时",
+"lvl": 2,
+"first": null,
+"py": "zhè shí",
+"en": "at this time; at this moment"
+},
+{
+"w": "这时候",
+"lvl": 2,
+"first": null,
+"py": "zhè shíhòu",
+"en": "At this moment"
+},
+{
+"w": "真正",
+"lvl": 2,
+"first": 5296,
+"py": "zhēn zhèng",
+"en": "genuine; real; true; really; indeed"
+},
+{
+"w": "正好",
+"lvl": 2,
+"first": null,
+"py": "zhèng hǎo",
+"en": "just (in time); just right"
+},
+{
+"w": "中餐",
+"lvl": 2,
+"first": 5319,
+"py": "zhōng cān",
+"en": "lunch; Chinese meal"
+},
+{
+"w": "中级",
+"lvl": 2,
+"first": null,
+"py": "zhōng jí",
+"en": "middle level (in a hierarchy)"
+},
+{
+"w": "中年",
+"lvl": 2,
+"first": null,
+"py": "zhōng nián",
+"en": "middle age"
+},
+{
+"w": "中小学",
+"lvl": 2,
+"first": null,
+"py": "zhōng xiǎo xué",
+"en": "middle and elementary school"
+},
+{
+"w": "中医",
+"lvl": 2,
+"first": null,
+"py": "Zhōng yī",
+"en": "traditional Chinese medical science; a doctor trained in Chi"
+},
+{
+"w": "重点",
+"lvl": 2,
+"first": null,
+"py": "chóng diǎn",
+"en": "to recount (e.g. results of election); to re-evaluate"
+},
+{
+"w": "重视",
+"lvl": 2,
+"first": null,
+"py": "zhòng shì",
+"en": "to attach importance to sth; to value"
+},
+{
+"w": "周年",
+"lvl": 2,
+"first": null,
+"py": "zhōu nián",
+"en": "anniversary; annual"
+},
+{
+"w": "主人",
+"lvl": 2,
+"first": null,
+"py": "zhǔ rén",
+"en": "master; host"
+},
+{
+"w": "住房",
+"lvl": 2,
+"first": null,
+"py": "zhù fáng",
+"en": "housing"
+},
+{
+"w": "住院",
+"lvl": 2,
+"first": null,
+"py": "zhù yuàn",
+"en": "to be in hospital; to be hospitalized"
+},
+{
+"w": "走进",
+"lvl": 2,
+"first": null,
+"py": "zǒu jìn",
+"en": "to enter"
+},
+{
+"w": "走开",
+"lvl": 2,
+"first": 6739,
+"py": "zǒu kāi",
+"en": "to leave; to walk away"
+},
+{
+"w": "组长",
+"lvl": 2,
+"first": null,
+"py": "zǔ zhǎng",
+"en": "group leader"
+},
+{
+"w": "作用",
+"lvl": 2,
+"first": null,
+"py": "zuò yòng",
+"en": "to act on; to affect"
+},
+{
+"w": "爱心",
+"lvl": 3,
+"first": null,
+"py": "ài xīn",
+"en": "compassion; kindness"
+},
+{
+"w": "白菜",
+"lvl": 3,
+"first": 7221,
+"py": "bái cài",
+"en": "Chinese cabbage; pak choi"
+},
+{
+"w": "班级",
+"lvl": 3,
+"first": 5473,
+"py": "bān jí",
+"en": "class (group of students); grade (in school)"
+},
+{
+"w": "办理",
+"lvl": 3,
+"first": 7054,
+"py": "bàn lǐ",
+"en": "to handle; to transact; to conduct"
+},
+{
+"w": "保安",
+"lvl": 3,
+"first": null,
+"py": "bǎo ān",
+"en": "to ensure public security; to ensure safety (for workers eng"
+},
+{
+"w": "报到",
+"lvl": 3,
+"first": null,
+"py": "bào dào",
+"en": "to report for duty; to check in"
+},
+{
+"w": "北部",
+"lvl": 3,
+"first": null,
+"py": "běi bù",
+"en": "northern part"
+},
+{
+"w": "被子",
+"lvl": 3,
+"first": 6393,
+"py": "bèi zi",
+"en": "quilt"
+},
+{
+"w": "本领",
+"lvl": 3,
+"first": null,
+"py": "běn lǐng",
+"en": "skill; ability"
+},
+{
+"w": "本事",
+"lvl": 3,
+"first": null,
+"py": "běn shì",
+"en": "source material; original story"
+},
+{
+"w": "比例",
+"lvl": 3,
+"first": null,
+"py": "bǐ lì",
+"en": "proportion; scale"
+},
+{
+"w": "必然",
+"lvl": 3,
+"first": null,
+"py": "bì rán",
+"en": "inevitable; certain"
+},
+{
+"w": "变为",
+"lvl": 3,
+"first": 7114,
+"py": "biàn wéi",
+"en": "to change into"
+},
+{
+"w": "标题",
+"lvl": 3,
+"first": null,
+"py": "biāo tí",
+"en": "title; heading"
+},
+{
+"w": "表面",
+"lvl": 3,
+"first": null,
+"py": "biǎo miàn",
+"en": "surface; face"
+},
+{
+"w": "并且",
+"lvl": 3,
+"first": 5299,
+"py": "bìng qiě",
+"en": "and; besides"
+},
+{
+"w": "播出",
+"lvl": 3,
+"first": null,
+"py": "bō chū",
+"en": "to broadcast; to air (a TV program etc)"
+},
+{
+"w": "播放",
+"lvl": 3,
+"first": null,
+"py": "bō fàng",
+"en": "to broadcast; to transmit (by radio or TV)"
+},
+{
+"w": "不安",
+"lvl": 3,
+"first": 6512,
+"py": "bù ān",
+"en": "unpeaceful; unstable"
+},
+{
+"w": "不必",
+"lvl": 3,
+"first": null,
+"py": "bù bì",
+"en": "need not; does not have to"
+},
+{
+"w": "不光",
+"lvl": 3,
+"first": null,
+"py": "bù guāng",
+"en": "not the only one; not only"
+},
+{
+"w": "不论",
+"lvl": 3,
+"first": null,
+"py": "bù lùn",
+"en": "whatever; no matter what (who, how etc)"
+},
+{
+"w": "采用",
+"lvl": 3,
+"first": null,
+"py": "cǎi yòng",
+"en": "to adopt; to employ"
+},
+{
+"w": "产生",
+"lvl": 3,
+"first": null,
+"py": "chǎn shēng",
+"en": "to arise; to come into being; to come about; to give rise to"
+},
+{
+"w": "场合",
+"lvl": 3,
+"first": null,
+"py": "chǎng hé",
+"en": "situation; occasion"
+},
+{
+"w": "场所",
+"lvl": 3,
+"first": null,
+"py": "chǎng suǒ",
+"en": "location; place"
+},
+{
+"w": "吵架",
+"lvl": 3,
+"first": null,
+"py": "chǎo jià",
+"en": "to quarrel; to have a row"
+},
+{
+"w": "衬衣",
+"lvl": 3,
+"first": null,
+"py": "chèn yī",
+"en": "shirt"
+},
+{
+"w": "称为",
+"lvl": 3,
+"first": 6343,
+"py": "chēng wéi",
+"en": "to be called; to be known as; to call it \"...\""
+},
+{
+"w": "成就",
+"lvl": 3,
+"first": null,
+"py": "chéng jiù",
+"en": "accomplishment; success"
+},
+{
+"w": "成立",
+"lvl": 3,
+"first": 6046,
+"py": "chéng lì",
+"en": "to establish; to set up"
+},
+{
+"w": "成熟",
+"lvl": 3,
+"first": 5663,
+"py": "chéng shú",
+"en": "mature; ripe; to mature; to ripen"
+},
+{
+"w": "持续",
+"lvl": 3,
+"first": null,
+"py": "chí xù",
+"en": "to continue; to persist"
+},
+{
+"w": "初步",
+"lvl": 3,
+"first": null,
+"py": "chū bù",
+"en": "initial; preliminary"
+},
+{
+"w": "初级",
+"lvl": 3,
+"first": null,
+"py": "chū jí",
+"en": "junior; primary"
+},
+{
+"w": "传播",
+"lvl": 3,
+"first": null,
+"py": "chuán bō",
+"en": "to disseminate; to propagate; to spread"
+},
+{
+"w": "传来",
+"lvl": 3,
+"first": null,
+"py": "chuán lái",
+"en": "(of a sound) to come through; to be heard"
+},
+{
+"w": "传说",
+"lvl": 3,
+"first": 5898,
+"py": "chuán shuō",
+"en": "legend; folk tale; to repeat from mouth to mouth; they say t"
+},
+{
+"w": "创新",
+"lvl": 3,
+"first": null,
+"py": "chuàng xīn",
+"en": "to bring forth new ideas; to blaze new trails; innovation"
+},
+{
+"w": "创业",
+"lvl": 3,
+"first": null,
+"py": "chuàng yè",
+"en": "to begin an undertaking; to start a major task"
+},
+{
+"w": "达到",
+"lvl": 3,
+"first": null,
+"py": "dá dào",
+"en": "to reach; to achieve; to attain"
+},
+{
+"w": "打听",
+"lvl": 3,
+"first": null,
+"py": "dǎ ting",
+"en": "to ask about; to make some inquiries"
+},
+{
+"w": "大夫",
+"lvl": 3,
+"first": null,
+"py": "dà fū",
+"en": "senior official (in imperial China)"
+},
+{
+"w": "代表团",
+"lvl": 3,
+"first": 5391,
+"py": "dài biǎo tuán",
+"en": "delegation"
+},
+{
+"w": "带动",
+"lvl": 3,
+"first": null,
+"py": "dài dòng",
+"en": "to spur; to provide impetus; to drive"
+},
+{
+"w": "带领",
+"lvl": 3,
+"first": 6974,
+"py": "dài lǐng",
+"en": "to guide; to lead"
+},
+{
+"w": "单元",
+"lvl": 3,
+"first": null,
+"py": "dān yuán",
+"en": "unit (forming an entity); element"
+},
+{
+"w": "当初",
+"lvl": 3,
+"first": null,
+"py": "dāng chū",
+"en": "at that time; originally"
+},
+{
+"w": "当地",
+"lvl": 3,
+"first": null,
+"py": "dāng dì",
+"en": "local"
+},
+{
+"w": "当中",
+"lvl": 3,
+"first": 7157,
+"py": "dāng zhōng",
+"en": "among; in the middle"
+},
+{
+"w": "刀",
+"lvl": 3,
+"first": 5056,
+"py": "Dāo",
+"en": "surname Dao"
+},
+{
+"w": "导演",
+"lvl": 3,
+"first": 6266,
+"py": "dǎo yǎn",
+"en": "to direct; director (film etc)"
+},
+{
+"w": "得分",
+"lvl": 3,
+"first": null,
+"py": "dé fēn",
+"en": "to score"
+},
+{
+"w": "电台",
+"lvl": 3,
+"first": null,
+"py": "diàn tái",
+"en": "transmitter-receiver; broadcasting station"
+},
+{
+"w": "定期",
+"lvl": 3,
+"first": null,
+"py": "dìng qī",
+"en": "at set dates; at regular intervals"
+},
+{
+"w": "东部",
+"lvl": 3,
+"first": null,
+"py": "dōng bù",
+"en": "the east; eastern part"
+},
+{
+"w": "动人",
+"lvl": 3,
+"first": null,
+"py": "dòng rén",
+"en": "touching; moving"
+},
+{
+"w": "读者",
+"lvl": 3,
+"first": null,
+"py": "dú zhě",
+"en": "reader"
+},
+{
+"w": "短处",
+"lvl": 3,
+"first": 6368,
+"py": "duǎn chù",
+"en": "shortcoming; defect"
+},
+{
+"w": "短裤",
+"lvl": 3,
+"first": null,
+"py": "duǎn kù",
+"en": "short pants; shorts"
+},
+{
+"w": "队员",
+"lvl": 3,
+"first": 7157,
+"py": "duì yuán",
+"en": "team member"
+},
+{
+"w": "对手",
+"lvl": 3,
+"first": 5329,
+"py": "duì shǒu",
+"en": "opponent; rival"
+},
+{
+"w": "对象",
+"lvl": 3,
+"first": null,
+"py": "duì xiàng",
+"en": "target; object; partner; boyfriend; girlfriend"
+},
+{
+"w": "发出",
+"lvl": 3,
+"first": 6530,
+"py": "fā chū",
+"en": "to issue (an order, decree etc); to send out; to dispatch; t"
+},
+{
+"w": "发动",
+"lvl": 3,
+"first": null,
+"py": "fā dòng",
+"en": "to start; to launch"
+},
+{
+"w": "发送",
+"lvl": 3,
+"first": null,
+"py": "fā sòng",
+"en": "to transmit; to dispatch"
+},
+{
+"w": "反复",
+"lvl": 3,
+"first": null,
+"py": "fǎn fù",
+"en": "variant of 反复"
+},
+{
+"w": "反应",
+"lvl": 3,
+"first": 5010,
+"py": "fǎn yìng",
+"en": "to react; to respond"
+},
+{
+"w": "反正",
+"lvl": 3,
+"first": null,
+"py": "fǎn zhèng",
+"en": "anyway; in any case"
+},
+{
+"w": "防止",
+"lvl": 3,
+"first": 7197,
+"py": "fáng zhǐ",
+"en": "to prevent; to guard against"
+},
+{
+"w": "房租",
+"lvl": 3,
+"first": null,
+"py": "fáng zū",
+"en": "rent for a room or house"
+},
+{
+"w": "放到",
+"lvl": 3,
+"first": null,
+"py": "fàng dào",
+"en": "Put in"
+},
+{
+"w": "分别",
+"lvl": 3,
+"first": null,
+"py": "fēn bié",
+"en": "to part; to leave each other; to distinguish; to tell apart"
+},
+{
+"w": "分配",
+"lvl": 3,
+"first": null,
+"py": "fēn pèi",
+"en": "to distribute; to assign"
+},
+{
+"w": "分组",
+"lvl": 3,
+"first": null,
+"py": "fēn zǔ",
+"en": "to divide into groups; group (formed from a larger group)"
+},
+{
+"w": "服务员",
+"lvl": 3,
+"first": 6927,
+"py": "fú wù yuán",
+"en": "waiter; waitress"
+},
+{
+"w": "服装",
+"lvl": 3,
+"first": null,
+"py": "fú zhuāng",
+"en": "dress; clothing"
+},
+{
+"w": "复印",
+"lvl": 3,
+"first": null,
+"py": "fù yìn",
+"en": "to photocopy; to duplicate a document"
+},
+{
+"w": "改进",
+"lvl": 3,
+"first": 5013,
+"py": "gǎi jìn",
+"en": "to improve; to make better; improvement"
+},
+{
+"w": "改造",
+"lvl": 3,
+"first": null,
+"py": "gǎi zào",
+"en": "to transform; to reform"
+},
+{
+"w": "概念",
+"lvl": 3,
+"first": null,
+"py": "gài niàn",
+"en": "concept; idea"
+},
+{
+"w": "赶紧",
+"lvl": 3,
+"first": null,
+"py": "gǎn jǐn",
+"en": "hurriedly; without delay"
+},
+{
+"w": "赶快",
+"lvl": 3,
+"first": null,
+"py": "gǎn kuài",
+"en": "quickly; at once"
+},
+{
+"w": "干吗",
+"lvl": 3,
+"first": null,
+"py": "gàn má",
+"en": "see 干嘛"
+},
+{
+"w": "告别",
+"lvl": 3,
+"first": 5747,
+"py": "gào bié",
+"en": "to leave; to part from; to bid farewell to; to say goodbye t"
+},
+{
+"w": "歌迷",
+"lvl": 3,
+"first": 5863,
+"py": "gē mí",
+"en": "fan of a singer"
+},
+{
+"w": "歌声",
+"lvl": 3,
+"first": 6733,
+"py": "gē shēng",
+"en": "singing voice; fig. original voice of a poet"
+},
+{
+"w": "歌手",
+"lvl": 3,
+"first": null,
+"py": "gē shǒu",
+"en": "singer"
+},
+{
+"w": "各地",
+"lvl": 3,
+"first": null,
+"py": "gè dì",
+"en": "in all parts of (a country); various regions"
+},
+{
+"w": "各位",
+"lvl": 3,
+"first": null,
+"py": "gè wèi",
+"en": "everybody; all (guests, colleagues etc)"
+},
+{
+"w": "各自",
+"lvl": 3,
+"first": null,
+"py": "gè zì",
+"en": "each; respective"
+},
+{
+"w": "更加",
+"lvl": 3,
+"first": null,
+"py": "gèng jiā",
+"en": "more (than sth else); even more"
+},
+{
+"w": "工夫",
+"lvl": 3,
+"first": null,
+"py": "gōng fū",
+"en": "(old) laborer"
+},
+{
+"w": "公布",
+"lvl": 3,
+"first": null,
+"py": "gōng bù",
+"en": "to announce; to make public"
+},
+{
+"w": "公开",
+"lvl": 3,
+"first": 5624,
+"py": "gōng kāi",
+"en": "open; overt; public; to make public; to release"
+},
+{
+"w": "公务员",
+"lvl": 3,
+"first": null,
+"py": "gōng wù yuán",
+"en": "functionary; office-bearer"
+},
+{
+"w": "功夫",
+"lvl": 3,
+"first": null,
+"py": "gōng fu",
+"en": "skill; art"
+},
+{
+"w": "功能",
+"lvl": 3,
+"first": null,
+"py": "gōng néng",
+"en": "function; capability"
+},
+{
+"w": "故乡",
+"lvl": 3,
+"first": null,
+"py": "gù xiāng",
+"en": "home; homeland"
+},
+{
+"w": "观看",
+"lvl": 3,
+"first": null,
+"py": "guān kàn",
+"en": "to watch; to view"
+},
+{
+"w": "观众",
+"lvl": 3,
+"first": 5411,
+"py": "guān zhòng",
+"en": "spectators; audience"
+},
+{
+"w": "光明",
+"lvl": 3,
+"first": null,
+"py": "guāng míng",
+"en": "light; radiance"
+},
+{
+"w": "广播",
+"lvl": 3,
+"first": null,
+"py": "guǎng bō",
+"en": "broadcast; broadcasting"
+},
+{
+"w": "广大",
+"lvl": 3,
+"first": null,
+"py": "guǎng dà",
+"en": "(of an area) vast or extensive; large-scale"
+},
+{
+"w": "规范",
+"lvl": 3,
+"first": null,
+"py": "guī fàn",
+"en": "norm; standard"
+},
+{
+"w": "国内",
+"lvl": 3,
+"first": null,
+"py": "guó nèi",
+"en": "domestic; internal (to a country)"
+},
+{
+"w": "果然",
+"lvl": 3,
+"first": null,
+"py": "guǒ rán",
+"en": "really; sure enough"
+},
+{
+"w": "果汁",
+"lvl": 3,
+"first": 5273,
+"py": "guǒ zhī",
+"en": "fruit juice"
+},
+{
+"w": "过程",
+"lvl": 3,
+"first": null,
+"py": "guò chéng",
+"en": "course of events; process"
+},
+{
+"w": "哈哈",
+"lvl": 3,
+"first": null,
+"py": "hā hā",
+"en": "(onom.) laughing out loud"
+},
+{
+"w": "海关",
+"lvl": 3,
+"first": null,
+"py": "hǎi guān",
+"en": "customs (i.e. border crossing inspection)"
+},
+{
+"w": "红茶",
+"lvl": 3,
+"first": null,
+"py": "hóng chá",
+"en": "black tea"
+},
+{
+"w": "后果",
+"lvl": 3,
+"first": null,
+"py": "hòu guǒ",
+"en": "consequences; aftermath"
+},
+{
+"w": "后年",
+"lvl": 3,
+"first": null,
+"py": "hòu nián",
+"en": "the year after next"
+},
+{
+"w": "互联网",
+"lvl": 3,
+"first": null,
+"py": "Hù lián wǎng",
+"en": "Internet"
+},
+{
+"w": "话剧",
+"lvl": 3,
+"first": null,
+"py": "huà jù",
+"en": "stage play; modern drama"
+},
+{
+"w": "环保",
+"lvl": 3,
+"first": 5177,
+"py": "huán bǎo",
+"en": "environmental protection; environmentally friendly"
+},
+{
+"w": "欢乐",
+"lvl": 3,
+"first": null,
+"py": "huān lè",
+"en": "gaiety; gladness"
+},
+{
+"w": "积极",
+"lvl": 3,
+"first": null,
+"py": "jī jí",
+"en": "active; energetic"
+},
+{
+"w": "积极性",
+"lvl": 3,
+"first": null,
+"py": "jī jí xìng",
+"en": "zeal; initiative"
+},
+{
+"w": "基本",
+"lvl": 3,
+"first": 5691,
+"py": "jī běn",
+"en": "basic; fundamental"
+},
+{
+"w": "基本上",
+"lvl": 3,
+"first": null,
+"py": "jī běn shang",
+"en": "basically; on the whole"
+},
+{
+"w": "集体",
+"lvl": 3,
+"first": null,
+"py": "jí tǐ",
+"en": "collective (decision); joint (effort)"
+},
+{
+"w": "加工",
+"lvl": 3,
+"first": null,
+"py": "jiā gōng",
+"en": "to process; processing"
+},
+{
+"w": "加快",
+"lvl": 3,
+"first": null,
+"py": "jiā kuài",
+"en": "to accelerate; to speed up"
+},
+{
+"w": "加强",
+"lvl": 3,
+"first": null,
+"py": "jiā qiáng",
+"en": "to reinforce; to strengthen; to enhance"
+},
+{
+"w": "家属",
+"lvl": 3,
+"first": null,
+"py": "jiā shǔ",
+"en": "family member; (family) dependent"
+},
+{
+"w": "家乡",
+"lvl": 3,
+"first": null,
+"py": "jiā xiāng",
+"en": "hometown; native place"
+},
+{
+"w": "价钱",
+"lvl": 3,
+"first": null,
+"py": "jià qian",
+"en": "price"
+},
+{
+"w": "坚决",
+"lvl": 3,
+"first": null,
+"py": "jiān jué",
+"en": "firm; resolute; determined"
+},
+{
+"w": "简直",
+"lvl": 3,
+"first": null,
+"py": "jiǎn zhí",
+"en": "simply; really"
+},
+{
+"w": "建设",
+"lvl": 3,
+"first": null,
+"py": "jiàn shè",
+"en": "to build; to construct; to establish; to develop; to institu"
+},
+{
+"w": "将近",
+"lvl": 3,
+"first": null,
+"py": "jiāng jìn",
+"en": "almost; nearly"
+},
+{
+"w": "交费",
+"lvl": 3,
+"first": null,
+"py": "jiāo fèi",
+"en": "to pay a fee"
+},
+{
+"w": "交警",
+"lvl": 3,
+"first": null,
+"py": "jiāo jǐng",
+"en": "traffic police (abbr. for 察)"
+},
+{
+"w": "交往",
+"lvl": 3,
+"first": 6503,
+"py": "jiāo wǎng",
+"en": "to associate (with); to have contact (with)"
+},
+{
+"w": "接近",
+"lvl": 3,
+"first": 5183,
+"py": "jiē jìn",
+"en": "to approach; to get close to"
+},
+{
+"w": "节约",
+"lvl": 3,
+"first": 7316,
+"py": "jié yuē",
+"en": "to economize; to conserve (resources)"
+},
+{
+"w": "结合",
+"lvl": 3,
+"first": null,
+"py": "jié hé",
+"en": "to combine; to link"
+},
+{
+"w": "结实",
+"lvl": 3,
+"first": null,
+"py": "jiē shí",
+"en": "to bear fruit"
+},
+{
+"w": "解开",
+"lvl": 3,
+"first": 7298,
+"py": "jiě kāi",
+"en": "to untie; to undo"
+},
+{
+"w": "金牌",
+"lvl": 3,
+"first": 6287,
+"py": "jīn pái",
+"en": "gold medal"
+},
+{
+"w": "仅仅",
+"lvl": 3,
+"first": null,
+"py": "jǐn jǐn",
+"en": "barely; only"
+},
+{
+"w": "近期",
+"lvl": 3,
+"first": null,
+"py": "jìn qī",
+"en": "near in time; in the near future"
+},
+{
+"w": "进一步",
+"lvl": 3,
+"first": null,
+"py": "jìn yī bù",
+"en": "to go a step further; (develop, understand, improve etc) mor"
+},
+{
+"w": "京剧",
+"lvl": 3,
+"first": 5066,
+"py": "Jīng jù",
+"en": "Beijing opera"
+},
+{
+"w": "就业",
+"lvl": 3,
+"first": null,
+"py": "jiù yè",
+"en": "to get a job; employment"
+},
+{
+"w": "具体",
+"lvl": 3,
+"first": null,
+"py": "jù tǐ",
+"en": "concrete; definite"
+},
+{
+"w": "剧场",
+"lvl": 3,
+"first": null,
+"py": "jù chǎng",
+"en": "theater"
+},
+{
+"w": "决赛",
+"lvl": 3,
+"first": null,
+"py": "jué sài",
+"en": "finals (of a competition)"
+},
+{
+"w": "决心",
+"lvl": 3,
+"first": 5103,
+"py": "jué xīn",
+"en": "determination; resolution"
+},
+{
+"w": "开发",
+"lvl": 3,
+"first": null,
+"py": "kāi fā",
+"en": "to exploit (a resource); to open up (for development)"
+},
+{
+"w": "开业",
+"lvl": 3,
+"first": null,
+"py": "kāi yè",
+"en": "to open a business; to open a practice"
+},
+{
+"w": "考验",
+"lvl": 3,
+"first": null,
+"py": "kǎo yàn",
+"en": "to test; to put to the test"
+},
+{
+"w": "可靠",
+"lvl": 3,
+"first": null,
+"py": "kě kào",
+"en": "reliable"
+},
+{
+"w": "克服",
+"lvl": 3,
+"first": 5287,
+"py": "kè fú",
+"en": "(try to) overcome (hardships etc); to conquer"
+},
+{
+"w": "客观",
+"lvl": 3,
+"first": null,
+"py": "kè guān",
+"en": "objective; impartial"
+},
+{
+"w": "课程",
+"lvl": 3,
+"first": null,
+"py": "kè chéng",
+"en": "course; academic program"
+},
+{
+"w": "空儿",
+"lvl": 3,
+"first": null,
+"py": "kòng r",
+"en": "spare time; free time"
+},
+{
+"w": "快速",
+"lvl": 3,
+"first": null,
+"py": "kuài sù",
+"en": "fast; high-speed; rapid"
+},
+{
+"w": "老太太",
+"lvl": 3,
+"first": null,
+"py": "lǎo tài tai",
+"en": "elderly lady (respectful); esteemed mother"
+},
+{
+"w": "老头儿",
+"lvl": 3,
+"first": 6499,
+"py": "lǎo tóu r",
+"en": "see 老头子"
+},
+{
+"w": "乐队",
+"lvl": 3,
+"first": null,
+"py": "yuè duì",
+"en": "band; pop group"
+},
+{
+"w": "乐观",
+"lvl": 3,
+"first": null,
+"py": "lè guān",
+"en": "optimistic; hopeful"
+},
+{
+"w": "离婚",
+"lvl": 3,
+"first": null,
+"py": "lí hūn",
+"en": "to divorce"
+},
+{
+"w": "立刻",
+"lvl": 3,
+"first": null,
+"py": "lì kè",
+"en": "forthwith; immediate"
+},
+{
+"w": "连忙",
+"lvl": 3,
+"first": null,
+"py": "lián máng",
+"en": "promptly; at once"
+},
+{
+"w": "连续",
+"lvl": 3,
+"first": 7080,
+"py": "lián xù",
+"en": "continuous; in a row"
+},
+{
+"w": "连续剧",
+"lvl": 3,
+"first": null,
+"py": "lián xù jù",
+"en": "serialized drama; dramatic series"
+},
+{
+"w": "凉水",
+"lvl": 3,
+"first": null,
+"py": "liáng shuǐ",
+"en": "cool water; unboiled water"
+},
+{
+"w": "领先",
+"lvl": 3,
+"first": null,
+"py": "lǐng xiān",
+"en": "to lead; to be in front"
+},
+{
+"w": "另一方面",
+"lvl": 3,
+"first": null,
+"py": "lìng yī fāng miàn",
+"en": "on the other hand; another aspect"
+},
+{
+"w": "路线",
+"lvl": 3,
+"first": null,
+"py": "lù xiàn",
+"en": "itinerary; route"
+},
+{
+"w": "旅行社",
+"lvl": 3,
+"first": 5454,
+"py": "lǚ xíng shè",
+"en": "travel agency"
+},
+{
+"w": "落后",
+"lvl": 3,
+"first": null,
+"py": "luò hòu",
+"en": "to fall behind; to lag (in technology etc)"
+},
+{
+"w": "媒体",
+"lvl": 3,
+"first": 5213,
+"py": "méi tǐ",
+"en": "media, esp. news media"
+},
+{
+"w": "美食",
+"lvl": 3,
+"first": 6771,
+"py": "měi shí",
+"en": "culinary delicacy; fine food"
+},
+{
+"w": "美术",
+"lvl": 3,
+"first": 6570,
+"py": "měi shù",
+"en": "art; fine arts"
+},
+{
+"w": "民间",
+"lvl": 3,
+"first": null,
+"py": "mín jiān",
+"en": "among the people; popular"
+},
+{
+"w": "明确",
+"lvl": 3,
+"first": 5752,
+"py": "míng què",
+"en": "clear-cut; definite; explicit; to clarify; to specify; to ma"
+},
+{
+"w": "奶茶",
+"lvl": 3,
+"first": 5318,
+"py": "nǎi chá",
+"en": "milk tea"
+},
+{
+"w": "男子",
+"lvl": 3,
+"first": 6981,
+"py": "nán zǐ",
+"en": "a man; a male"
+},
+{
+"w": "南部",
+"lvl": 3,
+"first": null,
+"py": "nán bù",
+"en": "southern part"
+},
+{
+"w": "难道",
+"lvl": 3,
+"first": null,
+"py": "nán dào",
+"en": "don't tell me ...; could it be that...?"
+},
+{
+"w": "难度",
+"lvl": 3,
+"first": null,
+"py": "nán dù",
+"en": "degree of difficulty"
+},
+{
+"w": "内心",
+"lvl": 3,
+"first": 5087,
+"py": "nèi xīn",
+"en": "heart; innermost being; (math.) incenter"
+},
+{
+"w": "能不能",
+"lvl": 3,
+"first": 6611,
+"py": "néng bùnéng",
+"en": "Can you"
+},
+{
+"w": "年初",
+"lvl": 3,
+"first": null,
+"py": "nián chū",
+"en": "beginning of the year"
+},
+{
+"w": "年代",
+"lvl": 3,
+"first": 6758,
+"py": "nián dài",
+"en": "a decade of a century (e.g. the Sixties); age"
+},
+{
+"w": "年底",
+"lvl": 3,
+"first": null,
+"py": "nián dǐ",
+"en": "the end of the year; year-end"
+},
+{
+"w": "年纪",
+"lvl": 3,
+"first": 6596,
+"py": "nián jì",
+"en": "age"
+},
+{
+"w": "农民",
+"lvl": 3,
+"first": 6531,
+"py": "nóng mín",
+"en": "peasant; farmer"
+},
+{
+"w": "女子",
+"lvl": 3,
+"first": null,
+"py": "nǚ zǐ",
+"en": "woman; female"
+},
+{
+"w": "排名",
+"lvl": 3,
+"first": null,
+"py": "pái míng",
+"en": "to rank (1st, 2nd etc); ranking"
+},
+{
+"w": "批准",
+"lvl": 3,
+"first": null,
+"py": "pī zhǔn",
+"en": "to approve; to ratify"
+},
+{
+"w": "皮包",
+"lvl": 3,
+"first": 6871,
+"py": "pí bāo",
+"en": "handbag; briefcase"
+},
+{
+"w": "票价",
+"lvl": 3,
+"first": null,
+"py": "piào jià",
+"en": "ticket price; fare; admission fee"
+},
+{
+"w": "评价",
+"lvl": 3,
+"first": null,
+"py": "píng jià",
+"en": "to evaluate; to assess"
+},
+{
+"w": "普及",
+"lvl": 3,
+"first": null,
+"py": "pǔ jí",
+"en": "to spread extensively; to generalize"
+},
+{
+"w": "前后",
+"lvl": 3,
+"first": null,
+"py": "qián hòu",
+"en": "around; from beginning to end"
+},
+{
+"w": "前进",
+"lvl": 3,
+"first": 7072,
+"py": "qián jìn",
+"en": "to go forward; to forge ahead"
+},
+{
+"w": "前往",
+"lvl": 3,
+"first": 6300,
+"py": "qián wǎng",
+"en": "to leave for; to proceed towards; to go to"
+},
+{
+"w": "强大",
+"lvl": 3,
+"first": 6573,
+"py": "qiáng dà",
+"en": "large; formidable"
+},
+{
+"w": "强调",
+"lvl": 3,
+"first": null,
+"py": "qiáng diào",
+"en": "to emphasize (a statement); to stress"
+},
+{
+"w": "情感",
+"lvl": 3,
+"first": null,
+"py": "qíng gǎn",
+"en": "feeling; emotion"
+},
+{
+"w": "请教",
+"lvl": 3,
+"first": 5493,
+"py": "qǐng jiào",
+"en": "to ask for guidance; to consult"
+},
+{
+"w": "球迷",
+"lvl": 3,
+"first": null,
+"py": "qiú mí",
+"en": "fan (ball sports)"
+},
+{
+"w": "全场",
+"lvl": 3,
+"first": null,
+"py": "quán chǎng",
+"en": "everyone present; the whole audience"
+},
+{
+"w": "缺点",
+"lvl": 3,
+"first": 5749,
+"py": "quē diǎn",
+"en": "weak point; fault"
+},
+{
+"w": "确实",
+"lvl": 3,
+"first": 6253,
+"py": "què shí",
+"en": "indeed; really"
+},
+{
+"w": "人才",
+"lvl": 3,
+"first": null,
+"py": "rén cái",
+"en": "talent; talented person"
+},
+{
+"w": "人员",
+"lvl": 3,
+"first": 7119,
+"py": "rén yuán",
+"en": "staff; crew"
+},
+{
+"w": "认出",
+"lvl": 3,
+"first": null,
+"py": "rèn chū",
+"en": "recognition; to recognize"
+},
+{
+"w": "认可",
+"lvl": 3,
+"first": null,
+"py": "rèn kě",
+"en": "to approve; approval"
+},
+{
+"w": "日常",
+"lvl": 3,
+"first": 5920,
+"py": "rì cháng",
+"en": "day-to-day; daily; everyday"
+},
+{
+"w": "商业",
+"lvl": 3,
+"first": null,
+"py": "shāng yè",
+"en": "business; trade"
+},
+{
+"w": "上来",
+"lvl": 3,
+"first": 6839,
+"py": "shàng lái",
+"en": "to come up; to approach"
+},
+{
+"w": "上升",
+"lvl": 3,
+"first": 6340,
+"py": "shàng shēng",
+"en": "to rise; to go up"
+},
+{
+"w": "上衣",
+"lvl": 3,
+"first": null,
+"py": "shàng yī",
+"en": "jacket; upper outer garment"
+},
+{
+"w": "设立",
+"lvl": 3,
+"first": null,
+"py": "shè lì",
+"en": "to set up; to establish"
+},
+{
+"w": "深刻",
+"lvl": 3,
+"first": null,
+"py": "shēn kè",
+"en": "profound; deep"
+},
+{
+"w": "生存",
+"lvl": 3,
+"first": 5013,
+"py": "shēng cún",
+"en": "to exist; to survive"
+},
+{
+"w": "生动",
+"lvl": 3,
+"first": 5175,
+"py": "shēng dòng",
+"en": "vivid; lively"
+},
+{
+"w": "生长",
+"lvl": 3,
+"first": 7161,
+"py": "shēng zhǎng",
+"en": "to grow; to grow up"
+},
+{
+"w": "时刻",
+"lvl": 3,
+"first": null,
+"py": "shí kè",
+"en": "time; juncture"
+},
+{
+"w": "实际上",
+"lvl": 3,
+"first": null,
+"py": "shí jì shàng",
+"en": "in fact; in reality"
+},
+{
+"w": "实力",
+"lvl": 3,
+"first": null,
+"py": "shí lì",
+"en": "strength"
+},
+{
+"w": "实验室",
+"lvl": 3,
+"first": null,
+"py": "shí yàn shì",
+"en": "laboratory"
+},
+{
+"w": "始终",
+"lvl": 3,
+"first": null,
+"py": "shǐ zhōng",
+"en": "from beginning to end; all along"
+},
+{
+"w": "世界杯",
+"lvl": 3,
+"first": null,
+"py": "Shì jiè bēi",
+"en": "World Cup"
+},
+{
+"w": "事实上",
+"lvl": 3,
+"first": null,
+"py": "shì shí shàng",
+"en": "in fact; in reality"
+},
+{
+"w": "事业",
+"lvl": 3,
+"first": null,
+"py": "shì yè",
+"en": "undertaking; project"
+},
+{
+"w": "试题",
+"lvl": 3,
+"first": null,
+"py": "shì tí",
+"en": "exam question; test topic"
+},
+{
+"w": "试验",
+"lvl": 3,
+"first": 5141,
+"py": "shì yàn",
+"en": "experiment; test"
+},
+{
+"w": "适用",
+"lvl": 3,
+"first": null,
+"py": "shì yòng",
+"en": "to be applicable"
+},
+{
+"w": "收看",
+"lvl": 3,
+"first": null,
+"py": "shōu kàn",
+"en": "to watch (a TV program)"
+},
+{
+"w": "收听",
+"lvl": 3,
+"first": null,
+"py": "shōu tīng",
+"en": "to listen to (a radio broadcast)"
+},
+{
+"w": "熟人",
+"lvl": 3,
+"first": null,
+"py": "shú rén",
+"en": "acquaintance; friend"
+},
+{
+"w": "数量",
+"lvl": 3,
+"first": 5423,
+"py": "shù liàng",
+"en": "amount; quantity"
+},
+{
+"w": "所长",
+"lvl": 3,
+"first": null,
+"py": "suǒ cháng",
+"en": "what one is good at"
+},
+{
+"w": "谈话",
+"lvl": 3,
+"first": null,
+"py": "tán huà",
+"en": "to talk (with sb); to have a conversation"
+},
+{
+"w": "特色",
+"lvl": 3,
+"first": 5590,
+"py": "tè sè",
+"en": "characteristic; distinguishing feature or quality"
+},
+{
+"w": "提前",
+"lvl": 3,
+"first": null,
+"py": "tí qián",
+"en": "to shift to an earlier date; to do sth ahead of time"
+},
+{
+"w": "体会",
+"lvl": 3,
+"first": null,
+"py": "tǐ huì",
+"en": "to know from experience; to learn through experience"
+},
+{
+"w": "体现",
+"lvl": 3,
+"first": null,
+"py": "tǐ xiàn",
+"en": "to embody; to reflect"
+},
+{
+"w": "体验",
+"lvl": 3,
+"first": null,
+"py": "tǐ yàn",
+"en": "to experience for oneself"
+},
+{
+"w": "通信",
+"lvl": 3,
+"first": null,
+"py": "tōng xìn",
+"en": "to correspond (by letter etc); to communicate"
+},
+{
+"w": "头脑",
+"lvl": 3,
+"first": null,
+"py": "tóu nǎo",
+"en": "brains; mind"
+},
+{
+"w": "突出",
+"lvl": 3,
+"first": null,
+"py": "tū chū",
+"en": "prominent; outstanding"
+},
+{
+"w": "图画",
+"lvl": 3,
+"first": null,
+"py": "tú huà",
+"en": "drawing; picture"
+},
+{
+"w": "团体",
+"lvl": 3,
+"first": null,
+"py": "tuán tǐ",
+"en": "group; organization"
+},
+{
+"w": "推广",
+"lvl": 3,
+"first": null,
+"py": "tuī guǎng",
+"en": "to extend; to spread"
+},
+{
+"w": "推进",
+"lvl": 3,
+"first": null,
+"py": "tuī jìn",
+"en": "to impel; to carry forward"
+},
+{
+"w": "推开",
+"lvl": 3,
+"first": null,
+"py": "tuī kāi",
+"en": "to push open (a gate etc); to push away"
+},
+{
+"w": "外文",
+"lvl": 3,
+"first": null,
+"py": "wài wén",
+"en": "foreign language (written)"
+},
+{
+"w": "完美",
+"lvl": 3,
+"first": null,
+"py": "wán měi",
+"en": "perfect"
+},
+{
+"w": "完善",
+"lvl": 3,
+"first": null,
+"py": "wán shàn",
+"en": "(of systems, facilities etc) comprehensive; well-developed"
+},
+{
+"w": "往往",
+"lvl": 3,
+"first": 6959,
+"py": "wǎng wǎng",
+"en": "usually; in many cases"
+},
+{
+"w": "危害",
+"lvl": 3,
+"first": null,
+"py": "wēi hài",
+"en": "to jeopardize; to harm"
+},
+{
+"w": "文明",
+"lvl": 3,
+"first": 5299,
+"py": "wén míng",
+"en": "civilized; civilization"
+},
+{
+"w": "文学",
+"lvl": 3,
+"first": null,
+"py": "wén xué",
+"en": "literature"
+},
+{
+"w": "文字",
+"lvl": 3,
+"first": null,
+"py": "wén zì",
+"en": "character; script"
+},
+{
+"w": "舞台",
+"lvl": 3,
+"first": 5824,
+"py": "wǔ tái",
+"en": "(lit. and fig.) stage; arena"
+},
+{
+"w": "下面",
+"lvl": 3,
+"first": 5740,
+"py": "xià miàn",
+"en": "below; under"
+},
+{
+"w": "现代化",
+"lvl": 3,
+"first": null,
+"py": "xiàn dài huà",
+"en": "modernization"
+},
+{
+"w": "现金",
+"lvl": 3,
+"first": 5719,
+"py": "xiàn jīn",
+"en": "cash"
+},
+{
+"w": "现实",
+"lvl": 3,
+"first": null,
+"py": "xiàn shí",
+"en": "reality; actuality"
+},
+{
+"w": "相关",
+"lvl": 3,
+"first": null,
+"py": "xiāng guān",
+"en": "related; relevant"
+},
+{
+"w": "相似",
+"lvl": 3,
+"first": 5718,
+"py": "xiāng sì",
+"en": "similar; alike"
+},
+{
+"w": "香蕉",
+"lvl": 3,
+"first": null,
+"py": "xiāng jiāo",
+"en": "banana"
+},
+{
+"w": "消费",
+"lvl": 3,
+"first": null,
+"py": "xiāo fèi",
+"en": "to consume; to spend"
+},
+{
+"w": "形成",
+"lvl": 3,
+"first": 7187,
+"py": "xíng chéng",
+"en": "to form; to take shape"
+},
+{
+"w": "形式",
+"lvl": 3,
+"first": null,
+"py": "xíng shì",
+"en": "outer appearance; form"
+},
+{
+"w": "形象",
+"lvl": 3,
+"first": null,
+"py": "xíng xiàng",
+"en": "image; form"
+},
+{
+"w": "性别",
+"lvl": 3,
+"first": null,
+"py": "xìng bié",
+"en": "gender; sex"
+},
+{
+"w": "需求",
+"lvl": 3,
+"first": null,
+"py": "xū qiú",
+"en": "requirement; to require"
+},
+{
+"w": "学费",
+"lvl": 3,
+"first": null,
+"py": "xué fèi",
+"en": "tuition fee; tuition"
+},
+{
+"w": "眼前",
+"lvl": 3,
+"first": null,
+"py": "yǎn qián",
+"en": "before one's eyes; now"
+},
+{
+"w": "一方面",
+"lvl": 3,
+"first": null,
+"py": "yī fāng miàn",
+"en": "on the one hand"
+},
+{
+"w": "衣架",
+"lvl": 3,
+"first": null,
+"py": "yī jià",
+"en": "clothes hanger; clothes rack"
+},
+{
+"w": "以来",
+"lvl": 3,
+"first": null,
+"py": "yǐ lái",
+"en": "since (a previous event)"
+},
+{
+"w": "意外",
+"lvl": 3,
+"first": null,
+"py": "yì wài",
+"en": "unexpected; accident"
+},
+{
+"w": "因此",
+"lvl": 3,
+"first": null,
+"py": "yīn cǐ",
+"en": "thus; consequently; as a result"
+},
+{
+"w": "银牌",
+"lvl": 3,
+"first": 6859,
+"py": "yín pái",
+"en": "silver medal"
+},
+{
+"w": "应当",
+"lvl": 3,
+"first": 6337,
+"py": "yīng dāng",
+"en": "should; ought to"
+},
+{
+"w": "应用",
+"lvl": 3,
+"first": null,
+"py": "yìng yòng",
+"en": "to put to use; to apply"
+},
+{
+"w": "迎接",
+"lvl": 3,
+"first": null,
+"py": "yíng jiē",
+"en": "to welcome; to greet"
+},
+{
+"w": "营养",
+"lvl": 3,
+"first": 6956,
+"py": "yíng yǎng",
+"en": "nutrition; nourishment"
+},
+{
+"w": "影视",
+"lvl": 3,
+"first": null,
+"py": "yǐng shì",
+"en": "movies and television"
+},
+{
+"w": "优势",
+"lvl": 3,
+"first": null,
+"py": "yōu shì",
+"en": "superiority; dominance"
+},
+{
+"w": "邮箱",
+"lvl": 3,
+"first": 6740,
+"py": "yóu xiāng",
+"en": "mailbox; post office box"
+},
+{
+"w": "有的是",
+"lvl": 3,
+"first": null,
+"py": "yǒu de shì",
+"en": "have plenty of; there's no lack of"
+},
+{
+"w": "预报",
+"lvl": 3,
+"first": 6870,
+"py": "yù bào",
+"en": "forecast"
+},
+{
+"w": "预防",
+"lvl": 3,
+"first": 5765,
+"py": "yù fáng",
+"en": "to prevent; to take precautions against"
+},
+{
+"w": "预计",
+"lvl": 3,
+"first": null,
+"py": "yù jì",
+"en": "to forecast; to predict"
+},
+{
+"w": "预习",
+"lvl": 3,
+"first": null,
+"py": "yù xí",
+"en": "to prepare a lesson"
+},
+{
+"w": "早已",
+"lvl": 3,
+"first": null,
+"py": "zǎo yǐ",
+"en": "for a long time; long since; (dialect) in the past"
+},
+{
+"w": "长处",
+"lvl": 3,
+"first": null,
+"py": "cháng chù",
+"en": "good aspects; strong points"
+},
+{
+"w": "长期",
+"lvl": 3,
+"first": null,
+"py": "cháng qī",
+"en": "long term; long time"
+},
+{
+"w": "整体",
+"lvl": 3,
+"first": null,
+"py": "zhěng tǐ",
+"en": "whole entity; entire body"
+},
+{
+"w": "整整",
+"lvl": 3,
+"first": null,
+"py": "zhěng zhěng",
+"en": "whole; full"
+},
+{
+"w": "正式",
+"lvl": 3,
+"first": 5390,
+"py": "zhèng shì",
+"en": "formal; official"
+},
+{
+"w": "支付",
+"lvl": 3,
+"first": 5521,
+"py": "zhī fù",
+"en": "to pay (money)"
+},
+{
+"w": "直播",
+"lvl": 3,
+"first": null,
+"py": "zhí bō",
+"en": "(TV, radio) to broadcast live; live broadcast"
+},
+{
+"w": "直到",
+"lvl": 3,
+"first": 5731,
+"py": "zhí dào",
+"en": "until"
+},
+{
+"w": "职工",
+"lvl": 3,
+"first": null,
+"py": "zhí gōng",
+"en": "workers; staff"
+},
+{
+"w": "指导",
+"lvl": 3,
+"first": null,
+"py": "zhǐ dǎo",
+"en": "to guide; to give directions"
+},
+{
+"w": "至少",
+"lvl": 3,
+"first": 5894,
+"py": "zhì shǎo",
+"en": "at least; (to say the) least"
+},
+{
+"w": "志愿",
+"lvl": 3,
+"first": null,
+"py": "zhì yuàn",
+"en": "aspiration; ambition"
+},
+{
+"w": "志愿者",
+"lvl": 3,
+"first": null,
+"py": "zhì yuàn zhě",
+"en": "volunteer"
+},
+{
+"w": "中部",
+"lvl": 3,
+"first": null,
+"py": "zhōng bù",
+"en": "middle part; central section"
+},
+{
+"w": "中华民族",
+"lvl": 3,
+"first": null,
+"py": "Zhōng huá mín zú",
+"en": "the Chinese nation; the Chinese people (collective reference"
+},
+{
+"w": "种子",
+"lvl": 3,
+"first": 6484,
+"py": "zhǒng zi",
+"en": "seed"
+},
+{
+"w": "重大",
+"lvl": 3,
+"first": null,
+"py": "zhòng dà",
+"en": "great; important"
+},
+{
+"w": "主动",
+"lvl": 3,
+"first": null,
+"py": "zhǔ dòng",
+"en": "to take the initiative; to do sth of one's own accord"
+},
+{
+"w": "主张",
+"lvl": 3,
+"first": 6613,
+"py": "zhǔ zhāng",
+"en": "to advocate; to stand for"
+},
+{
+"w": "专题",
+"lvl": 3,
+"first": null,
+"py": "zhuān tí",
+"en": "specific topic (addressed by a book, lecture, TV program etc"
+},
+{
+"w": "状态",
+"lvl": 3,
+"first": 5043,
+"py": "zhuàng tài",
+"en": "condition; state; state of affairs"
+},
+{
+"w": "资格",
+"lvl": 3,
+"first": null,
+"py": "zī gé",
+"en": "qualifications; seniority"
+},
+{
+"w": "自从",
+"lvl": 3,
+"first": 5043,
+"py": "zì cóng",
+"en": "since (a time); ever since"
+},
+{
+"w": "自觉",
+"lvl": 3,
+"first": null,
+"py": "zì jué",
+"en": "conscious; aware"
+},
+{
+"w": "自身",
+"lvl": 3,
+"first": 5715,
+"py": "zì shēn",
+"en": "itself; oneself"
+},
+{
+"w": "自主",
+"lvl": 3,
+"first": null,
+"py": "zì zhǔ",
+"en": "independent; to act for oneself"
+},
+{
+"w": "子女",
+"lvl": 3,
+"first": 6833,
+"py": "zǐ nǚ",
+"en": "children; sons and daughters"
+},
+{
+"w": "总结",
+"lvl": 3,
+"first": null,
+"py": "zǒng jié",
+"en": "to sum up; to conclude"
+},
+{
+"w": "组合",
+"lvl": 3,
+"first": null,
+"py": "zǔ hé",
+"en": "to assemble; to combine"
+},
+{
+"w": "做客",
+"lvl": 3,
+"first": null,
+"py": "zuò kè",
+"en": "to be a guest or visitor"
+}
+],
+"weak": [
+{
+"w": "白天",
+"lvl": 1,
+"first": 1033,
+"py": "bái tiān",
+"en": "daytime; during the day"
+},
+{
+"w": "半年",
+"lvl": 1,
+"first": 1768,
+"py": "bàn nián",
+"en": "half a year"
+},
+{
+"w": "帮忙",
+"lvl": 1,
+"first": 959,
+"py": "bāng máng",
+"en": "to help; to lend a hand"
+},
+{
+"w": "包子",
+"lvl": 1,
+"first": 2113,
+"py": "bāo zi",
+"en": "bao (steamed stuffed bun)"
+},
+{
+"w": "不大",
+"lvl": 1,
+"first": 1366,
+"py": "bù dà",
+"en": "not very; not too"
+},
+{
+"w": "不用",
+"lvl": 1,
+"first": 3590,
+"py": "bù yòng",
+"en": "need not"
+},
+{
+"w": "车上",
+"lvl": 1,
+"first": 5614,
+"py": "chē shàng",
+"en": "Car"
+},
+{
+"w": "第二",
+"lvl": 1,
+"first": 5738,
+"py": "dì èr",
+"en": "second; number two"
+},
+{
+"w": "电影院",
+"lvl": 1,
+"first": 4413,
+"py": "diàn yǐng yuàn",
+"en": "cinema; movie theater"
+},
+{
+"w": "放学",
+"lvl": 1,
+"first": 983,
+"py": "fàng xué",
+"en": "to dismiss students at the end of the school day"
+},
+{
+"w": "好听",
+"lvl": 1,
+"first": 272,
+"py": "hǎo tīng",
+"en": "pleasant to hear"
+},
+{
+"w": "后天",
+"lvl": 1,
+"first": 4583,
+"py": "hòu tiān",
+"en": "the day after tomorrow; life after birth (the period in whic"
+},
+{
+"w": "机票",
+"lvl": 1,
+"first": 2965,
+"py": "jī piào",
+"en": "air ticket; passenger ticket"
+},
+{
+"w": "进来",
+"lvl": 1,
+"first": 2425,
+"py": "jìn lái",
+"en": "to come in"
+},
+{
+"w": "开玩笑",
+"lvl": 1,
+"first": 1815,
+"py": "kāi wán xiào",
+"en": "to play a joke; to make fun of"
+},
+{
+"w": "来到",
+"lvl": 1,
+"first": 2506,
+"py": "lái dào",
+"en": "to arrive; to come"
+},
+{
+"w": "路口",
+"lvl": 1,
+"first": 2822,
+"py": "lù kǒu",
+"en": "crossing; intersection (of roads)"
+},
+{
+"w": "男孩儿",
+"lvl": 1,
+"first": 2128,
+"py": "nán hái r",
+"en": "erhua variant of 男孩; boy"
+},
+{
+"w": "南边",
+"lvl": 1,
+"first": 2093,
+"py": "nán bian",
+"en": "south; south side"
+},
+{
+"w": "女孩儿",
+"lvl": 1,
+"first": 4837,
+"py": "nǚ hái r",
+"en": "erhua variant of 女孩; girl"
+},
+{
+"w": "请假",
+"lvl": 1,
+"first": 2146,
+"py": "qǐng jià",
+"en": "to request leave of absence"
+},
+{
+"w": "请坐",
+"lvl": 1,
+"first": 458,
+"py": "qǐng zuò",
+"en": "please, have a seat"
+},
+{
+"w": "上午",
+"lvl": 1,
+"first": 2110,
+"py": "shàng wǔ",
+"en": "morning"
+},
+{
+"w": "书包",
+"lvl": 1,
+"first": 2494,
+"py": "shū bāo",
+"en": "schoolbag; satchel"
+},
+{
+"w": "书店",
+"lvl": 1,
+"first": 4073,
+"py": "shū diàn",
+"en": "bookstore"
+},
+{
+"w": "晚饭",
+"lvl": 1,
+"first": 1805,
+"py": "wǎn fàn",
+"en": "evening meal; dinner"
+},
+{
+"w": "洗手间",
+"lvl": 1,
+"first": 3985,
+"py": "xǐ shǒu jiān",
+"en": "toilet; lavatory"
+},
+{
+"w": "小孩儿",
+"lvl": 1,
+"first": 6720,
+"py": "xiǎo hái r",
+"en": "erhua variant of 小孩; child"
+},
+{
+"w": "页",
+"lvl": 1,
+"first": 799,
+"py": "xié",
+"en": "head"
+},
+{
+"w": "一点儿",
+"lvl": 1,
+"first": 177,
+"py": "yī diǎn r",
+"en": "erhua variant of 一点; a bit; a little bit"
+},
+{
+"w": "一下儿",
+"lvl": 1,
+"first": 291,
+"py": "yī xià r",
+"en": "erhua variant of 一下; one time; once"
+},
+{
+"w": "有的",
+"lvl": 1,
+"first": 2099,
+"py": "yǒu de",
+"en": "(there are) some (who are...); some (exist)"
+},
+{
+"w": "有时候",
+"lvl": 1,
+"first": 3382,
+"py": "yǒu shí hou",
+"en": "sometimes"
+},
+{
+"w": "有一些",
+"lvl": 1,
+"first": 3558,
+"py": "yǒu yī xiē",
+"en": "somewhat; rather"
+},
+{
+"w": "有用",
+"lvl": 1,
+"first": 1971,
+"py": "yǒu yòng",
+"en": "useful"
+},
+{
+"w": "再见",
+"lvl": 1,
+"first": 2271,
+"py": "zài jiàn",
+"en": "goodbye; see you again later"
+},
+{
+"w": "早饭",
+"lvl": 1,
+"first": 2055,
+"py": "zǎo fàn",
+"en": "breakfast"
+},
+{
+"w": "中午",
+"lvl": 1,
+"first": 1083,
+"py": "zhōng wǔ",
+"en": "noon; midday"
+},
+{
+"w": "中学",
+"lvl": 1,
+"first": 1564,
+"py": "zhōng xué",
+"en": "middle school"
+},
+{
+"w": "办法",
+"lvl": 2,
+"first": 473,
+"py": "bàn fǎ",
+"en": "means; method"
+},
+{
+"w": "半夜",
+"lvl": 2,
+"first": 2044,
+"py": "bàn yè",
+"en": "midnight; in the middle of the night"
+},
+{
+"w": "北方",
+"lvl": 2,
+"first": 3922,
+"py": "běi fāng",
+"en": "north; the northern part a country"
+},
+{
+"w": "不但",
+"lvl": 2,
+"first": 1504,
+"py": "bù dàn",
+"en": "not only (... but also ...)"
+},
+{
+"w": "不如",
+"lvl": 2,
+"first": 3818,
+"py": "bù rú",
+"en": "not equal to; not as good as"
+},
+{
+"w": "菜单",
+"lvl": 2,
+"first": 2323,
+"py": "cài dān",
+"en": "menu"
+},
+{
+"w": "打印",
+"lvl": 2,
+"first": 2916,
+"py": "dǎ yìn",
+"en": "to affix a seal; to stamp"
+},
+{
+"w": "大人",
+"lvl": 2,
+"first": 2971,
+"py": "dà ren",
+"en": "adult; grownup"
+},
+{
+"w": "当时",
+"lvl": 2,
+"first": 400,
+"py": "dāng shí",
+"en": "then; at that time"
+},
+{
+"w": "东北",
+"lvl": 2,
+"first": 3594,
+"py": "Dōng běi",
+"en": "Northeast China; Manchuria"
+},
+{
+"w": "多久",
+"lvl": 2,
+"first": 1853,
+"py": "duō jiǔ",
+"en": "(of time) how long?; (not) a long time"
+},
+{
+"w": "多数",
+"lvl": 2,
+"first": 2910,
+"py": "duō shù",
+"en": "majority; most"
+},
+{
+"w": "分钟",
+"lvl": 2,
+"first": 772,
+"py": "fēn zhōng",
+"en": "minute"
+},
+{
+"w": "感动",
+"lvl": 2,
+"first": 4733,
+"py": "gǎn dòng",
+"en": "to move (sb); to touch (sb emotionally)"
+},
+{
+"w": "干活儿",
+"lvl": 2,
+"first": 1965,
+"py": "gàn huó r",
+"en": "erhua variant of 干活; (coll.) to work"
+},
+{
+"w": "个子",
+"lvl": 2,
+"first": 2171,
+"py": "gè zi",
+"en": "height; stature"
+},
+{
+"w": "公共汽车",
+"lvl": 2,
+"first": 2850,
+"py": "gōng gòng qì chē",
+"en": "bus"
+},
+{
+"w": "公交车",
+"lvl": 2,
+"first": 2994,
+"py": "gōng jiāo chē",
+"en": "public transport vehicle; town bus"
+},
+{
+"w": "公平",
+"lvl": 2,
+"first": 1959,
+"py": "gōng píng",
+"en": "fair; impartial"
+},
+{
+"w": "广告",
+"lvl": 2,
+"first": 3051,
+"py": "guǎng gào",
+"en": "to advertise; a commercial"
+},
+{
+"w": "好久",
+"lvl": 2,
+"first": 3022,
+"py": "hǎo jiǔ",
+"en": "quite a while"
+},
+{
+"w": "忽然",
+"lvl": 2,
+"first": 3412,
+"py": "hū rán",
+"en": "suddenly; all of a sudden"
+},
+{
+"w": "假期",
+"lvl": 2,
+"first": 2118,
+"py": "jià qī",
+"en": "vacation"
+},
+{
+"w": "讲话",
+"lvl": 2,
+"first": 4183,
+"py": "jiǎng huà",
+"en": "a speech; to speak"
+},
+{
+"w": "接下来",
+"lvl": 2,
+"first": 931,
+"py": "jiē xià lái",
+"en": "to accept; to take"
+},
+{
+"w": "接着",
+"lvl": 2,
+"first": 3702,
+"py": "jiē zhe",
+"en": "to catch and hold on; to continue"
+},
+{
+"w": "节目",
+"lvl": 2,
+"first": 4044,
+"py": "jié mù",
+"en": "program; item (on a program)"
+},
+{
+"w": "可是",
+"lvl": 2,
+"first": 1169,
+"py": "kě shì",
+"en": "but; however; (used for emphasis) indeed"
+},
+{
+"w": "老年",
+"lvl": 2,
+"first": 3165,
+"py": "lǎo nián",
+"en": "elderly; old age"
+},
+{
+"w": "凉快",
+"lvl": 2,
+"first": 4480,
+"py": "liáng kuai",
+"en": "nice and cold; pleasantly cool"
+},
+{
+"w": "零下",
+"lvl": 2,
+"first": 4853,
+"py": "líng xià",
+"en": "below zero"
+},
+{
+"w": "拿出",
+"lvl": 2,
+"first": 2186,
+"py": "ná chū",
+"en": "to take out; to put out"
+},
+{
+"w": "难过",
+"lvl": 2,
+"first": 667,
+"py": "nán guò",
+"en": "to feel sad; to feel unwell"
+},
+{
+"w": "年级",
+"lvl": 2,
+"first": 1003,
+"py": "nián jí",
+"en": "grade; year (in school, college etc)"
+},
+{
+"w": "平等",
+"lvl": 2,
+"first": 4797,
+"py": "píng děng",
+"en": "equal; equality"
+},
+{
+"w": "平时",
+"lvl": 2,
+"first": 4270,
+"py": "píng shí",
+"en": "ordinarily; in normal times"
+},
+{
+"w": "球鞋",
+"lvl": 2,
+"first": 3931,
+"py": "qiú xié",
+"en": "athletic shoes"
+},
+{
+"w": "日报",
+"lvl": 2,
+"first": 2347,
+"py": "rì bào",
+"en": "daily newspaper"
+},
+{
+"w": "入口",
+"lvl": 2,
+"first": 2893,
+"py": "rù kǒu",
+"en": "entrance; to import"
+},
+{
+"w": "商量",
+"lvl": 2,
+"first": 1952,
+"py": "shāng liang",
+"en": "to consult; to talk over"
+},
+{
+"w": "上周",
+"lvl": 2,
+"first": 2709,
+"py": "shàng zhōu",
+"en": "last week"
+},
+{
+"w": "少年",
+"lvl": 2,
+"first": 2963,
+"py": "shào nián",
+"en": "early youth; youngster"
+},
+{
+"w": "少数",
+"lvl": 2,
+"first": 3310,
+"py": "shǎo shù",
+"en": "small number; few"
+},
+{
+"w": "什么样",
+"lvl": 2,
+"first": 1822,
+"py": "shén me yàng",
+"en": "what kind?; what sort?"
+},
+{
+"w": "生词",
+"lvl": 2,
+"first": 1878,
+"py": "shēng cí",
+"en": "new word (in textbook); word that is unfamiliar or not yet s"
+},
+{
+"w": "送到",
+"lvl": 2,
+"first": 2748,
+"py": "sòng dào",
+"en": "Deliver"
+},
+{
+"w": "送给",
+"lvl": 2,
+"first": 1490,
+"py": "sòng gěi",
+"en": "to send; to give as a present"
+},
+{
+"w": "随时",
+"lvl": 2,
+"first": 1731,
+"py": "suí shí",
+"en": "at any time; at all times; at the right time; whenever neces"
+},
+{
+"w": "停车场",
+"lvl": 2,
+"first": 3490,
+"py": "tíng chē chǎng",
+"en": "parking lot; car park"
+},
+{
+"w": "同时",
+"lvl": 2,
+"first": 2425,
+"py": "tóng shí",
+"en": "at the same time; simultaneously"
+},
+{
+"w": "晚会",
+"lvl": 2,
+"first": 4377,
+"py": "wǎn huì",
+"en": "evening party"
+},
+{
+"w": "温度",
+"lvl": 2,
+"first": 3719,
+"py": "wēn dù",
+"en": "temperature"
+},
+{
+"w": "西南",
+"lvl": 2,
+"first": 3636,
+"py": "xī nán",
+"en": "southwest"
+},
+{
+"w": "下周",
+"lvl": 2,
+"first": 4989,
+"py": "xià zhōu",
+"en": "next week"
+},
+{
+"w": "相机",
+"lvl": 2,
+"first": 2747,
+"py": "xiàng jī",
+"en": "camera (abbr. for 照相机); at the opportune moment"
+},
+{
+"w": "校长",
+"lvl": 2,
+"first": 1190,
+"py": "xiào zhǎng",
+"en": "(college, university) president; headmaster"
+},
+{
+"w": "笑话儿",
+"lvl": 2,
+"first": 1085,
+"py": "xiàohuar5",
+"en": "Joke"
+},
+{
+"w": "信号",
+"lvl": 2,
+"first": 2047,
+"py": "xìn hào",
+"en": "signal"
+},
+{
+"w": "信息",
+"lvl": 2,
+"first": 3132,
+"py": "xìn xī",
+"en": "information; news"
+},
+{
+"w": "星星",
+"lvl": 2,
+"first": 2354,
+"py": "xīng xing",
+"en": "(coll.) a star; the stars in the sky"
+},
+{
+"w": "学期",
+"lvl": 2,
+"first": 1471,
+"py": "xué qī",
+"en": "term; semester"
+},
+{
+"w": "药片",
+"lvl": 2,
+"first": 4614,
+"py": "yào piàn",
+"en": "a (medicine) pill or tablet"
+},
+{
+"w": "一共",
+"lvl": 2,
+"first": 3577,
+"py": "yī gòng",
+"en": "altogether"
+},
+{
+"w": "一路顺风",
+"lvl": 2,
+"first": 4647,
+"py": "yī lù shùn fēng",
+"en": "to have a pleasant journey (idiom)"
+},
+{
+"w": "一生",
+"lvl": 2,
+"first": 2685,
+"py": "yī shēng",
+"en": "all one's life; throughout one's life"
+},
+{
+"w": "以后",
+"lvl": 2,
+"first": 1451,
+"py": "yǐ hòu",
+"en": "after; later"
+},
+{
+"w": "以上",
+"lvl": 2,
+"first": 7031,
+"py": "yǐ shàng",
+"en": "that level or higher; that amount or more"
+},
+{
+"w": "以外",
+"lvl": 2,
+"first": 2217,
+"py": "yǐ wài",
+"en": "apart from; other than"
+},
+{
+"w": "以下",
+"lvl": 2,
+"first": 4904,
+"py": "yǐ xià",
+"en": "that level or lower; that amount or less"
+},
+{
+"w": "音乐会",
+"lvl": 2,
+"first": 1217,
+"py": "yīn yuè huì",
+"en": "concert"
+},
+{
+"w": "有点儿",
+"lvl": 2,
+"first": 674,
+"py": "yǒu diǎn r",
+"en": "slightly; a little"
+},
+{
+"w": "有空儿",
+"lvl": 2,
+"first": 1671,
+"py": "yǒukòngr5",
+"en": "available"
+},
+{
+"w": "有一点儿",
+"lvl": 2,
+"first": 535,
+"py": "yǒu yī diǎn r",
+"en": "a bit; a little"
+},
+{
+"w": "月亮",
+"lvl": 2,
+"first": 2678,
+"py": "yuè liang",
+"en": "the moon"
+},
+{
+"w": "咱",
+"lvl": 2,
+"first": 589,
+"py": "zán",
+"en": "variant of 咱"
+},
+{
+"w": "咱们",
+"lvl": 2,
+"first": 589,
+"py": "zán men",
+"en": "we or us (including both the speaker and the person(s) spoke"
+},
+{
+"w": "早晨",
+"lvl": 2,
+"first": 1933,
+"py": "zǎo chén",
+"en": "early morning; also pr. [zǎo chen]"
+},
+{
+"w": "早就",
+"lvl": 2,
+"first": 2029,
+"py": "zǎo jiù",
+"en": "already at an earlier time"
+},
+{
+"w": "怎样",
+"lvl": 2,
+"first": 1027,
+"py": "zěn yàng",
+"en": "how; what kind"
+},
+{
+"w": "照相",
+"lvl": 2,
+"first": 3543,
+"py": "zhào xiàng",
+"en": "to take a photograph"
+},
+{
+"w": "正确",
+"lvl": 2,
+"first": 1200,
+"py": "zhèng què",
+"en": "correct; sound; right; proper"
+},
+{
+"w": "正是",
+"lvl": 2,
+"first": 4212,
+"py": "zhèng shì",
+"en": "is precisely"
+},
+{
+"w": "重复",
+"lvl": 2,
+"first": 2034,
+"py": "chóng fù",
+"en": "to repeat; to duplicate"
+},
+{
+"w": "走过",
+"lvl": 2,
+"first": 3397,
+"py": "zǒu guò",
+"en": "to walk past; to pass by"
+},
+{
+"w": "做饭",
+"lvl": 2,
+"first": 1943,
+"py": "zuò fàn",
+"en": "to prepare a meal; to cook"
+},
+{
+"w": "安装",
+"lvl": 3,
+"first": 1880,
+"py": "ān zhuāng",
+"en": "to install; to erect"
+},
+{
+"w": "把握",
+"lvl": 3,
+"first": 3182,
+"py": "bǎ wò",
+"en": "to grasp (also fig.); to seize"
+},
+{
+"w": "保存",
+"lvl": 3,
+"first": 2098,
+"py": "bǎo cún",
+"en": "to conserve; to preserve"
+},
+{
+"w": "保留",
+"lvl": 3,
+"first": 4903,
+"py": "bǎo liú",
+"en": "to keep; to retain"
+},
+{
+"w": "报道",
+"lvl": 3,
+"first": 1095,
+"py": "bào dào",
+"en": "to report (news); report"
+},
+{
+"w": "变化",
+"lvl": 3,
+"first": 3485,
+"py": "biàn huà",
+"en": "(intransitive) to change; to vary; change; variation"
+},
+{
+"w": "表格",
+"lvl": 3,
+"first": 3761,
+"py": "biǎo gé",
+"en": "form; table"
+},
+{
+"w": "才能",
+"lvl": 3,
+"first": 4300,
+"py": "cái néng",
+"en": "talent; ability"
+},
+{
+"w": "彩色",
+"lvl": 3,
+"first": 3130,
+"py": "cǎi sè",
+"en": "color; multicolored"
+},
+{
+"w": "初一",
+"lvl": 3,
+"first": 4907,
+"py": "chū yī",
+"en": "first day of lunar month; New Year's Day"
+},
+{
+"w": "初中",
+"lvl": 3,
+"first": 2733,
+"py": "chū zhōng",
+"en": "junior high school (abbr. for 初级中学)"
+},
+{
+"w": "创作",
+"lvl": 3,
+"first": 2664,
+"py": "chuàng zuò",
+"en": "to create; to produce"
+},
+{
+"w": "从前",
+"lvl": 3,
+"first": 3707,
+"py": "cóng qián",
+"en": "previously; formerly"
+},
+{
+"w": "底下",
+"lvl": 3,
+"first": 2192,
+"py": "dǐ xia",
+"en": "the location below sth; afterwards"
+},
+{
+"w": "电视剧",
+"lvl": 3,
+"first": 2993,
+"py": "diàn shì jù",
+"en": "TV series; TV drama"
+},
+{
+"w": "电视台",
+"lvl": 3,
+"first": 1646,
+"py": "diàn shì tái",
+"en": "television station"
+},
+{
+"w": "动力",
+"lvl": 3,
+"first": 2998,
+"py": "dòng lì",
+"en": "motive power; force"
+},
+{
+"w": "发明",
+"lvl": 3,
+"first": 1998,
+"py": "fā míng",
+"en": "to invent; an invention"
+},
+{
+"w": "房东",
+"lvl": 3,
+"first": 2156,
+"py": "fáng dōng",
+"en": "landlord"
+},
+{
+"w": "飞行",
+"lvl": 3,
+"first": 2006,
+"py": "fēi xíng",
+"en": "(of planes etc) to fly; flying"
+},
+{
+"w": "否定",
+"lvl": 3,
+"first": 2846,
+"py": "fǒu dìng",
+"en": "to negate; to deny"
+},
+{
+"w": "赶到",
+"lvl": 3,
+"first": 3660,
+"py": "gǎn dào",
+"en": "to hurry (to some place)"
+},
+{
+"w": "感受",
+"lvl": 3,
+"first": 929,
+"py": "gǎn shòu",
+"en": "to sense; perception"
+},
+{
+"w": "高速",
+"lvl": 3,
+"first": 4205,
+"py": "gāo sù",
+"en": "high speed; expressway (abbr. for 路)"
+},
+{
+"w": "工资",
+"lvl": 3,
+"first": 4435,
+"py": "gōng zī",
+"en": "wages; pay"
+},
+{
+"w": "公共",
+"lvl": 3,
+"first": 2850,
+"py": "gōng gòng",
+"en": "public; common; communal"
+},
+{
+"w": "公民",
+"lvl": 3,
+"first": 2612,
+"py": "gōng mín",
+"en": "citizen"
+},
+{
+"w": "国庆",
+"lvl": 3,
+"first": 4042,
+"py": "Guó qìng",
+"en": "National Day"
+},
+{
+"w": "合理",
+"lvl": 3,
+"first": 6162,
+"py": "hé lǐ",
+"en": "rational; reasonable; sensible; fair"
+},
+{
+"w": "华人",
+"lvl": 3,
+"first": 4926,
+"py": "Huá rén",
+"en": "ethnic Chinese person or people"
+},
+{
+"w": "划船",
+"lvl": 3,
+"first": 4945,
+"py": "huá chuán",
+"en": "to row a boat; rowing boat"
+},
+{
+"w": "及时",
+"lvl": 3,
+"first": 3660,
+"py": "jí shí",
+"en": "timely; at the right time; promptly; without delay"
+},
+{
+"w": "纪录",
+"lvl": 3,
+"first": 3217,
+"py": "jì lù",
+"en": "variant of 记录 (but in Taiwan, not for the verb sense \"to rec"
+},
+{
+"w": "纪念",
+"lvl": 3,
+"first": 3757,
+"py": "jì niàn",
+"en": "to commemorate; to honor the memory of; memento; keepsake; s"
+},
+{
+"w": "家具",
+"lvl": 3,
+"first": 3208,
+"py": "jiā jù",
+"en": "furniture"
+},
+{
+"w": "建成",
+"lvl": 3,
+"first": 2306,
+"py": "jiàn chéng",
+"en": "to establish; to build"
+},
+{
+"w": "交易",
+"lvl": 3,
+"first": 2561,
+"py": "jiāo yì",
+"en": "to deal; to trade; to transact; transaction; deal"
+},
+{
+"w": "教练",
+"lvl": 3,
+"first": 3749,
+"py": "jiào liàn",
+"en": "instructor; sports coach"
+},
+{
+"w": "进展",
+"lvl": 3,
+"first": 2629,
+"py": "jìn zhǎn",
+"en": "to make headway; to make progress"
+},
+{
+"w": "经历",
+"lvl": 3,
+"first": 1916,
+"py": "jīng lì",
+"en": "experience; to experience"
+},
+{
+"w": "经验",
+"lvl": 3,
+"first": 4983,
+"py": "jīng yàn",
+"en": "experience; to experience"
+},
+{
+"w": "精彩",
+"lvl": 3,
+"first": 2201,
+"py": "jīng cǎi",
+"en": "wonderful; marvelous"
+},
+{
+"w": "举办",
+"lvl": 3,
+"first": 4503,
+"py": "jǔ bàn",
+"en": "to conduct; to hold"
+},
+{
+"w": "开展",
+"lvl": 3,
+"first": 4630,
+"py": "kāi zhǎn",
+"en": "to launch; to develop"
+},
+{
+"w": "可乐",
+"lvl": 3,
+"first": 3455,
+"py": "kě lè",
+"en": "amusing; entertaining"
+},
+{
+"w": "空调",
+"lvl": 3,
+"first": 2974,
+"py": "kōng tiáo",
+"en": "air conditioning; air conditioner (including units that have"
+},
+{
+"w": "恐怕",
+"lvl": 3,
+"first": 4235,
+"py": "kǒng pà",
+"en": "fear; to dread"
+},
+{
+"w": "理发",
+"lvl": 3,
+"first": 3541,
+"py": "lǐ fà",
+"en": "to get a haircut; to have one's hair done; to cut (sb's) hai"
+},
+{
+"w": "力量",
+"lvl": 3,
+"first": 2700,
+"py": "lì liang",
+"en": "power; force"
+},
+{
+"w": "联合",
+"lvl": 3,
+"first": 3988,
+"py": "lián hé",
+"en": "to combine; to join"
+},
+{
+"w": "联系",
+"lvl": 3,
+"first": 2472,
+"py": "lián xì",
+"en": "variant of 联系"
+},
+{
+"w": "领导",
+"lvl": 3,
+"first": 6514,
+"py": "lǐng dǎo",
+"en": "lead; leading"
+},
+{
+"w": "录音",
+"lvl": 3,
+"first": 2435,
+"py": "lù yīn",
+"en": "to record (sound); sound recording"
+},
+{
+"w": "旅馆",
+"lvl": 3,
+"first": 2387,
+"py": "lǚ guǎn",
+"en": "hotel"
+},
+{
+"w": "绿茶",
+"lvl": 3,
+"first": 3184,
+"py": "lǜ chá",
+"en": "green tea; (slang) (of a girl) seemingly innocent and charmi"
+},
+{
+"w": "毛病",
+"lvl": 3,
+"first": 3049,
+"py": "máo bìng",
+"en": "fault; defect"
+},
+{
+"w": "农村",
+"lvl": 3,
+"first": 1800,
+"py": "nóng cūn",
+"en": "rural area; village"
+},
+{
+"w": "牌子",
+"lvl": 3,
+"first": 2308,
+"py": "pái zi",
+"en": "sign; trademark"
+},
+{
+"w": "判断",
+"lvl": 3,
+"first": 1937,
+"py": "pàn duàn",
+"en": "to judge; to determine"
+},
+{
+"w": "其实",
+"lvl": 3,
+"first": 3047,
+"py": "qí shí",
+"en": "actually; in fact; really"
+},
+{
+"w": "全面",
+"lvl": 3,
+"first": 2356,
+"py": "quán miàn",
+"en": "all-around; comprehensive"
+},
+{
+"w": "缺少",
+"lvl": 3,
+"first": 4285,
+"py": "quē shǎo",
+"en": "lack; shortage of"
+},
+{
+"w": "确保",
+"lvl": 3,
+"first": 2799,
+"py": "què bǎo",
+"en": "to ensure; to guarantee"
+},
+{
+"w": "热爱",
+"lvl": 3,
+"first": 1407,
+"py": "rè ài",
+"en": "to love ardently; to adore"
+},
+{
+"w": "人工",
+"lvl": 3,
+"first": 384,
+"py": "rén gōng",
+"en": "artificial; manpower"
+},
+{
+"w": "人生",
+"lvl": 3,
+"first": 7159,
+"py": "rén shēng",
+"en": "life (one's time on earth)"
+},
+{
+"w": "认得",
+"lvl": 3,
+"first": 4248,
+"py": "rèn de",
+"en": "to recognize; to remember sth (or sb) on seeing it"
+},
+{
+"w": "上去",
+"lvl": 3,
+"first": 5648,
+"py": "shàng qù",
+"en": "to go up"
+},
+{
+"w": "设计",
+"lvl": 3,
+"first": 1585,
+"py": "shè jì",
+"en": "to design; to plan; design; plan"
+},
+{
+"w": "身份证",
+"lvl": 3,
+"first": 2578,
+"py": "shēn fèn zhèng",
+"en": "identity card; ID"
+},
+{
+"w": "实行",
+"lvl": 3,
+"first": 4486,
+"py": "shí xíng",
+"en": "to implement; to carry out"
+},
+{
+"w": "事实",
+"lvl": 3,
+"first": 2824,
+"py": "shì shí",
+"en": "fact"
+},
+{
+"w": "收费",
+"lvl": 3,
+"first": 4206,
+"py": "shōu fèi",
+"en": "to charge a fee"
+},
+{
+"w": "收音机",
+"lvl": 3,
+"first": 2128,
+"py": "shōu yīn jī",
+"en": "radio"
+},
+{
+"w": "跳高",
+"lvl": 3,
+"first": 3218,
+"py": "tiào gāo",
+"en": "high jump (athletics)"
+},
+{
+"w": "跳远",
+"lvl": 3,
+"first": 2779,
+"py": "tiào yuǎn",
+"en": "long jump (athletics)"
+},
+{
+"w": "听力",
+"lvl": 3,
+"first": 4793,
+"py": "tīng lì",
+"en": "hearing; listening ability"
+},
+{
+"w": "听众",
+"lvl": 3,
+"first": 2913,
+"py": "tīng zhòng",
+"en": "audience; listeners"
+},
+{
+"w": "推动",
+"lvl": 3,
+"first": 1967,
+"py": "tuī dòng",
+"en": "to push (e.g. for acceptance of a plan); to promote; to give"
+},
+{
+"w": "退出",
+"lvl": 3,
+"first": 2334,
+"py": "tuì chū",
+"en": "to withdraw; to abort"
+},
+{
+"w": "外交",
+"lvl": 3,
+"first": 4492,
+"py": "wài jiāo",
+"en": "diplomacy; diplomatic"
+},
+{
+"w": "西部",
+"lvl": 3,
+"first": 1557,
+"py": "xī bù",
+"en": "western part"
+},
+{
+"w": "下去",
+"lvl": 3,
+"first": 2262,
+"py": "xià qù",
+"en": "to go down; to descend"
+},
+{
+"w": "先进",
+"lvl": 3,
+"first": 2355,
+"py": "xiān jìn",
+"en": "advanced (technology); to advance"
+},
+{
+"w": "现代",
+"lvl": 3,
+"first": 4031,
+"py": "Xiàn dài",
+"en": "Hyundai, South Korean company"
+},
+{
+"w": "相比",
+"lvl": 3,
+"first": 1531,
+"py": "xiāng bǐ",
+"en": "to compare"
+},
+{
+"w": "写作",
+"lvl": 3,
+"first": 1198,
+"py": "xiě zuò",
+"en": "to write; to compose"
+},
+{
+"w": "信封",
+"lvl": 3,
+"first": 3570,
+"py": "xìn fēng",
+"en": "envelope"
+},
+{
+"w": "信任",
+"lvl": 3,
+"first": 1908,
+"py": "xìn rèn",
+"en": "to trust; to have confidence in"
+},
+{
+"w": "幸运",
+"lvl": 3,
+"first": 2208,
+"py": "xìng yùn",
+"en": "fortunate; lucky"
+},
+{
+"w": "修改",
+"lvl": 3,
+"first": 1892,
+"py": "xiū gǎi",
+"en": "to amend; to alter"
+},
+{
+"w": "选手",
+"lvl": 3,
+"first": 2099,
+"py": "xuǎn shǒu",
+"en": "athlete; contestant"
+},
+{
+"w": "演唱",
+"lvl": 3,
+"first": 2771,
+"py": "yǎn chàng",
+"en": "sung performance; to sing for an audience"
+},
+{
+"w": "演唱会",
+"lvl": 3,
+"first": 2771,
+"py": "yǎn chàng huì",
+"en": "vocal recital or concert"
+},
+{
+"w": "演员",
+"lvl": 3,
+"first": 3101,
+"py": "yǎn yuán",
+"en": "actor or actress; performer"
+},
+{
+"w": "邮件",
+"lvl": 3,
+"first": 2241,
+"py": "yóu jiàn",
+"en": "mail; post"
+},
+{
+"w": "有利",
+"lvl": 3,
+"first": 2013,
+"py": "yǒu lì",
+"en": "advantageous; favorable"
+},
+{
+"w": "整天",
+"lvl": 3,
+"first": 2000,
+"py": "zhěng tiān",
+"en": "all day long; whole day"
+},
+{
+"w": "证件",
+"lvl": 3,
+"first": 4575,
+"py": "zhèng jiàn",
+"en": "certificate; papers; credentials; document; ID"
+},
+{
+"w": "只好",
+"lvl": 3,
+"first": 588,
+"py": "zhǐ hǎo",
+"en": "to have no other option but to ...; to have to; to be forced"
+},
+{
+"w": "至今",
+"lvl": 3,
+"first": 2600,
+"py": "zhì jīn",
+"en": "so far; to this day"
+},
+{
+"w": "主持",
+"lvl": 3,
+"first": 1373,
+"py": "zhǔ chí",
+"en": "to take charge of; to manage or direct"
+},
+{
+"w": "专门",
+"lvl": 3,
+"first": 2065,
+"py": "zhuān mén",
+"en": "specialist; specialized"
+},
+{
+"w": "足够",
+"lvl": 3,
+"first": 4654,
+"py": "zú gòu",
+"en": "enough; sufficient"
+},
+{
+"w": "足球",
+"lvl": 3,
+"first": 4276,
+"py": "zú qiú",
+"en": "soccer ball; a football"
+},
+{
+"w": "作者",
+"lvl": 3,
+"first": 1253,
+"py": "zuò zhě",
+"en": "author; writer"
+}
+]
+}
