@@ -21,9 +21,9 @@ INFO_CARDS = [
     },
     {
         "id": "01b-intro-videos",
-        "title": "Recommended: Watch These Two Videos First",
+        "title": "Recommended: Watch These Videos First",
         "text": """
-<p>Before diving into the sentences, we strongly recommend watching these two short videos to get oriented with Mandarin sounds, tones, and how to approach listening:</p>
+<p>Before diving into the sentences, we strongly recommend watching these four short videos to get oriented with Mandarin sounds, tones, and how to approach listening:</p>
 <div class="video-list">
   <a class="video-card" href="https://youtu.be/W-jbT0nw8LA?si=yQwF-jLB6XGPgig-">
     <span class="video-play">▶</span>
@@ -39,8 +39,22 @@ INFO_CARDS = [
       <span class="video-url">https://youtu.be/5HtCxSLUU6s</span>
     </span>
   </a>
+  <a class="video-card" href="https://youtu.be/6167tEzV7Ac?si=OLgm-g2cNrAU2hqw">
+    <span class="video-play">▶</span>
+    <span class="video-meta">
+      <span class="video-title">Intro Video 3 — Watch on YouTube</span>
+      <span class="video-url">https://youtu.be/6167tEzV7Ac</span>
+    </span>
+  </a>
+  <a class="video-card" href="https://youtu.be/LhkZGb9QHJc?si=BZnxOYF2OVry_Klw">
+    <span class="video-play">▶</span>
+    <span class="video-meta">
+      <span class="video-title">Intro Video 4 — Watch on YouTube</span>
+      <span class="video-url">https://youtu.be/LhkZGb9QHJc</span>
+    </span>
+  </a>
 </div>
-<p class="info-note">Tap or click either card above to open the video in your browser.</p>
+<p class="info-note">Tap or click any card above to open the video in your browser.</p>
 """,
     },
     {
