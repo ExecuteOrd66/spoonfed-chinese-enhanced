@@ -2,6 +2,8 @@
 
 A rebuilt version of the **Spoonfed Chinese** sentence deck for Anki, for learning Mandarin by listening. Every card starts with native audio only. You hear a short sentence, work out what it means, then check the back.
 
+<p align="center"><img src="docs/images/hero.png" alt="A listening card front, then its back with glosses, a grammar note and a Learn more link" width="760"></p>
+
 What's new compared with the original:
 - **New translation and notes on every card**, modelled on **[Jlab's Japanese beginner course](https://ankiweb.net/shared/info/1356809190)**. Jlab's deck inspired this project. The more a sentence introduces, the more the back explains:
   - glosses, a grammar note and a [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) link when there's new grammar;
@@ -30,6 +32,27 @@ Get them from the [latest release](../../releases/latest) and import with *File 
 
 - **Audio**: you want to understand spoken Chinese first.
 - **Listening + Reading + Hanzi**: you want to read as well. The first days are mostly character cards, then sentences take over.
+
+---
+
+## Screenshots
+
+Rendered from the built decks. Tone colours: 1st red, 2nd orange, 3rd green, 4th blue, neutral grey.
+
+<table>
+<tr>
+<td valign="top" align="center"><img src="docs/images/card-listening-front.png" alt="Listening card front" width="360"><br><sub><b>Listening front.</b> Audio only. You hear the sentence and work out what it means.</sub></td>
+<td valign="top" align="center"><img src="docs/images/card-back-grammar-note.png" alt="Back of a card with a grammar note" width="360"><br><sub><b>Back, new grammar.</b> Tone-coloured Hanzi and pinyin, word glosses, a grammar note with a formula, and a Chinese Grammar Wiki link.</sub></td>
+</tr>
+<tr>
+<td valign="top" align="center"><img src="docs/images/card-back-new-word.png" alt="Back of a card introducing a new word" width="360"><br><sub><b>Back, new word.</b> A single new word gets a Phrase and Meaning, with the sentence's key word as the headword.</sub></td>
+<td valign="top" align="center"><img src="docs/images/card-reading-front.png" alt="Reading card front" width="360"><br><sub><b>Reading front</b> (Hanzi edition). Hanzi only: read it, then check sound and meaning.</sub></td>
+</tr>
+<tr>
+<td valign="top" align="center"><img src="docs/images/card-back-dark-sandhi.png" alt="Dark-mode card back with sandhi underlines" width="360"><br><sub><b>Dark mode, with tone change.</b> The underline shows the tone you actually hear (here 我 and 很, both third tone before another third tone).</sub></td>
+<td valign="top" align="center"><img src="docs/images/card-hanzi-character.png" alt="Remembering the Hanzi character card" width="360"><br><sub><b>Character card</b> (Hanzi edition). Remembering the Hanzi mnemonic, with the first sentence that uses the character.</sub></td>
+</tr>
+</table>
 
 ---
 
