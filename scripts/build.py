@@ -15,6 +15,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(__file__))
+import info_cards  # noqa: E402
 import order  # noqa: E402
 import templates as T  # noqa: E402
 import tones  # noqa: E402
@@ -367,6 +368,21 @@ def make_sentence_notetype(col, name, with_reading):
     return mm.by_name(name)
 
 
+def make_info_notetype(col, name):
+    mm = col.models
+    m = mm.new(name)
+    for f in ["Sequence", "Title", "Text"]:
+        add_field(mm, m, f)
+    for tname, q, a in T.INFO_TEMPLATES:
+        t = mm.new_template(tname)
+        t["qfmt"], t["afmt"] = q, a
+        mm.add_template(m, t)
+    m["css"] = T.INFO_CSS
+    m["sortf"] = 0
+    mm.add(m)
+    return mm.by_name(name)
+
+
 def make_rth_notetype(col, name):
     src = sqlite3.connect(os.path.join(X, "rth", "collection.anki21"))
     old = list(json.loads(src.execute("select models from col").fetchone()[0]).values())[0]
@@ -491,6 +507,19 @@ def build(variant):
         schedule = [("sent", i) for i in range(len(sents))]
 
     pos = 0
+    it = make_info_notetype(col, "Spoonfed Info")
+    for ic in info_cards.INFO_CARDS:
+        pos += 1
+        note = col.new_note(it)
+        note.guid = guid_for("spoonfed-info", ic["id"])
+        note["Sequence"] = f"{pos:02d}"
+        note["Title"] = ic["title"]
+        note["Text"] = ic["text"].strip()
+        note.tags = ["tutorial", "info"]
+        col.add_note(note, did)
+        for cid in note.card_ids():
+            col.db.execute("update cards set due = ? where id = ?", pos, cid)
+
     for kind, x in schedule:
         pos += 1
         if kind == "sent":

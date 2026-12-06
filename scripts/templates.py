@@ -218,3 +218,58 @@ def lapis_templates(with_reading):
     if with_reading:
         t.append(("Reading", LAPIS_READ_FRONT, afmt))
     return t
+
+
+# ------------------------------------------------------------------ InfoNote (Jlab-style tutorial cards)
+INFO_CSS = TONE_CSS + r"""
+.card {
+  --fg: #1d1d1f; --muted: #6b6b70; --rule: #e4e4e8; --chip: #f3f3f6;
+  font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font-size: 18px; text-align: left; color: var(--fg);
+  background-color: #fbfbfa; line-height: 1.6;
+}
+.nightMode.card, .nightMode .card, .night_mode.card, .night_mode .card {
+  --fg: #ececec; --muted: #a0a0a6; --rule: #3a3a3e; --chip: #2b2b2f;
+  background-color: #1e1e20;
+}
+.zh {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC",
+               "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  font-weight: 500;
+}
+.info-card { max-width: 660px; margin: 0 auto; padding: 20px 18px 28px; }
+.info-badge {
+  text-align: center; font-size: 12px; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 6px;
+}
+.info-title { text-align: center; font-size: 24px; margin: 0 0 16px; line-height: 1.3; }
+.info-body p { margin: 10px 0; }
+.info-body ul { margin: 8px 0 12px; padding-left: 22px; }
+.info-body li { margin: 6px 0; }
+.info-body code {
+  background: var(--chip); border-radius: 4px; padding: 1px 5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em;
+}
+.info-box {
+  margin: 12px 0; padding: 10px 14px; border-left: 3px solid var(--t4);
+  background: var(--chip); border-radius: 0 6px 6px 0;
+}
+.info-box ul { margin: 6px 0 2px; }
+.info-note { color: var(--muted); font-size: 15px; }
+.info-suspend {
+  margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--rule);
+  text-align: center; font-size: 14px; color: var(--muted);
+}
+.mobile .info-card { font-size: 16px; padding: 14px 12px 22px; }
+.mobile .info-title { font-size: 21px; }
+"""
+
+INFO_FRONT = """<div class="info-card">
+  <div class="info-badge">Tutorial · One-shot note</div>
+  <h2 class="info-title">{{Title}}</h2>
+  <div class="info-body">{{Text}}</div>
+  <div class="info-suspend">Press <b>@</b> (card) or <b>!</b> (note) to suspend this remark — don't delete it.</div>
+</div>"""
+
+INFO_TEMPLATES = [("InfoCard", INFO_FRONT, "{{FrontSide}}")]
+

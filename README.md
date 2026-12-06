@@ -13,6 +13,7 @@ What's new compared with the original:
 - **No gaps in core vocabulary.** 1,458 added sentences mean every HSK 1–3 word appears within the first 5,000 sentences, and 80 travel phrases come early.
 - **Corrections.** 41 pinyin errors fixed, community errata applied, and broken recordings replaced.
 - **[Lapis](https://github.com/donkuri/lapis)-style card design**, via [Lapis Chinese](https://github.com/caocaochan/LapisChinese). Each sentence's key word is shown as the headword. Chinese words inside the notes carry tone-coloured ruby pinyin.
+- **Jlab-style tutorial cards at the start.** Six one-shot intro cards explain how the deck works (suspend with `@`/`!` instead of deleting), Mandarin tones and deck colours, tone sandhi underlines, how to read the card back, and quick pinyin/listening tips.
 - **A Hanzi edition is being reworked** to teach components first, in the style of jpdb's kanji system. It is not available yet.
 
 > How it was built, how it was checked, and the exact AI prompts: **[PROCESS.md](PROCESS.md)** and **[docs/prompts.md](docs/prompts.md)**.
@@ -23,7 +24,7 @@ What's new compared with the original:
 
 | Deck | Cards | What you study | File |
 |---|---:|---|---|
-| **Audio** | 8,792 | Listening: audio → meaning | `Spoonfed_Chinese_Enhanced_Audio.apkg` (101 MB) |
+| **Audio** | 8,798 (8,792 sentences + 6 tutorial cards) | Listening: audio → meaning | `Spoonfed_Chinese_Enhanced_Audio.apkg` (101 MB) |
 
 Get it from the [latest release](../../releases/latest) and import with *File → Import* (Anki 2.1.50+, AnkiMobile, AnkiDroid).
 
