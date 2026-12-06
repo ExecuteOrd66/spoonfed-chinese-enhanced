@@ -10,6 +10,8 @@ import json, re, sys
 
 MANUAL = {
     # merged index: changes to the remark entry
+    49: dict(G="很 also goes before verbs of feeling such as 喜欢 and 想: 很喜欢 = like very much. Before a plain "
+               "adjective it is normally required: 他很好 = he is fine. Formula: S + 很 + 喜欢 / adj."),
     499: dict(W=[["话", "words; what someone says (我说的 \"that I said\" describes 话)"]]),
     3217: dict(W=[["累坏", "worn out; exhausted (坏 after 累 intensifies: \"tired to breaking point\")"]],
                N="累坏了 is much stronger than 累了: completely worn out."),

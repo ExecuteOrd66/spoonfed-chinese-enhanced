@@ -192,12 +192,15 @@ LAPIS_EXTRA_CSS = r"""
 .sf-legend { font-size: 13px; color: var(--muted); margin: 18px 0 4px; text-align: center; }
 .sf-legend span { margin: 0 5px; white-space: nowrap; }
 .sf-legend .u { text-decoration: underline; text-decoration-color: var(--t2); text-underline-offset: .2em; }
-.kw, .kw *, .sf-legend, .sf-legend *, .sf-prompt { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+.kw, .kw *, .sf-legend, .sf-legend *, .sf-prompt, .sf-pinyin, .sf-pinyin * { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
 .kw { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 10px 0 4px; }
 .kw span.k { background: var(--chip); border-radius: 8px; padding: 2px 9px; font-size: 15px; color: var(--muted); }
 .kw span.k b { font-size: 20px; font-weight: 500; margin-right: 4px; }
 """ + SENTENCE_CSS[SENTENCE_CSS.find(".remarks {"):SENTENCE_CSS.find(".mobile .remarks")] + r"""
 .remarks { margin: 0; text-align: left; }
+.remarks ruby { ruby-position: over; }
+.remarks rt { font-size: .5em; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; opacity: .95; }
+.remarks .r-g, .remarks .r-n, .remarks .r-mn, .remarks .r-nu, .remarks .r-gl { line-height: 2.05; }
 .remarks .r-t { text-align: left; }
 """
 

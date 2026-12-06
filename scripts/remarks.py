@@ -139,6 +139,42 @@ def merge():
 def _esc(s):
     return html.escape(s, quote=False)
 
+
+_HANRUN = re.compile(r"[㐀-鿿豈-﫿]+")
+
+
+def _ruby(text, chars_info, plain):
+    """Escape `text` and give every run of Hanzi tone-coloured ruby pinyin, so notes never show
+    Chinese the learner can't read. Readings come from the sentence's own aligned pinyin when the
+    run occurs in the sentence, else from pypinyin (phrase-aware)."""
+    import tones
+    out, last = [], 0
+    s = text
+    for mt in _HANRUN.finditer(s):
+        out.append(_esc(s[last:mt.start()]))
+        run = mt.group(0)
+        syl = None
+        k = plain.find(run) if plain else -1
+        if k >= 0 and chars_info:
+            han_idx = [n for n, c in enumerate(plain) if tones.HAN.match(c)]
+            pos = {p: n for n, p in enumerate(han_idx)}
+            syl = []
+            for off in range(len(run)):
+                n = pos.get(k + off)
+                if n is None or n >= len(chars_info) or not chars_info[n][1]:
+                    syl = None; break
+                syl.append((chars_info[n][1].lower(), chars_info[n][2]))
+        if syl is None:
+            from pypinyin import pinyin, Style
+            marks = [x[0] for x in pinyin(run, style=Style.TONE)]
+            nums = [x[0] for x in pinyin(run, style=Style.TONE3, neutral_tone_with_five=True)]
+            syl = [(m, n[-1] if n[-1].isdigit() else "5") for m, n in zip(marks, nums)]
+        out.append("".join(f'<ruby class="t{t}">{_esc(ch)}<rt>{_esc(py)}</rt></ruby>' for ch, (py, t) in zip(run, syl)))
+        last = mt.end()
+    out.append(_esc(s[last:]))
+    return "".join(out)
+
+
 def _trans(t):
     # [implied] parts stay non-bold
     parts = re.split(r"(\[[^\]]*\])", t)
@@ -202,18 +238,18 @@ def expand(r, chars_info, hanzi_plain, gids=()):
     if r["tier"] == "S":
         for w, mean in r["W"][:2]:
             out.append(f'<div class="r-ph"><span class="r-k">Phrase:</span> {_word_html(w, chars_info, hanzi_plain)}</div>'
-                       f'<div class="r-mn"><span class="r-k">Meaning:</span> {_esc(mean)}</div>')
+                       f'<div class="r-mn"><span class="r-k">Meaning:</span> {_ruby(mean, chars_info, hanzi_plain)}</div>')
         if r.get("N"):
-            out.append(f'<div class="r-nu"><span class="r-k">Nuance:</span> {_esc(r["N"])}</div>')
+            out.append(f'<div class="r-nu"><span class="r-k">Nuance:</span> {_ruby(r["N"], chars_info, hanzi_plain)}</div>')
     else:
         if r["W"]:
             out.append('<div class="r-gl">' + "".join(
-                f'<div>{_word_html(w, chars_info, hanzi_plain)}: {_esc(mean)}</div>' for w, mean in r["W"]) + "</div>")
+                f'<div>{_word_html(w, chars_info, hanzi_plain)}: {_ruby(mean, chars_info, hanzi_plain)}</div>' for w, mean in r["W"]) + "</div>")
         if r.get("G"):
             g = re.sub(r"(^|\s)~", r"", r["G"]).replace("_", " ")
-            out.append(f'<div class="r-g">{_esc(g)}</div>')
+            out.append(f'<div class="r-g">{_ruby(g, chars_info, hanzi_plain)}</div>')
         if r.get("N"):
-            out.append(f'<div class="r-n">{_esc(r["N"])}</div>')
+            out.append(f'<div class="r-n">{_ruby(r["N"], chars_info, hanzi_plain)}</div>')
         if r.get("G"):
             out.append(_more(gids))
     return "".join(out)

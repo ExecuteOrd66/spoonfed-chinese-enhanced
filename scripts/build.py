@@ -214,7 +214,8 @@ def pick_target(rec, r, tier, chars_info):
     if _RANK is None:
         _RANK = {w: n + 1 for n, w in enumerate(top_n_list("zh", 50000))}
     plain = rec["plain_hanzi"]
-    cands = ([rec["inject_w"]] if rec.get("inject_w") else []) +         [w for w, _ in (r or {}).get("W", [])] + list(tier.get("new", []))
+    # headword: the word an added sentence teaches, else the sentence's new word(s), else the first gloss
+    cands = ([rec["inject_w"]] if rec.get("inject_w") else []) + list(tier.get("new", [])) +         [w for w, _ in (r or {}).get("W", [])]
     # don't bold a measure-word fragment (本书, 朵玫瑰): drop a leading classifier
     cands = [w[1:] if len(w) >= 3 and w[0] in CLASSIFIERS else w for w in cands]
     word = next((w for w in cands if w and w in plain and HAN.search(w)), "")
