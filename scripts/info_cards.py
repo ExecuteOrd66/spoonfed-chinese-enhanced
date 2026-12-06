@@ -39,15 +39,16 @@ INFO_CARDS = [
         "id": "03-tone-sandhi",
         "title": "Tone Sandhi (Why some words are underlined)",
         "text": """
-<p>In natural speech, certain tones <b>change depending on the syllable that follows them</b>. This is called <b>tone sandhi</b>.</p>
-<p>On every card, the <b>character &amp; pinyin colour</b> shows the <b>dictionary (citation) tone</b>, while a <b>coloured underline</b> shows the <b>tone you actually hear</b>:</p>
+<p>In natural speech, tones sometimes <b>shift depending on the word that follows</b> so sentences flow more easily. This is called <b>tone sandhi</b>.</p>
+<p>On every card, the <b>letter &amp; pinyin colour</b> shows the word's normal dictionary tone, while a <b>coloured underline</b> shows the <b>tone you actually hear</b>:</p>
 <ul>
-  <li><b>3rd + 3rd → 2nd + 3rd:</b> When two 3rd tones appear in a row, the first is pronounced like a <b>2nd tone</b>.<br>
-    Example (your very first sentence!): <span class="zh"><span class="t3 s2" title="nǐ → said ní">你</span><span class="t3">好</span></span> (<span class="t3 s2">nǐ</span> <span class="t3">hǎo</span>) is written as two 3rd tones, but <b>said <i>ní hǎo</i></b> (green with an orange underline).<br>
-    In chains of 3+ third tones (like <span class="zh"><span class="t3 s2 maybe" title="nǐ → often said ní">你</span><span class="t3 s2" title="xiǎng → said xiáng">想</span><span class="t3">我</span></span>), a <b>dashed underline</b> marks an optional change that depends on phrasing and speed.</li>
-  <li><b><span class="zh t4">不</span> (<i>bù</i>) before a 4th tone → <span class="t4 s2">bú</span>:</b> Normally 4th tone, <span class="zh t4">不</span> becomes <b>2nd tone</b> before another 4th tone, e.g. <span class="zh"><span class="t4 s2" title="bù → said bú">不</span><span class="t4">会</span></span> (<i>bú huì</i>).</li>
-  <li><b><span class="zh t1">一</span> (<i>yī</i>) changes too:</b> Normally 1st tone when counting, <span class="zh t1">一</span> becomes <b>2nd tone</b> (<i>yí</i>) before a 4th tone (<span class="zh"><span class="t1 s2" title="yī → said yí">一</span><span class="t4">个</span></span> <i>yí gè</i>), and <b>4th tone</b> (<i>yì</i>) before 1st, 2nd, or 3rd tones (<span class="zh"><span class="t1 s4" title="yī → said yì">一</span><span class="t3">起</span></span> <i>yì qǐ</i>).</li>
+  <li><b>Example — your very first card (<span class="zh"><span class="t3 s2" title="nǐ → said ní">你</span><span class="t3">好</span></span>):</b> Both characters are normally the low/dipping tone (green), but saying two low tones in a row is awkward — so the first one <b>rises instead</b> (orange underline: <b>said <i>ní hǎo</i></b>).</li>
+  <li><b>Dashed underline:</b> In longer chains of low tones (like <span class="zh"><span class="t3 s2 maybe" title="nǐ → often said ní">你</span><span class="t3 s2" title="xiǎng → said xiáng">想</span><span class="t3">我</span></span>), a dashed underline means the shift is optional depending on speed and phrasing.</li>
+  <li><b>Two common words that also shift:</b> <span class="zh t4">不</span> (<i>bù</i>, "not") and <span class="zh t1">一</span> (<i>yī</i>, "one") often change pitch depending on the word after them (e.g. <span class="zh"><span class="t4 s2" title="bù → said bú">不</span><span class="t4">会</span></span> <i>bú huì</i>, <span class="zh"><span class="t1 s2" title="yī → said yí">一</span><span class="t4">个</span></span> <i>yí gè</i>, <span class="zh"><span class="t1 s4" title="yī → said yì">一</span><span class="t3">起</span></span> <i>yì qǐ</i>).</li>
 </ul>
+<div class="info-box">
+  <b>You don't need to memorize any rules!</b> Just follow the underline colour and let your ear learn the patterns naturally from the audio.
+</div>
 <p class="info-note">On desktop Anki, hover over any underlined character or pinyin syllable to see a tooltip like <code>nǐ → said ní</code>.</p>
 """,
     },
