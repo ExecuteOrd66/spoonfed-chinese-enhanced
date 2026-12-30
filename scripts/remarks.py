@@ -496,10 +496,17 @@ def _word_role(word, tier_info):
     return ""
 
 
+_NEW_BADGE_HTML = (
+    ' <span class="r-badge r-new" style="display:inline-block;font-size:.68em;font-weight:600;'
+    'text-transform:uppercase;letter-spacing:.04em;padding:0 5px;margin-left:4px;border-radius:4px;'
+    'vertical-align:middle;line-height:1.45;background:rgba(110,168,255,.18);color:var(--t4)">new</span>'
+)
+
+
 def expand(r, chars_info, hanzi_plain, gids=(), tier_info=None):
     out = [f'<div class="r-t">{_trans(r["T"])}</div>']
     if r.get("L"):
-        out.append(f'<div class="r-lit">Literal: <i>{_esc(r["L"])}</i></div>')
+        out.append(f'<div class="r-lit" style="text-align:left">Literal: <i>{_esc(r["L"])}</i></div>')
 
     use_list = (r.get("tier") == "F") or (len(r.get("W", [])) >= 2) or bool(r.get("L")) or bool(r.get("G"))
     if not use_list:
@@ -515,10 +522,16 @@ def expand(r, chars_info, hanzi_plain, gids=(), tier_info=None):
             show_badges = len(ws) >= 2 and tier_info is not None
             for w, mean in ws:
                 role = _word_role(w, tier_info) if show_badges else ""
-                cls = "r-is-new" if role == "new" else ("r-ctx" if role == "ctx" else "")
-                badge = '<span class="r-badge r-new">new</span>' if role == "new" else ""
-                cls_attr = f' class="{cls}"' if cls else ""
-                rows.append(f'<div{cls_attr}>{_word_html(w, chars_info, hanzi_plain)}{badge}: {_ruby(mean, chars_info, hanzi_plain)}</div>')
+                if role == "new":
+                    row_attr = ' class="r-is-new" style="padding-left:8px;border-left:2px solid var(--t4)"'
+                    badge = _NEW_BADGE_HTML
+                elif role == "ctx":
+                    row_attr = ' class="r-ctx" style="padding-left:8px;border-left:2px solid transparent;opacity:.76"'
+                    badge = ""
+                else:
+                    row_attr = ' style="padding-left:8px;border-left:2px solid transparent"'
+                    badge = ""
+                rows.append(f'<div{row_attr}>{_word_html(w, chars_info, hanzi_plain)}{badge}: {_ruby(mean, chars_info, hanzi_plain)}</div>')
             out.append('<div class="r-gl">' + "".join(rows) + "</div>")
         if r.get("G"):
             g = re.sub(r"(^|\s)~", r" ", r["G"]).replace("_", " ")
@@ -527,7 +540,7 @@ def expand(r, chars_info, hanzi_plain, gids=(), tier_info=None):
             out.append(f'<div class="r-n">{_ruby(r["N"], chars_info, hanzi_plain)}</div>')
         if r.get("G") and gids:
             out.append(_more(gids))
-    return "".join(out)
+    return '<div class="remarks">' + "".join(out) + "</div>"
 
 
 def sample(n, seed, tier=None):

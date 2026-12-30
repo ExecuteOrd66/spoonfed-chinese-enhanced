@@ -197,20 +197,20 @@ LAPIS_EXTRA_CSS = r"""
 .kw span.k { background: var(--chip); border-radius: 8px; padding: 2px 9px; font-size: 15px; color: var(--muted); }
 .kw span.k b { font-size: 20px; font-weight: 500; margin-right: 4px; }
 """ + SENTENCE_CSS[SENTENCE_CSS.find(".remarks {"):SENTENCE_CSS.find(".mobile .remarks")] + r"""
-.remarks { margin: 0; text-align: left; }
+.remarks { margin: 0; text-align: left; max-width: none; }
 .remarks ruby { ruby-position: over; }
-.remarks rt { font-size: .5em; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; opacity: .95; }
+.remarks rt { font-size: .52em; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; opacity: .95; }
 .remarks .r-g, .remarks .r-n, .remarks .r-mn, .remarks .r-nu, .remarks .r-gl { line-height: 2.05; }
-.remarks .r-t { text-align: left; }
-.remarks .r-lit { text-align: left; margin: -6px 0 8px; }
+.remarks .r-t { text-align: left; font-size: 1.08em; margin-bottom: 8px; }
+.remarks .r-lit { text-align: left; margin: -4px 0 8px; }
 .remarks .r-gl { margin: 4px 0 6px; }
 .remarks .r-gl > div { margin: 2px 0; padding-left: 8px; border-left: 2px solid transparent; }
 .remarks .r-gl > div.r-is-new { border-left-color: var(--t4); }
-.remarks .r-gl > div.r-ctx { opacity: .78; }
+.remarks .r-gl > div.r-ctx { opacity: .76; }
 .remarks .r-badge {
   display: inline-block; font-size: .68em; font-weight: 600; text-transform: uppercase;
-  letter-spacing: .04em; padding: 0 5px; margin-left: 5px; border-radius: 4px;
-  vertical-align: middle; line-height: 1.5;
+  letter-spacing: .04em; padding: 0 5px; margin-left: 4px; border-radius: 4px;
+  vertical-align: middle; line-height: 1.45;
 }
 .remarks .r-badge.r-new { background: rgba(37, 99, 217, .14); color: var(--t4); }
 .card.nightMode .remarks .r-badge.r-new, .nightMode .card .remarks .r-badge.r-new {
