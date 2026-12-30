@@ -7,10 +7,10 @@ A rebuilt version of the **Spoonfed Chinese** sentence deck for Anki, for learni
 <p align="center"><img src="docs/images/hero.png" alt="A listening card front, then its back with glosses, a grammar note and a Learn more link" width="760"></p>
 
 What's new compared with the original:
-- **New translation and notes on every card**, modelled on **[Jlab's Japanese beginner course](https://ankiweb.net/shared/info/1356809190)**. Jlab's deck inspired this project. The more a sentence introduces, the more the back explains:
-  - glosses, a grammar note and a [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) link when there's new grammar;
-  - *Phrase / Meaning / Nuance* for a single new word;
-  - just a natural translation when nothing is new.
+- **Contextual translations and word breakdowns on every early card**, modelled on **[Jlab's Japanese beginner course](https://ankiweb.net/shared/info/1356809190)**. Jlab's deck inspired this project. Explanations fade smoothly as you acquire words rather than dropping after a single sighting:
+  - **First ~500 cards (full explanations):** left-to-right word/chunk breakdowns matching the audio, `(char + char)` compound parts, literal word order where Chinese differs from English, grammar boxes with [Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) links, and English-vs-Mandarin nuance notes;
+  - **Mid & later cards (smooth acquisition fade):** new, still-acquiring (2nd–5th sighting), and rusty words stay broken down in context with compound parts and usage nuances;
+  - compact translation-first backs once every word in the sentence is genuinely familiar.
 - **Tone colours with sandhi.** Hanzi and pinyin are coloured by tone. Tone changes (3-3, 一, 不) are underlined in the colour of the tone you actually hear.
 - **No gaps in core vocabulary.** 1,458 added sentences mean every HSK 1–3 word appears within the first 5,000 sentences, and 80 travel phrases come early.
 - **Corrections.** 41 pinyin errors fixed, community errata applied, and broken recordings replaced.
@@ -24,9 +24,10 @@ What's new compared with the original:
 
 ## Download the Spoonfed Chinese Anki Deck (.apkg)
 
-| Deck | Cards | What you study | File |
+| Deck | Cards | What it's for | File |
 |---|---:|---|---|
-| **Audio** | 8,799 (8,792 sentences + 7 tutorial cards) | Listening: audio → meaning | `Spoonfed_Chinese_Enhanced_Audio.apkg` (101 MB) |
+| **Audio (Full)** | 8,799 (8,792 sentences + 7 tutorial cards) | New installs — includes all Opus audio | `Spoonfed_Chinese_Enhanced_Audio.apkg` (~101 MB) |
+| **Audio (No Media)** | 8,799 (same GUIDs) | Updating an older install cleanly without re-downloading audio or losing progress | `Spoonfed_Chinese_Enhanced_Audio_NoMedia.apkg` (~3 MB) |
 
 Get it from the [latest release](../../releases/latest) and import with *File → Import* (Anki 2.1.50+, AnkiMobile, AnkiDroid).
 
@@ -139,7 +140,7 @@ Tags:
 - The withdrawn Hanzi edition (see [PROCESS.md](PROCESS.md#12-hanzi-edition-withdrawn-being-reworked)) used the **Remembering the Hanzi** community deck ([AnkiWeb](https://ankiweb.net/shared/info/1194509647)) and **Make Me a Hanzi** (skishore).
 - **Kaishi 1.5k** ([donkuri/kaishi](https://github.com/donkuri/kaishi)): the model for this repository.
 - **Tools:** wordfreq, jieba, pypinyin, the HSK 3.0 word lists, Microsoft Edge neural voices, ffmpeg, and the `anki` Python package.
-- **Models:** Anthropic's Claude (Opus running the pipeline, Haiku writing, Sonnet checking), with an independent review by OpenAI GPT 6.2.
+- **Models:** v1.0 built with Anthropic's Claude (Opus running the pipeline, Haiku writing, Sonnet checking) and reviewed by OpenAI GPT 6.2; v1.1.0 contextual breakdowns rewritten with Google's **Gemini Helium** agents and QA'd by **Gemini Neon** ([PROCESS.md](PROCESS.md#13-v110-contextual-breakdown-rewrite-gemini-helium--neon-qa)).
 
 ## Rebuilding
 

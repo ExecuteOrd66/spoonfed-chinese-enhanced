@@ -215,8 +215,26 @@ def pick_target(rec, r, tier, chars_info):
     if _RANK is None:
         _RANK = {w: n + 1 for n, w in enumerate(top_n_list("zh", 50000))}
     plain = rec["plain_hanzi"]
-    # headword: the word an added sentence teaches, else the sentence's new word(s), else the first gloss
-    cands = ([rec["inject_w"]] if rec.get("inject_w") else []) + list(tier.get("new", [])) +         [w for w, _ in (r or {}).get("W", [])]
+    # headword: injected word, else new (using corrected W split if jieba merged a bad token), else acquiring/rusty
+    w_list = [w for w, _ in (r or {}).get("W", [])]
+    resolved_new = []
+    basics = set("你我他她们的了是不在吗呢啊吧这那")
+    for nw in tier.get("new", []):
+        if not w_list or nw in w_list:
+            resolved_new.append(nw)
+        else:
+            subs = [w for w in w_list if (w in nw or nw in w) and not (len(w) == 1 and w in basics)]
+            if subs:
+                subs.sort(key=lambda w: _RANK.get(w, 60000), reverse=True)
+                resolved_new.extend(subs)
+            else:
+                resolved_new.append(nw)
+    cands = (
+        ([rec["inject_w"]] if rec.get("inject_w") else [])
+        + resolved_new
+        + list(tier.get("acquiring", []))
+        + list(tier.get("rusty", []))
+    )
     # don't bold a measure-word fragment (本书, 朵玫瑰): drop a leading classifier
     cands = [w[1:] if len(w) >= 3 and w[0] in CLASSIFIERS else w for w in cands]
     word = next((w for w in cands if w and w in plain and HAN.search(w)), "")
@@ -224,6 +242,8 @@ def pick_target(rec, r, tier, chars_info):
         toks = [w for w in jieba.lcut(plain, HMM=False) if HAN.search(w)]
         if toks:
             word = max(toks, key=lambda w: _RANK.get(w, 60000))
+    if not word:
+        word = next((w for w in w_list if w and w in plain and HAN.search(w)), "")
     if not word:
         return "", "", 0
     k = plain.find(word)
@@ -289,7 +309,7 @@ def load_all():
         r = R.get(str(i))
         if r:
             gids = [label2id[l] for l in TIERS[i]["explain"] if l in label2id]
-            rec["RemarksBack"] = RM.expand(r, st["chars_info"], rec["plain_hanzi"], gids)
+            rec["RemarksBack"] = RM.expand(r, st["chars_info"], rec["plain_hanzi"], gids, tier_info=TIERS[i])
             rec["English"] = html.escape(r["T"], quote=False)
             rec["tags"].append("tier" + r["tier"])
             n_rem += 1

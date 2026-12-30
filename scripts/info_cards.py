@@ -94,13 +94,13 @@ INFO_CARDS = [
         "id": "04-reading-card-back",
         "title": "How to Read the Card Back",
         "text": """
-<p>The back of each sentence card is modelled on <b>Jlab's beginner course</b> — the more a sentence introduces, the more the back explains:</p>
+<p>The back of each sentence card is modelled on <b>Jlab's beginner course</b> — breaking down what you just heard in context, and smoothly fading out basic words as you acquire them:</p>
 <ul>
-  <li><b>Headword &amp; bold word:</b> The <b>bold</b> word in the sentence (and at the top) is that card's key/new word.</li>
-  <li><b>Natural translation first:</b> Shown in <b>bold</b>. When Chinese word order differs from English, a <i>Literal:</i> line shows how the sentence is built.</li>
+  <li><b>Headword &amp; bold word:</b> The <b>bold</b> word in the sentence (and at the top) is that card's key word.</li>
+  <li><b>Natural translation &amp; literal order:</b> Shown in <b>bold</b>. Whenever Mandarin word order or phrasing differs from English, a <i>Literal:</i> line shows how the sentence is built.</li>
   <li><b>Square brackets <code>[...]</code>:</b> Mandarin often omits subjects or objects ("I", "you", "it") when clear from context. Words in <code>[brackets]</code> are <b>implied by context</b>, not spoken in the audio.</li>
-  <li><b>Word glosses &amp; ruby pinyin:</b> New or notable words are glossed below. Chinese words inside the notes carry small tone-coloured pinyin above them.</li>
-  <li><b>Grammar notes &amp; links:</b> When a new grammar pattern appears, a short note explains the rule of thumb and links to the <b>Chinese Grammar Wiki</b> (<i>Learn more</i>).</li>
+  <li><b>In-context word breakdown:</b> Early cards break down the sentence left-to-right matching the audio, showing how compounds are built (e.g. <i>work + do</i>) and flagging brand-new words with a <code>new</code> badge. Words stay broken down across their first several appearances until you acquire them.</li>
+  <li><b>Grammar, nuance &amp; links:</b> Grammar boxes explain sentence patterns with ruby pinyin and link to the <b>Chinese Grammar Wiki</b> (<i>Learn more</i>). Nuance notes highlight where Mandarin usage differs from English so translations don't mislead you.</li>
 </ul>
 """,
     },

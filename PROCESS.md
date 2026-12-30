@@ -277,3 +277,40 @@ What was built:
 - Make Me a Hanzi decompositions, used to order components;
 - a *Reading* card per sentence (plain Hanzi, then sound and meaning), so each sentence had two cards: 19,084 cards in total;
 - RTH keyword chips on the sentence back.
+
+---
+
+## 13. v1.1.0 Contextual Breakdown Rewrite (Gemini Helium + Neon QA)
+
+An audit of the v1.0 `data/remarks.json` uncovered two structural issues concentrated at the start of the deck:
+1. **Writer #1 drift on cards `#0–1,979` (`j01`–`j06`):** Claude Haiku Writer #1 dropped compound `(char + char)` breakdowns to **10.1%** on cards `#0–499` and **1.3%** on `#500–1,979` (compared with **96.4%** on `#1,980–8,835` written by Writers #2–#5), wrote **0/500** `L` literal lines, and wrote **0/500** `N` nuance notes.
+2. **Binary "seen once = mastered" cutoff:** [`scripts/tiers.py`](scripts/tiers.py) previously added every word to `seen_w` after a single appearance, leaving **34.0%** (`170/500`) of the first 500 cards with zero word glosses and abandoning newly met words before learners could acquire them.
+
+### Changes in v1.1.0
+
+- **Smooth acquisition fading ([`scripts/tiers.py`](scripts/tiers.py)):** Replaced binary `seen_w` with per-word encounter counts and recency gaps:
+  - `+new` (1st encounter), `^acquiring` (2nd–5th encounter), `?rusty` (6th–10th encounter unseen for ≥150 sentences).
+  - **All first 500 cards (`#0–499`) are Tier `F` (full explanations):** `#0–249` (`foundation`) breaks down 100% of Hanzi characters left-to-right matching the audio; `#250–499` (`early_full`) gives full explanations on every card while high-frequency basics (≥15–20 exposures) gently fade out; `#500–1,979` (`mid`) and `#1,980+` (`late`) fade smoothly as words are acquired.
+- **Contextual rendering & CSS ([`scripts/remarks.py`](scripts/remarks.py), [`scripts/templates.py`](scripts/templates.py), [`scripts/build.py`](scripts/build.py)):**
+  - Sentence-order breakdown list (`div.r-gl`) renders for all Tier `F` cards and any card with ≥2 glossed chunks or `L`/`G` (lifting Tier `S`'s 2-word truncation).
+  - Brand-new words carry a subtle `new` badge (`r-is-new`), while repeated high-frequency context words on early foundation cards sit slightly dimmed (`r-ctx`) so focus stays clear.
+  - Headword selection (`pick_target`) prioritizes corrected Helium word boundaries over `jieba` merges (e.g., `话` instead of `的话`, `关上` instead of `关上灯`) and falls back to acquiring/rusty words before rarest word.
+- **Gemini Helium parallel rewrite ([`scripts/helium_pipeline.py`](scripts/helium_pipeline.py), [`docs/remarks_helium_brief.md`](docs/remarks_helium_brief.md)):**
+  - **3,707 cards** rewritten across 35 chunks (`h01–h10` for `#0–499`, `h11–h25` for `#500–1,979`, `h26–h35` for 1,727 late-deck gap cards in `#1,980–8,835` that previously had empty `W` despite acquiring/rusty hints or unsplit compounds).
+  - Existing QA'd `T` translations were passed as locked anchors alongside aligned pinyin and existing `G0` notes, paired with an explicit **English-vs-Mandarin nuance guardrail** so one-word English glosses don't mislead beginners.
+  - Strict deterministic validator (`validate_helium`) enforced 100% Hanzi coverage on `#0–249`, zero empty `W` on `#0–499`, verbatim substring checks, compound decomposition (with an atomic/proper-noun whitelist to avoid fake folk etymologies), zero pinyin in `W`, zero markup, and zero invented card cross-references: **3,707 / 3,707 passed (100%)**.
+- **Canary-tested Gemini Neon QA & personal inspection ([`docs/qa_helium_brief.md`](docs/qa_helium_brief.md)):**
+  - Audited **100% of cards `#0–499`** (`q01–q05`, 5 × 100 cards, 15 planted canaries) + a **100-card stratified random sample from `#500–8,835`** (`q06`, 5 planted canaries).
+  - **Canaries caught:** **20 / 20 (100%)**.
+  - **Real flags caught & fixed:** 5 by Neon QA (`#138` `准备` etymology, `#165` `不太难`/`不是很难` vs `不很难`, `#232` `以前的那个他` formula, `#298` `做老师` validity, `#691` `在/住在` formula typo) + 1 by heuristic audit (`#1243` restored `"The impact of"` in `T`), plus a 32-card direct random-sample inspection across all bands.
+- **Result (before → after):**
+
+| Band | Zero-gloss (`0-W`) | Multi-char `(a+b)` breakdown | Literal (`L`) | Nuance (`N`) | Avg glosses/card |
+|---|---:|---:|---:|---:|---:|
+| `#0–249` (`foundation`) | 31% → **0.0%** | 11% → **90.9%** | 0% → **92.8%** | 0% → **96.0%** | 0.7 → **4.71** |
+| `#250–499` (`early_full`) | 37% → **0.0%** | 3% → **94.0%** | 0% → **94.0%** | 0% → **98.4%** | 0.7 → **4.27** |
+| `#500–1,979` (`mid`) | 37% → **0.0%** | 1.3% → **95.4%** | 0.1% → **88.9%** | 0.2% → **97.4%** | 0.7 → **3.29** |
+| `#1,980–8,835` (`late`) | 25% → **2.7%** | 96.4% → **97.9%** | 0% → **12.9%** | 9.7% → **33.9%** | 0.9 → **1.61** |
+
+- **GUID-preserving full & no-media `.apkg` exports ([`scripts/update_apkg.py`](scripts/update_apkg.py)):** Patches the v1.0.1 collection in-place (preserving 100% of note GUIDs, audio media, and card order) and exports both `Spoonfed_Chinese_Enhanced_Audio.apkg` (full) and `Spoonfed_Chinese_Enhanced_Audio_NoMedia.apkg` (no-media update package for existing learners). Verified by fresh import AND by simulating an in-place upgrade over v1.0.1 with active review scheduling.
+

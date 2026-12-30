@@ -2,9 +2,11 @@
 
 These are the exact prompts given to the AI agents, with local paths replaced by `<workdir>`. The long briefs they refer to are in this folder:
 
-- [`remarks_brief.md`](remarks_brief.md): how to write translations and notes, with worked examples.
-- [`qa_brief.md`](qa_brief.md): translation QA.
-- [`qa_notes_brief.md`](qa_notes_brief.md): grammar-note QA.
+- [`remarks_brief.md`](remarks_brief.md): v1.0 brief (Claude Haiku).
+- [`qa_brief.md`](qa_brief.md): v1.0 translation QA (Claude Sonnet).
+- [`qa_notes_brief.md`](qa_notes_brief.md): v1.0 grammar-note QA (Claude Sonnet).
+- [`remarks_helium_brief.md`](remarks_helium_brief.md): v1.1.0 contextual-breakdown rewrite brief (Gemini Helium).
+- [`qa_helium_brief.md`](qa_helium_brief.md): v1.1.0 contextual-breakdown & nuance QA brief (Gemini Neon).
 
 ## Studying the Jlab deck's structure
 
@@ -224,3 +226,46 @@ Please return:
 4. Any licensing or publishing concerns.
 Be concrete and terse. Max about 900 words.
 ```
+
+---
+
+## v1.1.0 Contextual Breakdown Rewrite (Gemini Helium + Gemini Neon QA)
+
+In v1.1.0, an audit of `data/remarks.json` showed that Claude Haiku Writer #1 (`j01`–`j06`, cards `#0–1,979`) had dropped compound `(char + char)` breakdowns to **10.1%** on `#0–499` and **1.3%** on `#500–1,979` (vs. **96.4%** on `#1,980+`), omitted almost all `L` literal lines (`0/500`), and left **34%** of the first 500 cards with zero word glosses because `scripts/tiers.py` marked words known after a single exposure.
+
+To fix this cleanly without regressing the verified translations:
+- [`scripts/tiers.py`](../scripts/tiers.py) was upgraded from binary `seen_w` to **smooth exposure/recency tracking** (`+new` 1st sighting, `^acquiring` 2nd–5th sighting, `?rusty` 6th–10th sighting unseen for ≥150 cards), forcing full `Tier F` explanations across all first 500 cards (`#0–249` `foundation` = 100% sentence-order Hanzi coverage; `#250–499` `early_full` = full explanations with high-frequency basics gently fading; `#500–1,979` `mid` = smooth acquisition fade).
+- [`scripts/remarks.py`](../scripts/remarks.py) added `validate_helium` deterministic gates (100% Hanzi coverage on `#0–249`, zero empty `W` on `#0–499`, verbatim substring checks, compound breakdown checks, zero pinyin leaks in `W`, zero raw markup, zero invented card references).
+- Verified `T` translations were passed as locked anchors alongside aligned pinyin and existing grammar notes (`G0`), with an explicit **English-vs-Mandarin nuance guardrail** so simple English glosses don't mislead beginners.
+- Full briefs: [`remarks_helium_brief.md`](remarks_helium_brief.md) and [`qa_helium_brief.md`](qa_helium_brief.md).
+
+### Rewriting cards in parallel (11 Gemini Helium agents, 35 chunks = 3,707 cards)
+
+*Model:* Gemini Helium (`flash` subagent tier)  
+Chunks: `h01–h10` (`#0–499`, 50 cards each), `h11–h25` (`#500–1,979`, ~99 cards each), `h26–h35` (1,727 late-deck gap cards in `#1,980–8,835` that previously had empty `W` despite acquiring/rusty hints or unsplit compounds).
+
+```text
+Read docs/remarks_helium_brief.md carefully, then read <jobs_dir>/<job>.in.txt.
+Write ALL records in exact order to <jobs_dir>/<job>.out.txt.
+
+Key checks:
+- On `foundation` (0-249) cards: 100% of Hanzi chars in each sentence covered left-to-right in W.
+- On `early_full` (250-499) cards: full explanations on every card (never empty W; cover all +new, ^acq, ?rusty, compounds, complements, and structural chunks; only standalone high-freq basics like 你/我/他/是/的/吗 in plain usage may be omitted).
+- On `mid` (500-1979) and `late` gap-rescue cards: concise & scannable—break down all +new, ^acq, ?rusty words + compounds/complements left-to-right with `(char + char)` parts.
+- Zero pinyin in W glosses. Flag English-vs-Mandarin usage nuances in W scope tags and N notes whenever a simple English gloss could mislead.
+- Fix any bad jieba splits (e.g. +我会 -> 我 | 会, +关上灯 -> 关上 | 灯, +的话 -> 的 | 话).
+- Include L whenever Chinese word order or structure teaches something. No markdown, no HTML, no card-number cross-references.
+Reply only: done <job> <count>
+```
+
+### Canary-tested QA pass (Gemini Neon reviewers, `q01–q06`)
+
+*Model:* Gemini Neon (`inherit` flagship reasoning tier)  
+Brief: [`qa_helium_brief.md`](qa_helium_brief.md). Audited **100% of cards `#0–499`** (`q01–q05`, 5 × 100 cards with 15 planted canary errors) plus a **100-card stratified random sample from `#500–8,835`** (`q06`, 5 planted canary errors).
+
+```text
+Read docs/qa_helium_brief.md carefully, then audit EVERY card in <qa_dir>/<chunk>.in.txt.
+Write one verdict per card in exact order to <qa_dir>/<chunk>.out.txt (`#<id> ok` or `#<id> FIX <TAG> <corrected> // <reason>`).
+Reply only: done <chunk> <checked> <flagged>
+```
+
